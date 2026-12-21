@@ -31,7 +31,7 @@ the list is everything, a single property or nothing.
 renames, removes or retypes any of them, never creates, edits or deletes a row, and never writes a
 page body the user may have edited, apart from the parts setup owns: the Growth system page's
 "How it fits together" section, the grey lines in its Plan column, and the empty headings an
-earlier version left on the Strategy map. A removed select option blanks every row that held it, so
+earlier version left on the Strategy map (ADR-0024). A removed select option blanks every row that held it, so
 options are never removed or renamed. The one exception is the Schema version 1 to 2 move (step 5,
 item 7, and "Additive only" in `references/notion-schema.md`): it creates Objectives rows, turns
 Initiatives `Quarter` into a multi-select, relates each Initiative to its Objectives row and, only
