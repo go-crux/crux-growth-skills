@@ -6,10 +6,10 @@ description: Set up, repair or finish the growth system in the user's own Notion
 # Set up the growth system
 
 Leave the user with a complete growth system in their own Notion: a Growth system page in a teamspace, holding
-eight databases, their views, a Strategy map page and a Settings page, with no sample rows. Where a
-system already exists, add only what it is missing; a Schema version 1 system is brought to 2 with
-every value it held kept. The user answers one confirmation and no
-questions, except which system to use when there are two. The skill writes only to the user's Notion
+nine databases, their views, a Strategy map page and a Settings page, and one Team, Growth, with no
+other rows. Where a system already exists, add only what it is missing; a system at Schema version 1
+or 2 is brought to 3 with every value it held kept. The user answers one confirmation and no
+questions, except which system to use when there are two, and which team when Teams holds several and none is Growth. The skill writes only to the user's Notion
 and never uses a Growth Brain (ADR-0001). The user sees only the chat and their Notion, never this
 skill or its references: say what is being created in plain words, and never name a file,
 a key or a tool.
@@ -19,8 +19,9 @@ rest are those of `references/growth-system-glossary.md`; Change list, Differenc
 are those of `references/glossary.md`. Use them as written. `references/notion-schema.md` is the one
 home of the schema (every property, option, formula, relation and view), the Settings page block and
 "Finding the system"; this skill states none of it again. Every Notion action here is a capability
-(search, list teamspaces, fetch a page or database, create a page, create a database, add a
-property, create a view, set an icon, update a page, move a page or block, restore from the trash);
+(search, list teamspaces, look up the signed-in user, find a person by name, fetch a page or
+database, create a page, create a database, add a property, create a view, set an icon, create a row,
+update a page, move a page or block, restore from the trash);
 use whichever tool in the session does it.
 
 **One path for every run.** A build is a repair against an empty system. Step 3 compares the live
@@ -28,8 +29,8 @@ system with the schema and lists what is missing; step 4 asks for one yes and st
 the list is everything, a single property or nothing.
 
 **Additive only.** The run adds databases, properties, select options, views and pages. It never
-renames, removes or retypes any of them, never creates, edits or deletes a row, and never writes a
-page body the user may have edited, apart from the parts setup owns: the Growth system page's
+renames, removes or retypes any of them, never deletes a row, creates no row but the Team Growth, edits
+no row but to set a blank `Team` on an Objective (step 5, item 8), and never writes a page body the user may have edited, apart from the parts setup owns: the Growth system page's
 "How it fits together" section, the grey lines in its Plan column, and the empty headings an
 earlier version left on the Strategy map (ADR-0024). A removed select option blanks every row that held it, so
 options are never removed or renamed. The one exception is the Schema version 1 to 2 move (step 5,
@@ -83,7 +84,7 @@ items, grouped by where they belong. With no Settings page everything is missing
 page and the Growth system page are the first two items. Otherwise check each of these against the
 live Notion by fetching it:
 
-1. **Databases.** For each of the eight, take `<name>_database` and `<name>_data_source` from the
+1. **Databases.** For each of the nine, take `<name>_database` and `<name>_data_source` from the
    block and fetch the database.
    - **Line absent:** a run may have stopped after creating the database and before recording it.
      Look among the Growth system page's own children for a database with the exact title, and
@@ -97,7 +98,8 @@ live Notion by fetching it:
    option by name and list each absent one as missing (extra options and other groupings stay).
    Present with another type: a **Difference**, except Initiatives `Objective` and `Quarter` on a
    system that item 7 finds at Schema version 1, which are the move. A relation counts as present
-   when it relates to the database the Relations table names.
+   when it relates to the database the Relations table names. A property the schema does not list,
+   such as the `Owned by` a version 2 Objectives database holds, is left as it is and never read.
 3. **Views.** Match each row of the Views table by database and view name. Absent: missing. A view
    present under that name stays as the user has it, whatever its filter.
 4. **Pages.** The Strategy map: `strategy_map_page` from the block, fetched; where the line is
@@ -111,8 +113,8 @@ live Notion by fetching it:
    item 4 did not find its body missing, and on the Strategy map where it is present. Compare each
    with `references/page-layout.md`; each difference is a **page text item**:
    - **How it fits together.** Where the page holds that heading, compare the section under it
-     with the layout: the callout's chain and its four links (Objective to the Objectives
-     database), and the table, row by row and cell by cell. Any difference makes one Change list
+     with the layout: the callout's chain and its five links (Team to the Teams database,
+     Objective to the Objectives database), and the table, row by row and cell by cell. Any difference makes one Change list
      item: rewrite How it fits together to the current layout. Where the user has removed the
      heading, the page stays as it is: nothing is written back.
    - **Plan grey lines.** Each Plan entry, the Strategy map included, followed by its grey line as
@@ -131,6 +133,13 @@ live Notion by fetching it:
    - **Absent, with a relation named `Objective (new)` to Objectives:** an earlier run stopped after
      deleting the select; only the naming remains.
    - **A relation to Objectives:** nothing to do.
+8. **The Growth row and each Objective's Team.** Read Teams where it exists. Name the Team the run
+   will use: its only row where it holds one; where it holds several, the one titled `Growth`, and
+   where none is, ask which; where Teams is missing or holds no row, the Growth row, to be created.
+   Query Objectives for each with no `Team`, by title: where Teams or Objectives `Team` is missing
+   that is every Objective, and the rows item 7 will create join them. Name the person signed in to
+   Notion, for `Lead`; where the connector cannot say who that is, `Lead` and `Members` stay blank
+   and step 7 says so.
 
 **Done when** every database, every property and select option, every view and both pages of the
 schema is on the Change list as either present, missing, or a Difference, each missing
@@ -138,7 +147,8 @@ database, property, option, view and page is named with the database it belongs 
 together, each Plan grey line and each old Strategy map heading is on the list as matching, to
 write or to remove (or noted as holding content), and the version 1 to 2 move is on the list as
 needed in full, naming each value with its Initiative count and Quarter union, as only the naming
-left, or as nothing to do.
+left, or as nothing to do; and the Growth row is on the list as to create or present, with the Team
+named and each Objective that has no Team listed by title.
 
 ## 4. Confirm
 
@@ -147,20 +157,27 @@ left, or as nothing to do.
 - **Against no system (a build):** everything the run will create: the Growth system page and where
   it will live, as "Pages" in `references/notion-schema.md` chooses the teamspace (name it, and
   where there is a choice, list the others and say the yes can name one instead: "yes, in
-  Marketing"); the Settings page; the eight databases
+  Marketing"); the Settings page; the nine databases
   by name with one line on what each is for (the Growth system glossary's definitions); their
   views; the Strategy map page; the explainer, the principles and the databases laid out on the
-  Growth system page. State
-  that no sample rows are created and that nothing existing is touched.
+  Growth system page; and one row, a team, Growth, with you as lead, named in those words so the
+  yes can rename it or add members ("yes, call it Acquisition", "yes, with Priya and Sam as
+  members"). State that this is the only row created and that nothing existing is touched.
 - **Against an existing system (a repair):** exactly the missing items, each with the database it
   goes in, and any **Differences**, each with what the schema expects and the line that it is left
   as it is. Where an earlier setup was interrupted, say that this run finishes it. State that
-  nothing is renamed, removed or changed and that no row is touched, apart from the
-  Schema version 1 move below and the page text items, where they apply. Name any database the
+  nothing is renamed, removed or changed and that no row is touched, apart from the Team items
+  below, the Schema version 1 move below and the page text items, where they apply. Name any database the
   Settings page records that Notion no longer holds as one to recreate empty, so the one yes covers it.
   - **Page text** gets one line each: rewrite How it fits together to the current layout; write
     back each missing or drifted Plan grey line (name the entry); remove each empty old heading
     from the Strategy map (name it). Say that nothing else on either page is touched.
+  - **Teams, where step 3 found any of it missing** gets one item in plain words: a Teams database
+    (who is on each team, which every Objective belongs to) holding one row, a team, Growth, with you
+    as lead, so the yes can rename it or add members; a `Team` property on Objectives; and each
+    Objective with no Team set to that team, every one named by title. Where the team is one that
+    already exists, name it instead of Growth. Say that Objectives' old `Owned by` column, where
+    there is one, stays with its values and is no longer read.
   - **A system at Schema version 1** also gets this item, in plain words: Objectives becomes its own
     database, and each value of the `Objective` select in use becomes a row on it (name each value
     and how many Initiatives carry it); every Initiative with a value is related to its row;
@@ -203,7 +220,7 @@ found present are skipped.
 2. **The missing databases**, each a child of the Growth system page, with every property other than a
    relation, with every select option, status group and formula of its table in
    `references/notion-schema.md`. Create them in the order Insights, Learnings, Decisions, Issues,
-   Tasks, Projects, Initiatives, Objectives. After each is created, write its `<name>_database` and `<name>_data_source`
+   Tasks, Projects, Initiatives, Objectives, Teams. After each is created, write its `<name>_database` and `<name>_data_source`
    lines to the block (replacing the old lines of a database that was gone) before creating the next.
    - **Prefix fallback.** Give each database its default `ID` prefix. When Notion refuses a prefix
      because another data source in the workspace holds it, create that database with `GS-` plus
@@ -218,6 +235,7 @@ found present are skipped.
    with its dual property named there. Where the other side of the pair is already present, add this
    side as a relation to that database, whatever Notion makes of the dual. The Decisions
    self-relation (`Supersedes` with its dual `Superseded by`) is added on the Decisions data source.
+   Teams `Objectives` is added on the Teams data source, its dual `Team` appearing on Objectives.
    On a system whose Initiatives still holds the `Objective` select, the Objectives `Initiatives`
    relation is added under item 7 instead, since a relation and a select cannot share a name.
 5. **The missing views**: each row of the Views table, a tab on its database, with its columns in
@@ -244,6 +262,18 @@ found present are skipped.
       that Initiatives now shows `Objective` as a relation to Objectives. Where the Initiatives
       `By objective` view lost its grouping with the select, group it by `Objective`.
    6. Where step 3 found the select already deleted, do sub-step 5's rename and nothing else.
+8. **The Growth row and each Objective's Team**, only where step 3 found either needed, after item 7
+   and with each sub-step skipped where its result already exists. Teams and its relation are
+   items 2 and 4 above, done first.
+   1. **The Growth row.** Create on Teams one row titled `Growth`, or the name the yes gave, with
+      `Lead` and `Members` the person step 3 named, and any members the yes named, found among the
+      workspace's people; name in step 7 each one that matched no one. Where step 3 named an existing
+      Team, create nothing. Never create a second row.
+   2. **Team on each Objective.** Set `Team` to the Team step 3 named on each Objective it listed,
+      and on each row item 7 created. An Objective that already has a Team, and every other
+      property of every Objective, `Owned by` included, stays as it is.
+   3. **Read back.** Query Objectives for those with no `Team`. **If any remains,** name each, leave
+      `setup_state: in_progress` and say running setup again picks it up.
 
 Give each page and database this step creates its icon, as the Icons convention in
 `references/notion-schema.md` says. Where an icon cannot be set, carry on, and name it in step 7.
@@ -253,13 +283,14 @@ When an add fails, stop. Tell the user plainly what was added, what failed and w
 stopped. Never delete or undo what was added.
 
 **Done when** every missing item of the Change list exists, the block holds the two page lines and
-`<name>_database` and `<name>_data_source` for all eight databases (sixteen lines), plus a
-`<name>_prefix` line for each database that used the Prefix fallback, and no row was created, edited
-or deleted, each page this step created carries its icon and each database it created carries its
+`<name>_database` and `<name>_data_source` for all nine databases (eighteen lines), plus a
+`<name>_prefix` line for each database that used the Prefix fallback, and no row was deleted, none
+was created but the Growth row, none was edited but an Objective's blank `Team`, each page this step created carries its icon and each database it created carries its
 icon on its block in the Growth system page, or is noted for step 7, and each view this step created,
 and the table Notion made with each database it created, shows `ID` first. Where item 7 ran,
 Initiatives `Objective` is a relation to Objectives, each Initiative that held an old value is
-related to the row for it, and the old select is gone.
+related to the row for it, and the old select is gone. Where item 8 ran, Teams holds the Team step 3 named, and no Objective
+is without a `Team`.
 
 ## 6. Fill the Growth system page and finish
 
@@ -298,7 +329,9 @@ passed; and every part of a page that setup does not own is left as it is.
 
 Tell the user, in the chat:
 
-- **After a build:** where the Growth system page is. In a teamspace: name it, and say that
+- **After a build:** that the team Growth exists with them as lead, and that Members on Teams is
+  where to add the rest of the team (or, where `Lead` was left blank, that they add themselves
+  there). Where the Growth system page is. In a teamspace: name it, and say that
   everyone in it now shares one system, so their skills read and write the same databases. Private
   (no teamspace to put it in, or it could not be placed there in step 5): say so, and that moving it
   into a teamspace or sharing it with teammates lets their skills find it. Give the page's link.
@@ -306,9 +339,11 @@ Tell the user, in the chat:
 - **After a repair:** what was added, each with its database, and that nothing was renamed,
   removed or changed. After the version 1 to 2 move, say how many Objectives rows it created from
   which values and how many Initiatives it related, that `Quarter` now takes several quarters,
-  and that the old `Objective` select is gone with every value on a row. Where the Growth system
-  page was already laid out by the user, Objectives sits at its foot: say it can be dragged to the
-  top of Plan. Where page text items ran, say that How it fits together now shows the current
+  and that the old `Objective` select is gone with every value on a row. After the Teams move, say which Team was used (or created), that each Objective
+  with no Team now belongs to it, that Objectives' old `Owned by` column was left with its values and
+  is no longer read, and who is its lead. Where the Growth system page was already laid out by
+  the user, each database this run added (Teams, and Objectives after a Schema version 1 move) sits
+  at its foot: say it can be dragged to the top of Plan. Where page text items ran, say that How it fits together now shows the current
   layout, name each grey line written back and each old Strategy map heading removed, and name any
   old heading that held content and was left. Name each Difference again and say it was left as
   it is. Where step 3 noted the page as private, say so, and that moving it into a teamspace lets the team share it. Give the
