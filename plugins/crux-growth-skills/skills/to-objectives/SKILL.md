@@ -75,7 +75,8 @@ number more than three, ask which to close. Initiatives under a closed Objective
 are; `/to-initiatives` reviews them. Nothing is written yet: the answers are held for step 8.
 
 **Done when** each of Last quarter's Objectives carries the user's Carry, Done or Dropped, and the
-number of Objectives still to draft (3 minus those carried or already on the quarter) is stated.
+number of Objectives still to draft (at most 3, and at least 2, minus those carried or already on the
+quarter) is stated.
 
 ## 4. Cold start
 
@@ -110,7 +111,7 @@ accepts it.
 
 Serves the principle Seek impact: the few directions worth a quarter, chosen on evidence.
 
-Draft the Objectives still to be drafted (step 3's number), at least one where none are carried. Each
+Draft the Objectives still to be drafted (step 3's number), at least two where none are carried. Each
 has the phrase for its `Objective`, the Weakest step it answers, the `Why`, a proposed owner, and the
 evidence it rests on: each `LRN-n`, `INS-n` and `ISS-n` cited by `ID` and title, or the team-supplied
 context from step 4. Where the evidence for a draft is thin, say so on it and do not invent a citation.
