@@ -29,7 +29,22 @@ The six sections of `initiative-contract.md`, in its order, drafted from:
 
 - **Overview**: the row, dated with the run's date.
 - **Outcome**: the Key result and the Objective's `Why`, made countable.
-- **Plan**: the Candidate Initiatives and Weakest-step work the Strategy map names, as Plan rows reading `Not filed`.
+- **Plan**: the Candidate Initiatives pushed down under it by the Level test and the Weakest-step work the Strategy map names, as Plan rows reading `Not filed`. A Candidate Initiative marked `Not taken` is no Plan row.
 - **Constraints**: the Active Decisions and Learnings from the context load that bind every Project here.
 - **Open questions**: each Named gap the grill left open, with an owner.
 - **Sources**: the Objective, the Strategy map section, the cited Learnings, Insights and Issues, and any plan document the user handed over.
+
+## The Candidate marks
+
+Written last in step 6, on the quarter's `## <quarter>` section of the Strategy map (`strategy_map_page`). Each Candidate Initiative is a nested bullet, `Candidate Initiative: <title>, <one line>`. A Candidate mark goes at the end of that bullet's text after one space, one mark per bullet:
+
+| What became of it | Candidate mark |
+|---|---|
+| it is an Initiative, new or already on the quarter | `→ INI-3` |
+| the Level test pushed it down to a Project under an Initiative | `→ Project under INI-3` |
+| the user declined it | `Not taken: no capacity before the peak` |
+
+- `INI-3` is the row's own `INI-n`, and a New row's is read from the row after it is created.
+- The reason after `Not taken:` is the user's, in their words and shortened to one clause. Where they gave none, ask.
+- A bullet that already ends in a Candidate mark keeps it. A Candidate Initiative the user has not settled gets none, and stays open.
+- Nothing else on the page changes: not the Growth model table, the Weakest steps paragraph, the Objective bullets, another quarter's section or a Candidate Initiative's wording.

@@ -15,8 +15,8 @@ This skill runs the `to-initiatives` row of the Who runs what table in `referenc
 five reads. It runs without a Growth Brain (ADR-0001). The terms Objective, Initiative, Key result,
 Growth model, Strategy map, Project, Carry, Decision, Context load and Settings page are those of
 `references/growth-system-glossary.md`; the quarter, the quarter's Objectives, Carried Objective, Carry
-review, Dropped Initiative, Live row, Weakest step, Candidate Initiative, Level test, Named gap, Class,
-Rename, Round and Frontier are those of `references/glossary.md`. Use them as written.
+review, Dropped Initiative, Live row, Weakest step, Candidate Initiative, Candidate mark, Level test, Named gap,
+Class, Rename, Round and Frontier are those of `references/glossary.md`. Use them as written.
 `references/notion-schema.md` is the one home of every property and of "Finding the system";
 `references/initiatives-layout.md` fixes how step 6 writes a row; `references/initiative-contract.md`
 fixes the page body; "The owner" in `references/project-contract.md` fixes who may own a row. Every Notion action here is a capability (search, fetch a page, query with a filter,
@@ -58,7 +58,7 @@ read first.
 
 Open each of the quarter's Objectives in full: its `Why`, its page body and its `Team`, then open that Team for its `Members` and `Lead`. An Objective with no `Team` is named, and its Initiatives take their owners from the user. Open the quarter's
 `## <quarter>` section of the Strategy map page (`strategy_map_page`): the Growth model snapshot, the
-Weakest steps and each Objective's Candidate Initiatives. Where the section is missing, take the Weakest
+Weakest steps and each Objective's Candidate Initiatives, each with any Candidate mark on its line. Where the section is missing, take the Weakest
 steps from each Objective's `Weak steps` heading and say so. Open further Learnings, Insights and Issues
 that are on a Weakest step. Any plan document the user hands over, a page link or pasted text, is
 supporting evidence: digest it into notes that cite their source, and treat it as a reason for a draft,
@@ -103,14 +103,15 @@ Serves the principle Seek impact: a few workstreams, each aimed at a step where 
 
 Count each Objective's Initiatives first: its live rows from step 1 and the Carried ones from step 3.
 Those stand as they are and count toward its 3 to 5, and each draft that revises one carries that row's `INI-n`. Draft new Initiatives only for the shortfall below 3,
-and offer a fourth or fifth where a Weakest step or a Candidate Initiative is not yet served. An Objective
-with 3 to 5 already gets no new draft.
+and offer a fourth or fifth only from a Candidate Initiative with no Candidate mark: a marked one is settled
+and is never drafted from or asked about again. An Objective with 3 to 5 already gets no new draft.
 
 Each draft is one workstream with one owner and one outcome, and its title is that outcome as a Key result with its number in it ("Sign 4 new retainers", never "Sign new retainers"). Two owners, or two outcomes judged
 separately, is two Initiatives; a goal stated only as a step towards another is part of that Initiative;
 a standing commitment with no outcome to move is not an Initiative (it is standing Tasks). Propose each Initiative's one owner from its Objective's Team, as "The owner" in
 `references/project-contract.md` sets out: the Lead where the user has named nobody. Draft from each
-Objective's Weakest steps and its Candidate Initiatives, one Weakest step to at least one Initiative, and
+Objective's Weakest steps and its Candidate Initiatives with no Candidate mark, each draft naming the Candidate Initiative it
+came from, one Weakest step to at least one Initiative, and
 fill each field as `references/initiatives-layout.md` sets it: `Initiative` (the title, which is the Key result with its number in it, such as "Sign 4 new retainers"),
 `Objective`, `Key result` (the baseline and how the result is read), `Target`, `Target unit`, `Target date`, `Quarter`, `Why`, `Owned by` and `Status` On track. A number in the title
 and a baseline for the `Key result` come from the Growth model snapshot or the Objective's evidence, cited. A field with no
@@ -119,13 +120,14 @@ source is a Named gap, put to the user in the grill, never filled in.
 Grill the draft in Rounds. Each Round is numbered questions, each with a recommendation worded so "yes"
 accepts it ("just write it" accepts every remaining one), then the skill waits. Cover, in order of what is
 open: the Named gaps, each Key result's Target and date, each owner (one person, from the Team's `Members`), whether an Initiative should be split
-or merged, and the number per Objective. Run the second obligation of `references/context-load.md`
+or merged, what becomes of each open Candidate Initiative a draft or an offer touches (an Initiative, a Project pushed down
+under one by the Level test, or Not taken with the user's reason), and the number per Objective. Run the second obligation of `references/context-load.md`
 against every Active Decision and put any breach to the user in its Round before going on. Fold the
 answers in and repeat until the Frontier is empty. The user may change or close an existing live row in
 the same Rounds; closing is Done or Dropped as in step 3.
 
 **Done when** every Objective has 3 to 5 agreed Initiatives (live and Carried rows counted), every field
-is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, and the Frontier
+is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, every Candidate Initiative offered carries one of the three answers, and the Frontier
 is empty.
 
 ## 5. Match before write
@@ -159,8 +161,8 @@ person owns it, recommending one: ask in this step, show the names, and treat th
 add them to the Team's `Members`, and carry on either way.
 
 Show every Initiative with its Class and `INI-n` (New ones have none yet), each Changed field before and
-after, the Unsourced rows, and the Carry review answers from step 3 still to write. A Changed title is shown whole, the number in it too. Ask for one yes for
-the New rows, the blank fields and the Carry review answers, and for the user's answer on each Changed
+after, the Unsourced rows, the Carry review answers from step 3 still to write, and each Candidate mark still to write with the Candidate Initiative it goes on. A Changed title is shown whole, the number in it too. Ask for one yes for
+the New rows, the blank fields, the Carry review answers and the Candidate marks, and for the user's answer on each Changed
 field that waits. Nothing is written until they answer.
 
 **Done when** every agreed Initiative and every live row on the quarter carries a Class, each matched row
@@ -189,24 +191,31 @@ Write on the answers, in this order, as `references/initiatives-layout.md` fixes
    written whole on the yes. A body with anything on it is proposed section by section and changes on the
    user's confirmation only, every fact already there kept in its nearest section. An Unchanged row whose
    body already holds all six headings is not redrafted.
+5. **The Candidate marks**, last, as `references/initiatives-layout.md` fixes: on the quarter's `## <quarter>` section of
+   the Strategy map (`strategy_map_page`), append to the line of each Candidate Initiative step 4 settled, and
+   that has no Candidate mark, what became of it: `→ INI-n` where it became an Initiative (a New row's `INI-n`
+   read from the row just created), `→ Project under INI-n` where the Level test pushed it down, and
+   `Not taken: <reason>` where the user declined it. Touch no other block. Where the section is missing, or a
+   Candidate Initiative has no line there because it came from a document the user handed over, write no mark
+   for it and say so.
 
 Where a property to be written is not in the schema, report it and write nothing partial on that row. Never
 write the `Projects` or `Tasks` relations: a Project relates itself to the Initiative it serves. Read every
-row and body back. Check each property against the agreed answers and each body for its six headings,
-verbatim and in order. Where a write failed or a read-back differs, say which and correct it, then read
+row and body back, and the Strategy map page too. Check each property against the agreed answers, each body for its six headings,
+verbatim and in order, and each Candidate mark at the end of its own line with every other block as step 2 read it. Where a write failed or a read-back differs, say which and correct it, then read
 back again.
 
 **Done when** every row reads back with its `INI-n` and every field as agreed, every written body shows all
-six headings verbatim and in order, and each field or section left waiting is named.
+six headings verbatim and in order, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled and changes nowhere else, and each field or section left waiting is named.
 
 ## 7. Report
 
 Tell the user, in the chat, for each Initiative: its `INI-n`, link and Class, what was written, and what is
-still proposed and waiting. Add the Initiatives carried, done or dropped; the Unsourced rows, left alone;
+still proposed and waiting. Add the Initiatives carried, done or dropped; each Candidate mark written, with the Candidate Initiative's title and the mark; the Unsourced rows, left alone;
 any owner who matched nobody, any person outside the Team's `Members` and whether they were added; the Named gaps still open; each Plan row marked `Not filed`, as a candidate
 stub Project for `/to-projects`; and each Decision found in a source or the grill that is not yet on
 Decisions, as a candidate to log. Then point at `/to-projects` as the next step, on the first Project in a
 Plan.
 
-**Done when** every Initiative and every live row on the quarter appears with its Class, nothing is
-dropped silently, and the message names `/to-projects`.
+**Done when** every Initiative and every live row on the quarter appears with its Class, every Candidate mark
+written is named, nothing is dropped silently, and the message names `/to-projects`.
