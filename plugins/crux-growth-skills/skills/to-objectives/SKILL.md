@@ -5,7 +5,7 @@ description: Agree the quarter's Objectives in the team's growth system. Use whe
 
 # Agree the quarter's Objectives
 
-Leave the team with 1 to 3 Objectives for the quarter, each a row on Objectives grounded in the Growth
+Leave the team with 2 to 3 Objectives for the quarter, each a row on Objectives grounded in the Growth
 model's Weakest steps and in the team's Learnings, Insights and Issues, and the quarter's section on
 the Strategy map page. Last quarter's Objectives are carried, closed or dropped first. The user sees
 only the chat and their Notion, never this skill or its references: say what was found and what will
@@ -70,7 +70,7 @@ result` and `Target`, and propose, one recommendation each, worded so "yes" acce
   where the user has not given one.
 
 Wait for the user's answer. Carried Objectives, and Active Objectives that already hold the quarter,
-count toward the 1 to 3: where they already number three, no new Objective is drafted, and where they
+count toward the 2 to 3: where they already number three, no new Objective is drafted, and where they
 number more than three, ask which to close. Initiatives under a closed Objective are left as they
 are; `/to-initiatives` reviews them. Nothing is written yet: the answers are held for step 8.
 
@@ -120,7 +120,7 @@ value" passes where 3 to 5 Initiatives on different steps could serve it. A draf
 settle fails: propose it as a Candidate Initiative under the Objective it would serve instead.
 
 **Done when** every draft passes the Altitude test, names its Weakest step and cites its evidence, and
-the carried and drafted Objectives together number 1 to 3.
+the carried and drafted Objectives together number 2 to 3.
 
 ## 7. Grill
 

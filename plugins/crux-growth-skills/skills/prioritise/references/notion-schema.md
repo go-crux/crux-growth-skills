@@ -65,7 +65,7 @@ Notation: **Name** (type; options). `Status` options are grouped as Notion's sta
 
 Icon: 🏔️
 
-A quarter's qualitative direction, served by 3 to 5 Initiatives.
+Where the team must get to this quarter, the Objective of an OKR: qualitative, with no number in it. 2 to 3 per team, 3 to 5 for the whole company; each is served by 3 to 5 Initiatives.
 
 | Property | Type | Notes |
 |---|---|---|
@@ -82,7 +82,7 @@ Its page body is the evidence behind it: the weak steps, and the Learnings, Insi
 
 Icon: 🎯
 
-A workstream serving one Objective, with one Key result.
+A workstream that moves one Objective, with one Key result, the KR of an OKR. 3 to 5 per Objective.
 
 | Property | Type | Notes |
 |---|---|---|
