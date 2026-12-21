@@ -20,6 +20,10 @@ The terms `SKILL.md` and `initiatives-layout.md` use beyond the growth system's 
 
 - **Candidate mark**: the text step 6 appends to a Candidate Initiative's line on the Strategy map once the user has settled it: `→ INI-n`, `→ Project under INI-n` or `Not taken: <reason>`. A Candidate Initiative with no Candidate mark is open, and only an open one is offered as a fourth or fifth Initiative. Exact format in `initiatives-layout.md`. _Avoid_: tick, status.
 
+- **Lagging Key result**: the Key result of an Initiative that can only move once other Initiatives deliver, such as a count of signings that depends on an outreach Initiative's meetings. Its page body carries a `Fed by` line, and step 4 tests its `Target date` against the feeders' ramp-up. _Avoid_: dependent KR, downstream goal.
+
+- **Feeder**: an Initiative a Lagging Key result waits on, named on its `Fed by` line; the main one is marked `(main: INI-n)`. The line is the whole record: there is no relation property. _Avoid_: dependency, blocker, input.
+
 - **Level test**: the check on every line of an Initiative's page body: would a second Project under this Initiative need it? If yes it stays on the Initiative, and if only one Project needs it, it belongs on that Project. _Avoid_: altitude test (that is the Objective's own).
 
 - **Named gap**: a field the reads and the user's answers leave without a source, written down as open and put to the user, never filled with the nearest plausible value. _Avoid_: assumption, TBD.

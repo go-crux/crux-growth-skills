@@ -15,7 +15,7 @@ This skill runs the `to-initiatives` row of the Who runs what table in `referenc
 five reads. It runs without a Growth Brain (ADR-0001). The terms Objective, Initiative, Key result,
 Growth model, Strategy map, Project, Carry, Decision, Context load and Settings page are those of
 `references/growth-system-glossary.md`; the quarter, the quarter's Objectives, Carried Objective, Carry
-review, Dropped Initiative, Live row, Weakest step, Candidate Initiative, Candidate mark, Level test, Named gap,
+review, Dropped Initiative, Live row, Weakest step, Candidate Initiative, Candidate mark, Lagging Key result, Feeder, Level test, Named gap,
 Class, Rename, Round and Frontier are those of `references/glossary.md`. Use them as written.
 `references/notion-schema.md` is the one home of every property and of "Finding the system";
 `references/initiatives-layout.md` fixes how step 6 writes a row; `references/initiative-contract.md`
@@ -119,15 +119,25 @@ source is a Named gap, put to the user in the grill, never filled in.
 
 Grill the draft in Rounds. Each Round is numbered questions, each with a recommendation worded so "yes"
 accepts it ("just write it" accepts every remaining one), then the skill waits. Cover, in order of what is
-open: the Named gaps, each Key result's Target and date, each owner (one person, from the Team's `Members`), whether an Initiative should be split
+open: the Named gaps, each Key result's Target and date, which Initiatives feed which, each owner (one person, from the Team's `Members`), whether an Initiative should be split
 or merged, what becomes of each open Candidate Initiative a draft or an offer touches (an Initiative, a Project pushed down
 under one by the Level test, or Not taken with the user's reason), and the number per Objective. Run the second obligation of `references/context-load.md`
 against every Active Decision and put any breach to the user in its Round before going on. Fold the
 answers in and repeat until the Frontier is empty. The user may change or close an existing live row in
 the same Rounds; closing is Done or Dropped as in step 3.
 
+Ask once per Objective which of its Initiatives feed which, with a recommendation ("Sign 4 new retainers is
+fed by the outreach and the case-study Initiatives, main one outreach: yes?"). An Initiative whose Key result
+can only move once others deliver is a Lagging Key result; its page body carries a `Fed by` line, as
+`references/initiative-contract.md` fixes. Test each Lagging Key result's `Target date` against its feeders:
+at the conversion rate from their output to its count, the feeders must deliver about N inputs by date D, and
+anything delivered after D lands next quarter. Where the feeders' ramp-up cannot reach N by D, propose a lower
+`Target` or a later `Target date`, with the arithmetic shown. Where the cash (an invoice, a fee) lands after
+the quarter, recommend counting the event instead (a signing, a go-live), and change the title and `Target
+unit` to match.
+
 **Done when** every Objective has 3 to 5 agreed Initiatives (live and Carried rows counted), every field
-is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, every Candidate Initiative offered carries one of the three answers, and the Frontier
+is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, every Lagging Key result has had its feeders named and its `Target date` tested against their ramp-up, every Candidate Initiative offered carries one of the three answers, and the Frontier
 is empty.
 
 ## 5. Match before write

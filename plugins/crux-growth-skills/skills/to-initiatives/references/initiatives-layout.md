@@ -28,8 +28,8 @@ The fields a proposal can change on a row: `Initiative`, `Objective`, `Key resul
 The six sections of `initiative-contract.md`, in its order, drafted from:
 
 - **Overview**: the row, dated with the run's date.
-- **Outcome**: the Key result and the Objective's `Why`, made countable.
-- **Plan**: the Candidate Initiatives pushed down under it by the Level test and the Weakest-step work the Strategy map names, as Plan rows reading `Not filed`. A Candidate Initiative marked `Not taken` is no Plan row.
+- **Outcome**: the Key result and the Objective's `Why`, made countable. For a Lagging Key result it names the event counted (a signing, a go-live), not the cash that lands after the quarter.
+- **Plan**: the Candidate Initiatives pushed down under it by the Level test and the Weakest-step work the Strategy map names, as Plan rows reading `Not filed`. A Candidate Initiative marked `Not taken` is no Plan row. A Lagging Key result's Plan ends with the line `Fed by: INI-4, INI-7 (main: INI-4)` and its one sentence on the sequence, using the `INI-n` the grill agreed; an Initiative with no feeder has no such line.
 - **Constraints**: the Active Decisions and Learnings from the context load that bind every Project here.
 - **Open questions**: each Named gap the grill left open, with an owner.
 - **Sources**: the Objective, the Strategy map section, the cited Learnings, Insights and Issues, and any plan document the user handed over.
