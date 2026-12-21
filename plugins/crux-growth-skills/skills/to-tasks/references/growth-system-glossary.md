@@ -8,7 +8,7 @@ The skills that run a growth team's operating rhythm on its own Notion: plan, pr
 
 - **Settings page**: the child of the Growth system page titled exactly `Growth system settings`, maintained by `/setup-growth-system` and never edited by hand, holding every database ID and the `Schema version`. Every growth-system skill finds it by that title and addresses databases only through it, by filter, never by saved-view ID. _Avoid_: config, reference file, IDs file.
 
-- **Team**: a row on Teams: a name, its `Members` (Notion people) and one `Lead`. Every Objective belongs to exactly one Team; Initiatives, Projects and Tasks take theirs down the chain and hold none of their own. Setup starts with one, Growth; a whole-company plan is a Team called Company. _Avoid_: squad, department, pod, roster.
+- **Team**: a row on Teams: a name, its `Members` (Notion people) and one `Lead`. Every Objective belongs to exactly one Team, which owns it; Initiatives, Projects and Tasks take theirs down the chain and hold none of their own. Setup starts with one, Growth; a whole-company plan is a Team called Company. _Avoid_: squad, department, pod, roster.
 
 - **Objective**: where the team must get to in a quarter, the Objective of an OKR: qualitative, ambitious and memorable, with no number in it, such as "make repeat purchase our engine of growth". 2 to 3 per team, 3 to 5 for the whole company. Chosen by `/to-objectives` from the growth model's weakest steps and the team's learnings, insights and issues; a row on Objectives. Aimed at a quarter, it often runs into a second. _Avoid_: goal, priority, strategy, OKR (the pair as a whole: here the Objective and its Initiatives' Key results).
 
