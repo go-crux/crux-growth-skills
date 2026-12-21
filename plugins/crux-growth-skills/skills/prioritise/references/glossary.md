@@ -12,7 +12,7 @@ The terms `SKILL.md` and `prioritise-layout.md` use beyond the growth system's o
 
 - **Stranded Task**: a Ready Task whose Project is not at `Prioritised` or `In progress`: it waits on work the board has not chosen. _Avoid_: orphan, floating task.
 
-- **Candidate**: a card the board could pull next: a Project at `Idea`, or a Ready Task whose Project is at `Prioritised` or `In progress`, or that has no Project. A Ready Task whose `Blocked by` names an open Task or an open question is passed over, not a Candidate. _Avoid_: backlog item.
+- **Candidate**: a card the board could pull next: a Project at `Idea`, or a Ready Task whose Project is at `Prioritised` or `In progress`, or that has no Project. A Ready Task whose `Blocked by` names an open Task or an open question is passed over, not a Candidate; so is a Project at `Idea` whose Initiative's Plan places it after an open Project, or whose `Why` names an open Project that unblocks it. _Avoid_: backlog item.
 
 - **Pull**: moving a Candidate into work: a Project to `Prioritised`, a Task to `In progress`. _Avoid_: assign, schedule.
 
@@ -20,4 +20,4 @@ The terms `SKILL.md` and `prioritise-layout.md` use beyond the growth system's o
 
 - **Over-limit move**: a move after which a limit's count would be more than 4. Proposed only as step 6 sets out, named as such, and made only on the user's yes. _Avoid_: violation, breach (that is a Decision's).
 
-- **Proposal**: the one table of moves step 6 shows. Nothing in it is written until the user says yes. _Avoid_: plan, recommendation.
+- **Proposal**: the one table of moves step 6 shows. Where the user's request names a move, it holds that move and what it brings with it, and the other Room pulls sit under it as Also ready to pull. Nothing in it is written until the user says yes. _Avoid_: plan, recommendation.

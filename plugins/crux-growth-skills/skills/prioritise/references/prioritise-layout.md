@@ -45,6 +45,8 @@ Two tables, because the limits differ: Projects to Prioritise, then Tasks to pul
 | Due | the date, or blank |
 | Why here | the first rule that put it above the next card, in a few words (`Initiative Off track`, `P1 over P2`, `ICE 4.0 over 3.3`, `Due 3 Dec before 10 Dec`, `tie, board order`) |
 
+Under the Projects table: each Project at `Idea` passed over, with the reason, as one line: `PRJ-n title: after PRJ-m title, which is not Done (Plan row 2 of 3)`, or `PRJ-n title: its Why says PRJ-m title unblocks it`. A Project is passed over when its Plan row comes after a row whose Project is open, or its own `Why` names an open Project that unblocks it; the next Project takes its place.
+
 Under the Tasks table: each Ready Task passed over because its `Blocked by` names an open Task or an open question, with the blocker.
 
 ## The proposal (step 6)
@@ -60,6 +62,8 @@ One table, one row per move, in the order the moves would be made. The `WIP afte
 | Owner | exactly one person, proposed from the Team's `Members`, for a card with no owner or several; blank where the card already has one |
 | Reason | the rule from step 4 or the rank from step 5 that put it here |
 | WIP after | `<Team> 3 of 4` for a Project, or `<person> 2 of 4`, or `no limit` (a move that touches neither count, such as into `Not started` or `Idea`), or `<Team> 5 of 4, over the limit` or `<person> 5 of 4, over the limit`, or `unassigned, counts for nobody` |
+
+Where the request names a move, the table holds that move and what it brings with it (its Project's move to `In progress`, or a Project's first Ready Task, and an Owner), and nothing else. Under it, before the question, an **Also ready to pull** list: the Room pulls that would have been rows, in rank order, one line each with `ID`, title, the move and its Reason, and none where no limit has Room (`None`). A line the user asks for by name becomes a row, counted again with the rows above it. With no move named there is no such list, and the table holds the Room pulls as rows.
 
 A row past a limit starts with `Over the limit:` in its Reason. Under the table, for each over-limit row, in this message, the count the move makes against the limit and the cards already there (`ID`, title, `Status`; for Projects the Team, for Tasks who they are assigned to). Then the one question, "Write these n moves?" worded so "yes" accepts it, and where any row is over a limit, "including the n past a limit?".
 
