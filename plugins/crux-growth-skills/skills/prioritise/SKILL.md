@@ -30,11 +30,11 @@ Query, each with a filter and to the end of its pages:
 - **Initiatives** with `Status` not `Done`.
 - **Objectives** with `Status` not `Dropped`, for their `Team`, and **Teams**, for their `Members` and `Lead`.
 
-Ask for the title, `ID`, `Status`, last edited time and the properties the later steps use (`Priority`, `Initiative`, `Project`, `Due`, `Owned by`, `Assigned to`, `Runs as`, `Type`, and on an Experiment `Impact`, `Confidence` and `Ease`, since `ICE` is a formula no read returns). Relate each Task to its Project and each Project to its Initiative by `ID`; where a Task's Project is not in the read (it is `Done` or `Archived`), fetch that Project for its `Status`. Then find each Project's Team down the chain (Project → `Initiative` → `Objective` → `Team`, as `references/wip-limits.md` sets out), fetching an Initiative or Objective that is not in the read. A Project whose chain reaches no Team is grouped under no team, with the missing link noted. Fetch the page of every Task at `Blocked` and read its `Blocked by` section.
+Ask for the title, `ID`, `Status`, last edited time and the properties the later steps use (`Priority`, `Initiative`, `Project`, `Due`, `Owned by`, `Assigned to`, `Runs as`, `Type`, and on an Experiment `Impact`, `Confidence` and `Ease`, since `ICE` is a formula no read returns). Relate each Task to its Project and each Project to its Initiative by `ID`; where a Task's Project is not in the read (it is `Done` or `Archived`), fetch that Project for its `Status`. Then find each Project's Team down the chain (Project → `Initiative` → `Objective` → `Team`, as `references/wip-limits.md` sets out), fetching an Initiative or Objective that is not in the read. A Project whose chain reaches no Team is grouped under no team, with the missing link noted. For each Project at `Idea`, read its Initiative's `Plan` table (heading `Plan` on the Initiative's page, as `references/initiative-contract.md` sets it out), fetching each such Initiative's page once, and note the Project's `ID` row in it and the Project on each row before it; the Project's own `Why` is read in step 5. An Initiative with no `Plan` table, or a Project with no row in it, passes nothing over. Fetch the page of every Task at `Blocked` and read its `Blocked by` section.
 
 Tell the user in one line what was read: how many Projects, Tasks, Initiatives and Teams.
 
-**Done when** every page of every query has been read, every Task has its Project's `Status` where it has a Project, every Project has its Team or its missing link, every Task at `Blocked` has its `Blocked by` read, and the line of counts is sent.
+**Done when** every page of every query has been read, every Task has its Project's `Status` where it has a Project, every Project has its Team or its missing link, every Project at `Idea` has its Plan row or the note that it has none, every Task at `Blocked` has its `Blocked by` read, and the line of counts is sent.
 
 ## 3. Report the work in flight
 
@@ -64,6 +64,13 @@ Serves the principle Seek impact: effort goes first to the Initiatives in troubl
 
 Take the Candidates: Projects at `Idea`, and Ready Tasks whose Project is at `Prioritised` or `In progress` or who have no Project. Read the `Blocked by` of each Ready Task that would rank in the first ten; one whose `Blocked by` names an open Task (not `Done` or `Archived`) or an open question is passed over, said so under the table, and the next Task takes its place.
 
+A Project Candidate that would rank in the first ten is passed over the same way, said so under its table with the reason, and the next Project takes its place, in two cases:
+
+- its Plan row comes after a row whose Project is open (not `Done` or `Archived`): the reason names that Project; or
+- the `Why` on its own page, which is read for each Project that would rank in the first ten, says another open Project unblocks it: the reason names that Project.
+
+A Plan row that reads `Not filed` has no Project and passes nothing over.
+
 Rank each board's Candidates by these rules, each deciding only what the rule above leaves tied:
 
 1. The Initiative the card serves, through its Project or directly, at `At risk` or `Off track` before any other `Status`, and before a card with no Initiative.
@@ -73,7 +80,7 @@ Rank each board's Candidates by these rules, each deciding only what the rule ab
 
 Cards still tied keep the order the board returned them in. Show the two tables in `references/prioritise-layout.md`.
 
-**Done when** every Candidate is ranked, every row of a table states the rule that placed it, every passed-over Task is named with its blocker, and the count of rows not shown is stated.
+**Done when** every Candidate is ranked, every row of a table states the rule that placed it, every passed-over Task is named with its blocker, every passed-over Project with the open Project that comes first, and the count of rows not shown is stated.
 
 ## 6. Propose the moves and write on a yes
 
@@ -83,15 +90,17 @@ Build the Proposal as one table in `references/prioritise-layout.md`, in this or
 
 1. A move for each Stranded Task, as the flag's action: the Task back to `Idea`, unless item 2 below pulls its Project to `Prioritised`, which ends the strand.
 2. Pulls from step 5, in rank order, for each limit as far as Room allows: a Project against its Team's Room, a Task against its assignee's. A Task pulled into `In progress` whose Project is at `Prioritised` brings the Project's move to `In progress` with it. Where a limit has no Room, propose its top-ranked Candidate once, named as an Over-limit move; propose no other card to make way for it.
+
+   Where the user's request names a move (a Project to `Prioritised`, a Task into `In progress`), the Proposal holds that move and what it brings with it, and no Room pull: a Task brings its Project's move to `In progress` where that Project is at `Prioritised`, a Project named for `In progress` brings its first Ready Task that is not passed over, and either brings an owner by item 3. A named card that step 5 passed over is proposed all the same, with the passed-over reason in its Reason column, and a named move past a limit is an Over-limit move. The Room pulls that would otherwise have been rows are listed under the table as "Also ready to pull", for the user to ask for by name. With no move named, item 2 runs as written.
 3. An owner for each moved card that has none or several: propose exactly one person from its Team's `Members`, the Lead first where the user names nobody, in the Owner column. A person the user names who is not in `Members` is a warning: say so, offer to add them to the Team's `Members`, and carry on either way. A card whose `Owned by` or `Assigned to` holds several people is not written until the user says which one person owns it.
 
-Count each row by `references/wip-limits.md`, together with every row above it. Show the count after each row, the cards already in flight under each Over-limit move, and the dates each row will write. Then ask once: "Write these n moves?", adding "including the n past a limit?" where any row is over one.
+Count each row by `references/wip-limits.md`, together with every row above it. Show the count after each row, the cards already in flight under each Over-limit move, and the dates each row will write. With a move named, show the Also ready to pull list under the table, as `references/prioritise-layout.md` sets out. Then ask once: "Write these n moves?", adding "including the n past a limit?" where any row is over one.
 
 Wait for the user's answer. "Yes" writes every row; "just write it" is the same. The user may name rows to leave out, change a row's target `Status`, or add a move: a move added or changed is counted again, with the rows around it, and an Over-limit move that was not shown as one waits for a yes of its own. On "no", or no answer, write nothing and say so.
 
 Write each agreed row, in order: update the card's `Status`, its one agreed owner where the row carries an Owner, and `Started on` to today on a move into `In progress` or `Done on` to today on a move into `Done`, as `references/wip-limits.md` sets out. Add a person to a Team's `Members` only on the user's yes. Write no other property. Read each card back.
 
-**Done when** every row is recorded as written, left out or not written; every written card reads back at the agreed `Status` with the dates its move sets and exactly one owner; no card was written without the user's yes; and no property other than `Status`, `Started on`, `Done on` and an agreed `Owned by` or `Assigned to` was changed.
+**Done when** with a move named, the Proposal holds that move and what it brings with it and every Room pull is under it as Also ready to pull; every row is recorded as written, left out or not written; every written card reads back at the agreed `Status` with the dates its move sets and exactly one owner; no card was written without the user's yes; and no property other than `Status`, `Started on`, `Done on` and an agreed `Owned by` or `Assigned to` was changed.
 
 ## 7. Report
 
