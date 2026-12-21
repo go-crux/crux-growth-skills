@@ -140,7 +140,7 @@ accepts it.
 Serves the principle Seek impact: the few directions worth a quarter, chosen on evidence.
 
 Draft the Objectives still to be drafted (step 3's number), at least the Objective count's lower limit
-where none are carried. Each has the phrase for its `Objective`, the Weakest step it answers, the
+where none are carried, kept or re-worded. Each has the phrase for its `Objective`, the Weakest step it answers, the
 `Why`, and the evidence it rests on: each `LRN-n`, `INS-n` and `ISS-n` cited by `ID` and title, or the team-supplied
 context from step 4. Where the evidence for a draft is thin, say so on it and do not invent a citation.
 
