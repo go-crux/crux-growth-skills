@@ -180,7 +180,7 @@ What a test will settle is folded into the approach rather than listed as an ope
 **Cut a Project into Tasks** (`to-tasks`) breaks a scoped Project into Tasks, each with what to do,
 when it is done, what blocks it, who runs it and a due date scheduled back from the Project's. Work that
 tests an idea becomes a fully scoped Experiment with a hypothesis, scored on ICE, with its nearest lever named
-and a done-when that checks the scores. A duplicate Task is reported as a gap rather than written again.
+and a done-when that checks the scores. An open question that an Experiment will settle is sent back to `to-projects` rather than left blocking a Task.
 
 **Prioritise the board** (`prioritise`) reads your Projects and Tasks against your work-in-progress
 limits and says what is stale, stuck or blocked, then proposes what to pull next. It only advises: nothing
