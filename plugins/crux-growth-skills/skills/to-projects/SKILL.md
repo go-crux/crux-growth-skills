@@ -7,8 +7,9 @@ description: Scope a Project in the team's growth system. Use when the user asks
 
 Leave the team with a Project on Projects whose page body holds all ten sections of the project contract,
 each grounded in a read of the system or an answer the user gave, with every unknown an Open question that
-has an owner, a date and the work it blocks. An idea too big for one Project becomes an agreed Sequence of
-stub Projects under one Initiative, the first fully scoped. The user sees only the chat and their Notion,
+has an owner, a date and the work it blocks (or a line of `Approach` where a planned test settles it). An
+idea too big for one Project becomes an agreed Sequence of stub Projects under one Initiative, the first
+fully scoped. The user sees only the chat and their Notion,
 never this skill or its references: say what was found and what will be written in plain words, and never
 name a file, a key or a tool.
 
@@ -137,8 +138,9 @@ answer, never fill it with a plausible value.
 An unanswered Question becomes an Open question: written with an owner, a date and the work it blocks. One
 that blocks no work is dropped, or its point moves into `Scope`. One that a test the `Approach` already plans
 would settle is not written as an Open question: fold it into that test's line in `Approach`, naming the
-unknown and what the result decides, and tell the user it was folded in and why. A choice that binds beyond this Project is
-written in `Decisions` and listed in the report as a Decision to log through the capture skills.
+unknown and what the result decides, and tell the user it was folded in and why. A choice that binds beyond
+this Project is written in `Decisions` and listed in the report as a Decision to log through the capture
+skills.
 
 Agree the Project's `Due` as one Question once the outcome is settled, with its derivation from the
 Initiative's `Target date` and the Project's place in the Plan (the Dates rules). On an existing Project ask
@@ -156,8 +158,9 @@ written until the user says which one person owns it.
 Fold each answer in, and repeat until the Frontier is empty.
 
 **Done when** every section can be written from a read or an answer, the `Due` is agreed or left blank by
-rule, `Owned by` is one agreed person (or blank, with the reason), every unknown is an Open question with an owner, a date and the work it blocks (or sits in the `Approach` line of the test that settles it), and the Frontier is
-empty.
+rule, `Owned by` is one agreed person (or blank, with the reason), every unknown is an Open question with an
+owner, a date and the work it blocks (or sits in the `Approach` line of the test that settles it), and the
+Frontier is empty.
 
 ## 5. Write the ten sections
 
