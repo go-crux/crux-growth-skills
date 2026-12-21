@@ -4,7 +4,7 @@ What an Initiative's page body holds, so every Project under it inherits one pla
 
 ## What the page is for
 
-An Initiative is a workstream that moves one Objective, with one owner and one Key result, spanning several Projects. Its row holds the fields (`Key result`, `Target`, `Target unit`, `Target date`, `Quarter`, `Why`, `Owned by`, `Status`, `Objective`). Its **page body holds the plan the Projects inherit**: the shape of the work, its sequence, and the context every Project under it would otherwise rediscover.
+An Initiative is a workstream that moves one Objective, with one owner, named as its one Key result with its number in the title, spanning several Projects. Its row holds the fields (`Key result`, which is only the baseline and how the result is read, `Target`, `Target unit`, `Target date`, `Quarter`, `Why`, `Owned by`, `Status`, `Objective`). Its **page body holds the plan the Projects inherit**: the shape of the work, its sequence, and the context every Project under it would otherwise rediscover.
 
 - **The primary reader is whoever scopes the Projects**, a person or a skill. Write for them: concrete, sourced, with numbers and object names transcribed rather than summarised.
 - **A short overview sits on top for people**, so somebody opening the page cold gets it in one read.

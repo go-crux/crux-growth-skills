@@ -97,13 +97,13 @@ Its page body is the evidence behind it: the weak steps, and the Learnings, Insi
 
 Icon: 🎯
 
-A workstream that moves one Objective, with one Key result, the KR of an OKR. 3 to 5 per Objective.
+A workstream that moves one Objective, named as its one Key result, the KR of an OKR. 3 to 5 per Objective.
 
 | Property | Type | Notes |
 |---|---|---|
-| `Initiative` | title | |
+| `Initiative` | title | the Key result, with its number: "Sign 4 new retainers" |
 | `Objective` | relation → Objectives | the dual of `Objectives.Initiatives` |
-| `Key result` | rich text | |
+| `Key result` | rich text | the baseline and how the result is read: "baseline 0 this quarter; counted at signing" |
 | `Target` | number | |
 | `Target unit` | rich text | |
 | `Target date` | date | |

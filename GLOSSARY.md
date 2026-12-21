@@ -34,7 +34,7 @@ The skills that run a growth team's operating rhythm on its own Notion: plan, pr
 
 - **Objective**: where the team must get to in a quarter, the Objective of an OKR: qualitative, ambitious and memorable, with no number in it, such as "make repeat purchase our engine of growth". 2 to 3 per team, 3 to 5 for the whole company. Chosen by `/to-objectives` from the growth model's weakest steps and the team's learnings, insights and issues; a row on Objectives. Aimed at a quarter, it often runs into a second. _Avoid_: goal, priority, strategy, OKR (the pair as a whole: here the Objective and its Initiatives' Key results).
 
-- **Key result**: an Initiative's own measurable outcome, the KR of an OKR, with `Target`, `Target unit` and `Target date`; 3 to 5 initiatives, each with one key result, serve an Objective. _Avoid_: goal, KPI, target (that is the number inside it).
+- **Key result**: an Initiative's own measurable outcome, the KR of an OKR, which is its title with the number in it ("Sign 4 new retainers"), aimed at by `Target`, `Target unit` and `Target date`; the `Key result` property holds only its baseline and how it is read; 3 to 5 initiatives, each with one key result, serve an Objective. _Avoid_: goal, KPI, target (that is the number inside it).
 
 - **Growth model**: the brand's chain of steps from first contact to repeat purchase, with the conversion rate between each; the ecommerce lever tree by default, any funnel the user states otherwise (a B2B pipeline included). Its weakest steps are where Objectives come from. _Avoid_: funnel (one part of it), flywheel.
 
@@ -42,7 +42,7 @@ The skills that run a growth team's operating rhythm on its own Notion: plan, pr
 
 - **Schema version**: the number on the Settings page saying which schema the brand's databases carry. A skill that needs a newer one stops and says to re-run `/setup-growth-system`, which only ever adds. _Avoid_: migration, upgrade.
 
-- **Initiative**: a workstream that moves one Objective, carrying one Key result and an owner; 3 to 5 serve each Objective. Its page body is the plan its Projects inherit. Projects hang from it. _Avoid_: epic, theme, bucket, AOB.
+- **Initiative**: a workstream that moves one Objective, named as its one Key result and carrying an owner, and matched on re-plan by its `INI-n`; 3 to 5 serve each Objective. Its page body is the plan its Projects inherit. Projects hang from it. _Avoid_: epic, theme, bucket, AOB.
 
 - **Carry**: at a quarter's start, keeping an Objective or Initiative for the new quarter by adding it to the row's `Quarter`, instead of marking it Done or Dropped. One row keeps its whole history. _Avoid_: roll over, duplicate, re-create.
 
