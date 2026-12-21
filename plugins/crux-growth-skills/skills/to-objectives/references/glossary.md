@@ -4,7 +4,9 @@ The terms `SKILL.md`, `growth-model.md` and `objectives-layout.md` use beyond th
 
 - **The quarter**: the quarter this run sets Objectives for, written `2027 Q1`. The user names it; otherwise it is the calendar quarter holding today's date, or the next one when fewer than four weeks of it remain. _Avoid_: period, cycle, sprint.
 
-- **Last quarter's Objectives**: every Objective at `Status` Active whose `Quarter` does not hold the quarter, with its Initiatives. Step 3 closes them first. _Avoid_: old objectives, backlog.
+- **Objective count**: how many Objectives a Team holds for the quarter: 2 to 3, or 3 to 5 for the Team called Company (the whole business). Counted per Team: carried Objectives and Active Objectives already on the quarter count, those on another Team do not. _Avoid_: quota, cap.
+
+- **Last quarter's Objectives**: every Objective on the Team at `Status` Active whose `Quarter` does not hold the quarter, with its Initiatives. Step 3 closes them first. _Avoid_: old objectives, backlog.
 
 - **Cold start**: a run where Learnings, Insights and last quarter's Objectives are all empty, so the system has nothing to ground a draft in. Step 4 asks for context once. _Avoid_: first run (a system with history can still be cold on the subject).
 
