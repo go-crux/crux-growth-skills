@@ -294,5 +294,5 @@ Views are for people. A skill never reads or depends on one (see "Finding the sy
   3. Otherwise, the first in the list.
 
   Where none counts, or the connector cannot create a page in a teamspace, the page is created private, at the top level of the user's own pages, never under another page. It holds the Settings page, the nine databases, the Strategy map and an explainer.
-- **Strategy map**: a page under the Growth system page, titled `Strategy map`, icon 🧭. Setup creates it with no sections. `/to-objectives` writes one `## <quarter>` section per quarter (`## 2027 Q1`), as a second-level heading, newest on top: that quarter's Growth model snapshot table, its weakest steps, and links to that quarter's Objective rows. An older quarter's section is never edited.
+- **Strategy map**: a page under the Growth system page, titled `Strategy map`, icon 🧭. Setup creates it with no sections. `/to-objectives` writes one `## <quarter>` section per quarter (`## 2027 Q1`), as a second-level heading, newest on top: that quarter's Growth model snapshot table, its weakest steps, and links to that quarter's Objective rows. An older quarter's section is never edited. `/to-initiatives` appends a mark to the end of a Candidate Initiative's line in the quarter's section, and edits nothing else on the page.
 - **Settings page**: icon ⚙️; see "The Settings page".
