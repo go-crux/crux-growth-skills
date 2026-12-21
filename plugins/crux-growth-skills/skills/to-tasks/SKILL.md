@@ -98,9 +98,10 @@ the Project; only decisions go to the user.
    by `references/experiment-scoping.md`: settle the variants, the primary KPI and the baseline from the
    Project, and ask the user a Question, one at a time with a recommendation, for only what the Project
    leaves open. Score `Impact`, `Confidence` and `Ease`, with Confidence taken from the Learnings the
-   Project's `Why` cites. Write the hypothesis, `Test KPI`, `Lever` and the experiment doc, and check its
-   claims. An Experiment's body is the experiment doc, then `Done when` and `Blocked by`. A Question the user
-   leaves unanswered becomes a flagged unknown in the doc, never a filled one.
+   Project's `Why` cites. Write the hypothesis, `Test KPI`, `Lever` (the nearest option where the growth model is
+   not ecommerce, with the choice explained in the doc) and the experiment doc, and check its claims. An
+   Experiment's body is the experiment doc, then `Done when` and `Blocked by`. A Question the user leaves
+   unanswered becomes a flagged unknown in the doc, never a filled one.
 8. **`Due`**: schedule every Task back from the Project's `Due` along the `Blocked by` chain by the Dates
    rules in `references/project-contract.md`, noting each derivation: a Task is due before every Task that
    names it, and on or before the Project's `Due`; an Experiment's `Due` is its Verdict date; a post-launch
@@ -181,8 +182,9 @@ Add a person outside the Team's `Members` to `Members` only on the user's yes. W
 written back.
 
 **Done when** every Task reads back with its `ID`, `Type`, `Project`, `Runs as`, one `Assigned to`, agreed `Due` and its
-headings verbatim; every entry under a `Blocked by` that names a Task is the `ID` of a Task under this
-Project; and every Task left untouched is as it was.
+headings verbatim; every Experiment's `Impact`, `Confidence` and `Ease` as scored; every entry under a
+`Blocked by` that names a Task is the `ID` of a Task under this Project; and every Task left untouched is as it
+was.
 
 ## 6. Write the `## Tasks` checklist
 

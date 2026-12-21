@@ -41,7 +41,7 @@ Two tables, because the limits differ: Projects to Prioritise, then Tasks to pul
 | Card | `ID` and title; a Task also shows its Project |
 | Initiative | its title and `Status`, or `None` |
 | Priority | the Project's `Priority`, or blank |
-| ICE | the Experiment's `ICE`, or blank |
+| ICE | the average of the Experiment's `Impact`, `Confidence` and `Ease`, or blank unless all three are set |
 | Due | the date, or blank |
 | Why here | the first rule that put it above the next card, in a few words (`Initiative Off track`, `P1 over P2`, `ICE 4.0 over 3.3`, `Due 3 Dec before 10 Dec`, `tie, board order`) |
 

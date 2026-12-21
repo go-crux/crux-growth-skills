@@ -163,7 +163,7 @@ Experiment-only properties, blank on a Task by design:
 | `Impact` | number | 1 to 5 |
 | `Confidence` | number | 1 to 5 |
 | `Ease` | number | 1 to 5 |
-| `ICE` | formula | the average of `Impact`, `Confidence` and `Ease`; blank unless all three are set, because Notion reads an empty number as 0 |
+| `ICE` | formula | the average of `Impact`, `Confidence` and `Ease`; blank unless all three are set, because Notion reads an empty number as 0. Notion computes it, and its value can't be read back by a query or a fetch, so skills check `Impact`, `Confidence` and `Ease` instead |
 | `Outcome` | select | Win, Loss, Inconclusive, Invalid |
 | `Learnings` | relation → Learnings | dual, shown on Learnings as `Experiments` |
 

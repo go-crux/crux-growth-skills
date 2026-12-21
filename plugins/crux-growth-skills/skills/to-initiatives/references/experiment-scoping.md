@@ -1,6 +1,6 @@
 # Experiment scoping
 
-How a Task of `Type` Experiment is scoped: the test is settled before it is scored, scored on ICE, written as a hypothesis and an experiment doc, and checked for claims. Any skill that cuts or runs an Experiment reads this one file. Terms are in `growth-system-glossary.md`; the properties are those of Tasks in `notion-schema.md`; the Task contract and the Dates rules are in `project-contract.md`.
+How a Task of `Type` Experiment is scoped: the test is settled before it is scored, scored on ICE, given a `Lever`, written as a hypothesis and an experiment doc, and checked for claims. Any skill that cuts or runs an Experiment reads this one file. Terms are in `growth-system-glossary.md`; the properties are those of Tasks in `notion-schema.md`; the Task contract and the Dates rules are in `project-contract.md`.
 
 An **Experiment** is a Task of `Type` Experiment (ADR-0020), cut under a Project. A Project may be a series of experiments; each is still a Task under it. It carries the experiment properties (`Hypothesis`, `Test KPI`, `Lever`, `Impact`, `Confidence`, `Ease`, the `ICE` formula, `Outcome`, `Learnings`) and the experiment doc in its body. Most Tasks are not Experiments and never open this file.
 
@@ -31,6 +31,16 @@ Each of the three is scored 1 to 5 and written to `Impact`, `Confidence` and `Ea
 - **Impact.** If it wins, how far does it move the primary KPI? 5 = a step change; 3 = a useful lift; 1 = marginal.
 - **Confidence.** How strong is the evidence that it will win? 5 = prior data, or proven elsewhere; 3 = a plausible mechanism; 1 = a hunch. A Learning behind the idea is what moves this: score from the Learnings the Project's `Why` cites, and cite the `ID` beside the score.
 - **Ease.** How cheap and fast to ship and run? 5 = hours, no dependencies; 3 = a few days; 1 = a new build, or a dependency on someone outside the team.
+
+## The lever
+
+`Lever` is one of New customers, Returning customer orders or Order value. Where the team's growth model is not ecommerce, pick the nearest one and say so in the experiment doc, under *Description*, with the reason:
+
+- New clients → New customers.
+- Repeat or expansion revenue → Returning customer orders.
+- Deal or order size → Order value.
+
+Never leave `Lever` blank because the model is not ecommerce, and never add an option to fit it.
 
 ## The hypothesis
 
@@ -100,8 +110,8 @@ The check runs over the doc as written rather than the idea as pitched, so a cla
 
 ## Done when (an Experiment is scoped)
 
-- `Impact`, `Confidence` and `Ease` are all set, and `ICE` reads back as their average.
+- `Impact`, `Confidence` and `Ease` are all set, and read back as agreed. `ICE` is a formula Notion computes, and neither a query nor a fetch returns its value, so never ask for it back.
 - The hypothesis is one sentence in the three-part form, and its *because* would still be a reason if the *then* were deleted.
 - All five doc sections have content, `Results & Key Learnings` is left as a scaffold, and every unknown in the plan is flagged rather than filled.
 - Every claim in the doc has either cleared the brand's guidance or is listed under *Claims to substantiate before launch*.
-- `Hypothesis`, `Test KPI` and `Lever` are set on the Task, `Hypothesis` and `Test KPI` matching the doc, and `Due` is the verdict date.
+- `Hypothesis`, `Test KPI` and `Lever` are set on the Task, `Hypothesis` and `Test KPI` matching the doc, `Lever` is the nearest option where the growth model is not ecommerce and the doc says so, and `Due` is the verdict date.
