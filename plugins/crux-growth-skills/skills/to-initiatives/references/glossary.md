@@ -8,7 +8,7 @@ The terms `SKILL.md` and `initiatives-layout.md` use beyond the growth system's 
 
 - **Carried Objective**: one of the quarter's Objectives whose `Quarter` also holds an earlier quarter. Its Initiatives from that earlier quarter are reviewed first. _Avoid_: old objective, rollover.
 
-- **Carry review**: step 3, where each Initiative under a Carried Objective, or under an Objective closed last quarter, is Carried, closed as Done, or closed as Dropped, before any new Initiative is drafted. _Avoid_: clean-up, triage.
+- **Carry review**: step 3, where each Initiative at a `Status` other than Done is Carried, closed as Done, or closed as Dropped, before any new Initiative is drafted, when either its `Quarter` does not hold the quarter and it sits under a Carried Objective or an Objective no longer Active, or its `Quarter` holds the quarter and its `Objective` is not Active. Carrying an Initiative under an Objective no longer Active re-points `Objective` to one the user names; for the second, that is the whole of the Carry. _Avoid_: clean-up, triage.
 
 - **Dropped Initiative**: an Initiative the team stops without finishing. Initiatives has no Dropped status, so it is set to Done and its `Why` gains the line `Dropped <quarter>: <reason>`. _Avoid_: cancelled, archived.
 
@@ -23,6 +23,8 @@ The terms `SKILL.md` and `initiatives-layout.md` use beyond the growth system's 
 - **Named gap**: a field the reads and the user's answers leave without a source, written down as open and put to the user, never filled with the nearest plausible value. _Avoid_: assumption, TBD.
 
 - **Class**: where a proposed Initiative or a live row stands against the Initiatives on the quarter: New, Unchanged, Changed or Unsourced. Step 5 defines each, matching on `INI-n` first and on title only for a draft with none. _Avoid_: status (that is the row's `Status`), diff.
+
+- **Unsourced**: a Class for a live row on the quarter whose `Objective` is blank or sits on another quarter's Objectives. A row under an Objective that is no longer Active is reviewed in the Carry review, so it never reaches this Class. Reported and left alone, never archived. _Avoid_: orphan.
 
 - **Rename**: a proposed title with no `INI-n` that differs from the title of the live row covering the same work (the same Objective and the same Weakest step). A draft that carries an `INI-n` is never a Rename, whatever its title says: a changed number in the title is a Changed field. Never applied silently: the user confirms it. _Avoid_: retitle, re-key.
 
