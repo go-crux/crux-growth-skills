@@ -43,7 +43,7 @@ Run the context load in `references/context-load.md`, all five reads. The subjec
 Objectives: pass 2 of reads 2 to 4 opens the rows on any lever or channel their titles and `Why` name.
 Read 5 is Initiatives with `Status` not Done: pass 1 asks for the title, `ID`, `Status`, `Quarter` and
 `Objective`; pass 2 opens each one that is under one of the quarter's Objectives or that step 3 applies to,
-and its title, `Key result`, `Target`, `Target unit`, `Target date`, `Why` and `Owned by` are the before state
+and its title, `Key result`, `Target`, `Target unit`, `Target date`, `Why`, `Owned by` and page body are the before state
 for step 5, each keyed by its `INI-n`. Initiatives on other quarters that step 3 does not apply to are history:
 count them and open none in full. Name what each read showed, empty reads
 included, as obligation 1 says.
@@ -136,8 +136,16 @@ anything delivered after D lands next quarter. Where the feeders' ramp-up cannot
 the quarter, recommend counting the event instead (a signing, a go-live), and change the title and `Target
 unit` to match.
 
+Put what a redrafted body would keep to the user in a last Round of its own, after the answers above, so step 6
+writes only agreed text. It covers each Initiative whose body already holds content and that step 6 will
+redraft: a row a draft revises, and any row whose body lacks one of the six headings. List every `## Plan` row and every Open
+question the body holds, and ask Keep, Change or Drop for each, recommending Keep where the context load supports it
+(its Project or Decision is still live) and Change or Drop where the context load contradicts it. A Change
+carries the user's new wording. Every other fact on the page stays in its nearest section without being asked
+about.
+
 **Done when** every Objective has 3 to 5 agreed Initiatives (live and Carried rows counted), every field
-is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, every Lagging Key result has had its feeders named and its `Target date` tested against their ramp-up, every Candidate Initiative offered carries one of the three answers, and the Frontier
+is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, every Lagging Key result has had its feeders named and its `Target date` tested against their ramp-up, every Candidate Initiative offered carries one of the three answers, every Plan row and Open question a redrafted body would keep carries Keep, Change or Drop, and the Frontier
 is empty.
 
 ## 5. Match before write
@@ -199,7 +207,9 @@ Write on the answers, in this order, as `references/initiatives-layout.md` fixes
    `heading_2` blocks, because a markdown write drops headings, drafted from the Objective, the context
    load, the Strategy map section and any source handed over, holding to the Level test. A blank body is
    written whole on the yes. A body with anything on it is proposed section by section and changes on the
-   user's confirmation only, every fact already there kept in its nearest section. An Unchanged row whose
+   user's confirmation only, every fact already there kept in its nearest section, except that each Plan row
+   and Open question carries its step 4 answer: Keep as it is, Change as the user worded it, and Drop not
+   written at all. An Unchanged row whose
    body already holds all six headings is not redrafted.
 5. **The Candidate marks**, last, as `references/initiatives-layout.md` fixes: on the quarter's `## <quarter>` section of
    the Strategy map (`strategy_map_page`), append to the line of each Candidate Initiative step 4 settled, and
@@ -216,7 +226,7 @@ verbatim and in order, and each Candidate mark at the end of its own line with e
 back again.
 
 **Done when** every row reads back with its `INI-n` and every field as agreed, every written body shows all
-six headings verbatim and in order, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
+six headings verbatim and in order and holds no Plan row or Open question the user dropped, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
 
 ## 7. Report
 
