@@ -12,7 +12,7 @@ What step 8 writes, with its headings fixed so two quarters, and two brands, rea
 | `Team` | the chosen Team's row on Teams, exactly one; `Owned by` is never written, because the Team owns the Objective |
 | `Why` | one or two sentences: the Weakest step it answers and what the evidence says |
 
-`Why` of a row closed as Dropped keeps its text and gains one line at the end: `Dropped <quarter>: <reason>`.
+`Why` of a row closed as Dropped, or replaced, keeps its text and gains one line at the end: `Dropped <quarter>: <reason>`.
 
 ## An Objective's page body
 
@@ -23,7 +23,7 @@ Four second-level headings, in this order, written as explicit `heading_2` block
 3. `## Insights`: each `INS-n` cited, with one line on what customers say.
 4. `## Issues`: each `ISS-n` cited, with one line on why it bears on this Objective.
 
-A heading with nothing under it reads `None cited.` A context the user supplied in a cold start, with no row behind it, goes under the heading it bears on as "Supplied by the team: <one line>".
+A heading with nothing under it reads `None cited.` In a cold start, context the user supplied, with no row behind it, goes under `## Weak steps` as "Supplied by the team: <one line>", unless it is plainly a learning, an insight or an issue, in which case it goes under `## Learnings`, `## Insights` or `## Issues`. A heading where nothing is cited keeps `None cited.`
 
 ## The Strategy map section
 
@@ -38,6 +38,6 @@ One section per quarter, at the top of the Strategy map page, above the newest e
 
    One row per step of the chain, then one row for order value where the model has one. `Now` and `Comparison` carry the figures as the Comparison glossary entry sets them, with `estimated` after any estimated figure and "No data" where none exists. `Weakest` reads "Weakest" on each Weakest step and is empty on the rest.
 4. One paragraph: `Weakest steps:` and each by name with its one-line reason.
-5. One explicit `heading_3` block per Team, `### Growth` for a Team named Growth, then a bulleted list under it: one bullet per Active Objective of that Team on the quarter, carried ones included, as a mention of its row, with a nested bullet `Candidate Initiative: <title>, <one line on the step and the Key result it might own>` for each Candidate Initiative that would serve it. A quarter with no Candidate Initiative has no nested bullets.
+5. One explicit `heading_3` block per Team, `### Growth` for a Team named Growth, then a bulleted list under it: one bullet per Active Objective of that Team on the quarter, carried, kept and re-worded ones included, as a mention of its row, with a nested bullet `Candidate Initiative: <title>, <one line on the step and the Key result it might own>` for each Candidate Initiative that would serve it. A quarter with no Candidate Initiative has no nested bullets.
 
 A later Team's run leaves the Growth model table and Weakest steps as the first run wrote them. Where its own run found rates that differ, step 7 says so and offers to replace the table and Weakest steps; they change only on the user's confirmation. A re-run for a Team whose `###` block already exists replaces that block's bullets only, on the user's confirmation in step 7, and leaves every other block as it is.

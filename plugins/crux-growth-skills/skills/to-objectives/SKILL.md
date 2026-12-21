@@ -8,7 +8,7 @@ description: Agree a team's Objectives for the quarter in the growth system. Use
 Leave one Team with its Objectives for the quarter (the Objective count), each a row on Objectives linked
 to that Team and grounded in the Growth model's Weakest steps and in the Learnings, Insights and Issues,
 and the Team's place in the quarter's section on the Strategy map page. The Team's last quarter's
-Objectives are carried, closed or dropped first. The user sees
+Objectives are carried, closed or dropped first, and each Objective already on the quarter is kept, replaced or re-worded. The user sees
 only the chat and their Notion, never this skill or its references: say what was found and what will
 be written in plain words, and never name a file, a key or a tool.
 
@@ -16,7 +16,7 @@ This skill runs the `to-objectives` row of the Who runs what table in `reference
 all five reads, with read 5 replaced by the Active Objectives and their Initiatives. It runs
 without a Growth Brain (ADR-0001). The terms Objective, Growth model, Strategy map, Key result,
 Initiative, Team, Carry, Context load and Settings page are those of `references/growth-system-glossary.md`;
-the quarter, Objective count, Last quarter's Objectives, Cold start, Rate, Comparison, Estimated, Weakest step,
+the quarter, Objective count, Last quarter's Objectives, Quarter's existing Objectives, Cold start, Rate, Comparison, Estimated, Weakest step,
 Altitude test, Candidate Initiative, Round, Frontier and Brain line are those of
 `references/glossary.md`. Use them as written. `references/notion-schema.md` is the one home of every
 property and of "Finding the system"; `references/objectives-layout.md` fixes what step 8 writes;
@@ -73,9 +73,12 @@ count that follows.
 
 Serves the principle Stay agile: a quarter's plan changes in the open, on one row with its history.
 
-Skip this step when no Active Objective on the Team lacks the quarter in `Quarter`, and say so. Otherwise show
-each of Last quarter's Objectives with its `Quarter`, its `Why` and its Initiatives' `Status`, `Key
-result` and `Target`, and propose, one recommendation each, worded so "yes" accepts it:
+This step has two branches, and runs each one that applies: the Team's Last quarter's Objectives, and the
+Team's Quarter's existing Objectives. Skip it only when neither applies, and say so.
+
+**Last quarter's Objectives.** Where an Active Objective on the Team lacks the quarter in `Quarter`, show
+each with its `Quarter`, its `Why` and its Initiatives' `Status`, `Key result` and `Target`, and propose,
+one recommendation each, worded so "yes" accepts it:
 
 - **Carry**: add the quarter to `Quarter`, keeping its earlier quarters. Recommend it where its
   Initiatives are still on track or its Weakest step is still weak.
@@ -83,14 +86,25 @@ result` and `Target`, and propose, one recommendation each, worded so "yes" acce
 - **Dropped**: set `Status` to Dropped and add the line the layout gives to `Why`. Ask for the reason
   where the user has not given one.
 
-Wait for the user's answer. Carried Objectives, and the Team's Active Objectives that already hold the
-quarter, count toward the Objective count, within the Team and no further: where they already reach
-its upper limit, no new Objective is drafted, and where they pass it, ask which to close. Initiatives under a closed Objective are left as they
+**Already on the quarter.** Where an Active Objective on the Team already holds the quarter in `Quarter`,
+show each with its `Why` and its Initiatives' `Status`, `Key result` and `Target`, and propose, one
+recommendation each, worded so "yes" accepts it:
+
+- **Keep**: leave the row as it is; it counts toward the Objective count. Recommend it.
+- **Replace**: set `Status` to Dropped and add the line the layout gives to `Why`. Ask for the reason
+  where the user has not given one. It does not count, so step 6 drafts its successor.
+- **Re-word**: the row keeps its `OBJ-n` and counts toward the Objective count. Ask for the new
+  wording of its `Objective`, and of its `Why` where that changes.
+
+Wait for the user's answer. Carried, kept and re-worded Objectives count toward the Objective count,
+within the Team and no further: where they already reach its upper limit, no new Objective is drafted,
+and where they pass it, ask which to close. Initiatives under a closed Objective are left as they
 are; `/to-initiatives` reviews them. Nothing is written yet: the answers are held for step 8.
 
-**Done when** each of Last quarter's Objectives carries the user's Carry, Done or Dropped, and the
-number of Objectives still to draft (the Objective count's upper limit, and at least its lower limit,
-minus those carried or already on the quarter) is stated.
+**Done when** each of Last quarter's Objectives carries the user's Carry, Done or Dropped, each of the
+Quarter's existing Objectives carries the user's Keep, Replace or Re-word, and the number of Objectives
+still to draft (the Objective count's upper limit, and at least its lower limit, minus those carried,
+kept or re-worded) is stated; or the step was skipped because neither branch applied.
 
 ## 4. Cold start
 
@@ -135,7 +149,7 @@ value" passes where 3 to 5 Initiatives on different steps could serve it. A draf
 settle fails: propose it as a Candidate Initiative under the Objective it would serve instead.
 
 **Done when** every draft passes the Altitude test, names its Weakest step and cites its evidence, and
-the Team's carried, already-on-quarter and drafted Objectives together fall within the Objective count.
+the Team's carried, kept, re-worded and drafted Objectives together fall within the Objective count.
 
 ## 7. Grill
 
@@ -150,7 +164,7 @@ and put any breach to the user in its Round before going on. Fold the answers in
 repeat until the Frontier is empty.
 
 Close with a summary: the quarter and the Team; each Objective with `Why`, evidence and Candidate
-Initiatives; each carried, closed or dropped row with its change; the Growth model table; and, for a
+Initiatives; each carried, closed, dropped, kept, replaced or re-worded row with its change; the Growth model table; and, for a
 Cold start with nothing supplied, that the Objectives rest on the Growth model alone. Where the Strategy
 map already holds a section for the quarter, add what the writes would do to it: the Team's heading
 added, or its block replaced, and the section's Growth model and Weakest steps left as they are unless
@@ -167,7 +181,9 @@ Serves the principle Maximise learning: the evidence goes on the row, so every l
 Write on the confirmation, in this order, laid out as `references/objectives-layout.md` fixes:
 
 1. **The updates agreed in step 3**: for each carried Objective add the quarter to `Quarter`; for each
-   Done or Dropped one set `Status` (and the `Why` line for Dropped).
+   Done, Dropped or Replaced one set `Status` (and the `Why` line for Dropped and Replaced); for each
+   re-worded one write the new `Objective`, and the new `Why` where one was agreed, on the same row, which
+   keeps its `OBJ-n`. A kept row is left as it is.
 2. **New Objectives rows**: `Quarter`, `Status` Active, `Team` (the chosen Team's row), `Why`, then the
    body as explicit `heading_2` blocks, because a markdown write drops headings. Write no `Owned by`: the
    Team owns the Objective.
@@ -190,8 +206,8 @@ as it was.
 
 ## 9. Report
 
-Tell the user, in the chat: each Objective with its `OBJ-n`, its Team and its link; each carried, done or
-dropped row; the Strategy map section's link; the Weakest steps; any Candidate Initiatives; any
+Tell the user, in the chat: each Objective with its `OBJ-n`, its Team and its link; each carried, done,
+dropped, kept, replaced or re-worded row; the Strategy map section's link; the Weakest steps; any Candidate Initiatives; any
 Strategy map blocks placed at the foot; and the Initiatives left under closed Objectives.
 Then point at `/to-initiatives` as the next step, which breaks each Objective into 3 to 5 Initiatives.
 
