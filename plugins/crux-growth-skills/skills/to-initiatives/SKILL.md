@@ -206,7 +206,7 @@ verbatim and in order, and each Candidate mark at the end of its own line with e
 back again.
 
 **Done when** every row reads back with its `INI-n` and every field as agreed, every written body shows all
-six headings verbatim and in order, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled and changes nowhere else, and each field or section left waiting is named.
+six headings verbatim and in order, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
 
 ## 7. Report
 
