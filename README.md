@@ -159,7 +159,7 @@ growth system, or send `/setup-growth-system` in Claude Code.
 
 **Agree the quarter's Objectives** (`to-objectives`) is the first step of planning your quarter in the
 growth system. It first carries, closes or drops last quarter's Objectives, then reads where your
-growth model is weakest and what your team has learned, and agrees one to three Objectives for the
+growth model is weakest and what your team has learned, and agrees two to three Objectives for the
 quarter with you, each written to your Notion. Nothing is written until you say yes.
 
 **Break the Objectives into Initiatives** (`to-initiatives`) takes the quarter's Objectives and agrees

@@ -16,7 +16,7 @@ The terms `SKILL.md`, `growth-model.md` and `objectives-layout.md` use beyond th
 
 - **Weakest step**: a step of the Growth model whose rate fell furthest in the Comparison, or, where no rate has a Comparison, the step the team's own evidence points at; at most three. Where Objectives come from. _Avoid_: bottleneck, leak, problem area.
 
-- **Altitude test**: the check that a draft is an Objective and not a Key result: a qualitative direction that 3 to 5 Initiatives on different steps could serve. A draft one metric would settle fails it, and becomes a Candidate Initiative. _Avoid_: level test (that is the Initiative's own).
+- **Altitude test**: the check that a draft is an Objective and not a Key result: qualitative, with no number in it, and something 3 to 5 Initiatives on different steps could serve. A draft one metric would settle fails it, and becomes a Candidate Initiative. _Avoid_: level test (that is the Initiative's own).
 
 - **Candidate Initiative**: a draft that failed the Altitude test, or an Initiative idea the interview surfaced, named under the Objective it would serve on the Strategy map, for `/to-initiatives` to pick up. No Initiatives row is written. _Avoid_: backlog item, idea.
 

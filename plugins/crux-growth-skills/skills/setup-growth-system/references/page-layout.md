@@ -26,19 +26,19 @@ Each Component cell is the component's name in bold, as a plain text link to its
 by the IDs in the Settings page block (the Strategy map to `strategy_map_page`). Every link here is
 a link, never a page mention or a database block, so the section reads as text. Where the connector
 cannot make a table, write each row as one paragraph in the same order, "**Component**: purpose.
-Planning cadence and triggers. Skill."; nothing is dropped.
+Examples: examples. Planning cadence and triggers. Skill."; nothing is dropped.
 
-| Component | Purpose | Planning cadence and triggers | Skill |
-|---|---|---|---|
-| Objective | A quarter's qualitative direction, served by 3 to 5 Initiatives | Quarterly, at the quarter's start | `/to-objectives` |
-| Strategy map | Each quarter's growth model, its weakest steps and links to its Objectives | Quarterly, with the Objectives | `/to-objectives` |
-| Initiative | A workstream serving one Objective, with one Key result | Quarterly, after the Objectives | `/to-initiatives` |
-| Project | The whole context of one piece of work | When an Initiative's next piece of work starts | `/to-projects` |
-| Task | The action a person or Claude does; an Experiment is a Task that tests a hypothesis | When a Project is prioritised; the board triaged with `/prioritise` | `/to-tasks` |
-| Issue | An open problem nobody has the answer to yet | As one comes up | Coming soon |
-| Decision | A choice the team complies with; a new one supersedes an old one, never edits it | When one is settled: the outcome of a meeting, of an email or Slack thread, an Issue closed, a test result acted on, a project close-out | Coming soon |
-| Learning | What the team concluded, rated on the evidence ladder | After a test result, customer survey, aggregated review findings or a piece of analysis | Coming soon |
-| Insight | What customers say, in their own words | When customer evidence comes in: surveys, aggregated reviews, interviews, support tickets | Coming soon |
+| Component | Purpose | Examples | Planning cadence and triggers | Skill |
+|---|---|---|---|---|
+| Objective | Where the team must get to this quarter. It's the Objective in an OKR: qualitative, ambitious and easy to remember, with no number in it. Set 2 to 3 per team, and 3 to 5 for the whole company | "Make repeat purchase our engine of growth"; "Improve Meta Ads acquisition efficiency" | Quarterly, at the quarter's start | `/to-objectives` |
+| Strategy map | Each quarter's growth model, its weakest steps and links to its Objectives | "2027 Q1: repeat purchase is the weakest step, with only 18% of first-time buyers ordering again within 90 days" | Quarterly, with the Objectives | `/to-objectives` |
+| Initiative | A workstream that moves one Objective. It carries one Key result, the KR in an OKR: a measurable outcome with a baseline and a target. Set 3 to 5 per Objective | "Lift 90-day repeat rate from 18% to 24% with a post-purchase programme"; "Build an ad production system for Meta Ads, from 10 new ads a month to 30" | Quarterly, after the Objectives | `/to-initiatives` |
+| Project | The whole context of one piece of work | "Launch a replenishment email flow timed to the 60-day reorder window" | When an Initiative's next piece of work starts | `/to-projects` |
+| Task | The action a person or Claude does; an Experiment is a Task that tests a hypothesis | "Write the flow's three emails"; Experiment: "Test free shipping against 10% off on the second order" | When a Project is prioritised; the board triaged with `/prioritise` | `/to-tasks` |
+| Issue | An open problem nobody has the answer to yet | "Subscribers cancel after their second delivery and we don't know why" | As one comes up | Coming soon |
+| Decision | A choice the team complies with; a new one supersedes an old one, never edits it | "No discount over 15% outside Black Friday" | When one is settled: the outcome of a meeting, of an email or Slack thread, an Issue closed, a test result acted on, a project close-out | Coming soon |
+| Learning | What the team concluded, rated on the evidence ladder | "Free shipping lifts second orders more than 10% off (two tests)" | After a test result, customer survey, aggregated review findings or a piece of analysis | Coming soon |
+| Insight | What customers say, in their own words | "I always run out before I remember to reorder" | When customer evidence comes in: surveys, aggregated reviews, interviews, support tickets | Coming soon |
 
 **## The four principles**
 

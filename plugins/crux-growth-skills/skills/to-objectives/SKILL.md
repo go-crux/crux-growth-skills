@@ -5,7 +5,7 @@ description: Agree the quarter's Objectives in the team's growth system. Use whe
 
 # Agree the quarter's Objectives
 
-Leave the team with 1 to 3 Objectives for the quarter, each a row on Objectives grounded in the Growth
+Leave the team with 2 to 3 Objectives for the quarter, each a row on Objectives grounded in the Growth
 model's Weakest steps and in the team's Learnings, Insights and Issues, and the quarter's section on
 the Strategy map page. Last quarter's Objectives are carried, closed or dropped first. The user sees
 only the chat and their Notion, never this skill or its references: say what was found and what will
@@ -70,12 +70,13 @@ result` and `Target`, and propose, one recommendation each, worded so "yes" acce
   where the user has not given one.
 
 Wait for the user's answer. Carried Objectives, and Active Objectives that already hold the quarter,
-count toward the 1 to 3: where they already number three, no new Objective is drafted, and where they
+count toward the 2 to 3: where they already number three, no new Objective is drafted, and where they
 number more than three, ask which to close. Initiatives under a closed Objective are left as they
 are; `/to-initiatives` reviews them. Nothing is written yet: the answers are held for step 8.
 
 **Done when** each of Last quarter's Objectives carries the user's Carry, Done or Dropped, and the
-number of Objectives still to draft (3 minus those carried or already on the quarter) is stated.
+number of Objectives still to draft (at most 3, and at least 2, minus those carried or already on the
+quarter) is stated.
 
 ## 4. Cold start
 
@@ -110,7 +111,7 @@ accepts it.
 
 Serves the principle Seek impact: the few directions worth a quarter, chosen on evidence.
 
-Draft the Objectives still to be drafted (step 3's number), at least one where none are carried. Each
+Draft the Objectives still to be drafted (step 3's number), at least two where none are carried. Each
 has the phrase for its `Objective`, the Weakest step it answers, the `Why`, a proposed owner, and the
 evidence it rests on: each `LRN-n`, `INS-n` and `ISS-n` cited by `ID` and title, or the team-supplied
 context from step 4. Where the evidence for a draft is thin, say so on it and do not invent a citation.
@@ -120,7 +121,7 @@ value" passes where 3 to 5 Initiatives on different steps could serve it. A draf
 settle fails: propose it as a Candidate Initiative under the Objective it would serve instead.
 
 **Done when** every draft passes the Altitude test, names its Weakest step and cites its evidence, and
-the carried and drafted Objectives together number 1 to 3.
+the carried and drafted Objectives together number 2 to 3.
 
 ## 7. Grill
 
