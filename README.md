@@ -145,8 +145,8 @@ is then Meta's own cost per purchase, and the page says so. Ask Claude which of 
 pause, or send `/audit-ads` in Claude Code.
 
 **Set up the growth system** (`setup-growth-system`) gives your growth team a system of its own in
-your Notion: a Growth system page holding eight databases, their views, a Strategy map and a Settings
-page, with no sample rows to delete. It asks you for one confirmation, then builds it. If you already
+your Notion: a Growth system page holding nine databases, Teams among them, their views, a Strategy map and a Settings
+page, with one starter Team, Growth, and no sample rows to delete. It asks you for one confirmation, then builds it. If you already
 have one, it checks it against the current design and adds only what is missing, so you can run it
 again to repair a system after a deleted property or an interrupted setup. It never renames or
 removes anything or touches your rows, with one exception: a system built before Objectives became their own
@@ -159,8 +159,9 @@ growth system, or send `/setup-growth-system` in Claude Code.
 
 **Agree the quarter's Objectives** (`to-objectives`) is the first step of planning your quarter in the
 growth system. It first carries, closes or drops last quarter's Objectives, then reads where your
-growth model is weakest and what your team has learned, and agrees two to three Objectives for the
-quarter with you, each written to your Notion. Nothing is written until you say yes.
+growth model is weakest and what your team has learned, and agrees Objectives for one Team at a time
+with you: two to three for a Team, or three to five for the whole company. Each is written to your Notion
+against its Team. Nothing is written until you say yes.
 
 **Break the Objectives into Initiatives** (`to-initiatives`) takes the quarter's Objectives and agrees
 three to five Initiatives for each, with a Key result, a target and an owner on every one. Run it again
