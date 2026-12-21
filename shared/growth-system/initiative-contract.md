@@ -43,5 +43,5 @@ A row in the `Plan` table with no Project is invisible on the board. It reads `N
 ## Writing the body
 
 - **A blank body** is written whole on the user's yes.
-- **A body with anything on it** is proposed section by section and changes on the user's confirmation only. Every fact already there is kept in its nearest section, never dropped, and leftover prose that fits no section stays below `Sources` until the user says to remove it.
+- **A body with anything on it** is proposed section by section and changes on the user's confirmation only. Every fact already there is kept in its nearest section, never dropped, and leftover prose that fits no section stays below `Sources` until the user says to remove it. The one exception is each `Plan` row and Open question: the skill puts each to the user first as Keep, Change or Drop, and a dropped one is not written.
 - **Read the page back** after writing and check all six headings are present, verbatim and in order.
