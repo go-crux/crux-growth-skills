@@ -16,8 +16,8 @@ paragraphs in the same order; nothing is dropped.
 
 **## How it fits together**
 
-This section is setup's own: a repair rewrites it to this layout wherever it differs (step 3 of
-`SKILL.md`), so write it exactly as here.
+This section is setup's own: a repair finds where it differs from this layout and rewrites it (steps 3
+and 6 of `SKILL.md`), so write it exactly as here.
 
 One callout, icon 🪜, blue background, holding the hierarchy line in bold: "**Objective → Initiative → Project → Task**". Each of the four names is a plain text link to its database, by the IDs in the Settings page block: Objective to the Objectives database (`objectives_database`), never the Strategy map.
 
@@ -39,8 +39,6 @@ Planning cadence and triggers. Skill."; nothing is dropped.
 | Decision | A choice the team complies with; a new one supersedes an old one, never edits it | When one is settled: the outcome of a meeting, of an email or Slack thread, an Issue closed, a test result acted on, a project close-out | Coming soon |
 | Learning | What the team concluded, rated on the evidence ladder | After a test result, customer survey, aggregated review findings or a piece of analysis | Coming soon |
 | Insight | What customers say, in their own words | When customer evidence comes in: surveys, aggregated reviews, interviews, support tickets | Coming soon |
-
-When the capture skills ship, each "Coming soon" becomes that skill's name, here and in the repair.
 
 **## The four principles**
 

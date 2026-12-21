@@ -103,15 +103,18 @@ live Notion by fetching it:
 4. **Pages.** The Strategy map: `strategy_map_page` from the block, fetched; where the line is
    absent, a child of the Growth system page titled `Strategy map`. Absent: missing. The Growth
    system page body: missing only when the page holds nothing but its child pages and databases,
-   as after an interrupted run; a page with any other content stays as the user has it. Where the
+   as after an interrupted run; a page with any other content stays as the user has it, apart from
+   the parts item 5 compares. Where the
    Growth system page is private and step 1 listed a teamspace, note it for
    step 7; it is not a Change list item, and a repair never moves the page.
-5. **The parts of the pages setup owns**, at any Schema version, on a page body that is not
-   missing. Compare each with `references/page-layout.md`:
+5. **The parts of the pages setup owns**, at any Schema version: on the Growth system page where
+   item 4 did not find its body missing, and on the Strategy map where it is present. Compare each
+   with `references/page-layout.md`; each difference is a **page text item**:
    - **How it fits together.** Where the page holds that heading, compare the section under it
      with the layout: the callout's chain and its four links (Objective to the Objectives
      database), and the table, row by row and cell by cell. Any difference makes one Change list
-     item: rewrite How it fits together to the current layout.
+     item: rewrite How it fits together to the current layout. Where the user has removed the
+     heading, the page stays as it is: nothing is written back.
    - **Plan grey lines.** Each Plan entry, the Strategy map included, followed by its grey line as
      the layout writes it. Each missing or drifted line is a Change list item.
    - **The Strategy map's old headings.** Where it holds `## Objectives` or `## Reasoning`, see
@@ -133,8 +136,9 @@ live Notion by fetching it:
 schema is on the Change list as either present, missing, or a Difference, each missing
 database, property, option, view and page is named with the database it belongs to, How it fits
 together, each Plan grey line and each old Strategy map heading is on the list as matching, to
-write or to remove (or noted as holding content), and the version 1 to 2 move is on the list as needed in full, naming each value with its Initiative count
-and Quarter union, as only the naming left, or as nothing to do.
+write or to remove (or noted as holding content), and the version 1 to 2 move is on the list as
+needed in full, naming each value with its Initiative count and Quarter union, as only the naming
+left, or as nothing to do.
 
 ## 4. Confirm
 
@@ -152,11 +156,11 @@ and Quarter union, as only the naming left, or as nothing to do.
   goes in, and any **Differences**, each with what the schema expects and the line that it is left
   as it is. Where an earlier setup was interrupted, say that this run finishes it. State that
   nothing is renamed, removed or changed and that no row is touched, apart from the
-  Schema version 1 move below and the page text items, where they apply.
+  Schema version 1 move below and the page text items, where they apply. Name any database the
+  Settings page records that Notion no longer holds as one to recreate empty, so the one yes covers it.
   - **Page text** gets one line each: rewrite How it fits together to the current layout; write
     back each missing or drifted Plan grey line (name the entry); remove each empty old heading
-    from the Strategy map (name it). Say that nothing else on either page is touched. Name any database the
-  Settings page records that Notion no longer holds as one to recreate empty, so the one yes covers it.
+    from the Strategy map (name it). Say that nothing else on either page is touched.
   - **A system at Schema version 1** also gets this item, in plain words: Objectives becomes its own
     database, and each value of the `Objective` select in use becomes a row on it (name each value
     and how many Initiatives carry it); every Initiative with a value is related to its row;
@@ -271,7 +275,7 @@ Serves all four principles: the page is where the team first reads what the syst
    empty heading on the Strategy map. Never rewrite a whole page for them. Write explicit blocks
    (a heading, a callout, a table), since a markdown write can drop them, and fetch each page
    after to read the change back against the layout. Note a table written as paragraphs for step 7.
-3. Only where item 1 or item 2 wrote to the Growth system page in this run (a part the user owns is
+3. Only where item 1 or item 2 wrote to the Growth system page in this run (a part setup does not own is
    never touched):
    fetch the Growth system page and check that every database, the Strategy map and the Settings
    page whose ID is in the block is on it and not in the trash, since a body write can displace a
@@ -306,8 +310,8 @@ Tell the user, in the chat:
   page was already laid out by the user, Objectives sits at its foot: say it can be dragged to the
   top of Plan. Where page text items ran, say that How it fits together now shows the current
   layout, name each grey line written back and each old Strategy map heading removed, and name any
-  old heading that held content and was left. Name each Difference again and say it was left as it is. Where step 3 noted
-  the page as private, say so, and that moving it into a teamspace lets the team share it. Give the
+  old heading that held content and was left. Name each Difference again and say it was left as
+  it is. Where step 3 noted the page as private, say so, and that moving it into a teamspace lets the team share it. Give the
   Growth system page's link.
 - **Either way:** name any icon that could not be set, so the user can add it by hand, and any part
   of the page written as plain paragraphs instead of callouts or columns. Then name `/to-objectives`
@@ -315,5 +319,6 @@ Tell the user, in the chat:
   there into Initiatives, Projects and Tasks.
 
 **Done when** the chat message carries the points for the run's kind (where the page is, after a
-build), any unset icon or plain-paragraph fallback, the link to the Growth system page, and
+build; after a repair, each page text item made and each old heading left holding content), any
+unset icon or plain-paragraph fallback, the link to the Growth system page, and
 `/to-objectives` as the next skill.
