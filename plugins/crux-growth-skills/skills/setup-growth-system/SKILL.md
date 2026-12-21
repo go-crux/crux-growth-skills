@@ -29,8 +29,9 @@ system with the schema and lists what is missing; step 4 asks for one yes and st
 the list is everything, a single property or nothing.
 
 **Additive only.** The run adds databases, properties, select options, views and pages. It never
-renames, removes or retypes any of them, never deletes a row, creates no row but the Team Growth, edits
-no row but to set a blank `Team` on an Objective (step 5, item 8), and never writes a page body the user may have edited, apart from the parts setup owns: the Growth system page's
+renames, removes or retypes any of them, and never deletes a row. It creates no row but the Team
+Growth, and edits no row but to set a blank `Team` on an Objective (step 5, item 8). It never writes
+a page body the user may have edited, apart from the parts setup owns: the Growth system page's
 "How it fits together" section, the grey lines in its Plan column, and the empty headings an
 earlier version left on the Strategy map (ADR-0024). A removed select option blanks every row that held it, so
 options are never removed or renamed. The one exception is the Schema version 1 to 2 move (step 5,
