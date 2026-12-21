@@ -18,11 +18,11 @@ The terms `SKILL.md` and `projects-layout.md` use beyond the growth system's own
 
 - **Stub Project**: a Project filed by a Split with all ten sections grounded from the source and the context load, and not interviewed. It stays at its agreed `Status` until `/to-projects` scopes it. _Avoid_: placeholder, skeleton, draft.
 
-- **Fully scoped**: a Project whose ten sections are written from reads and answers, with every unknown an Open question carrying an owner, a date and the work it blocks. After a Split, the first Project in the sequence is fully scoped and the rest stay stubs. _Avoid_: finished, done (that is a `Status`).
+- **Fully scoped**: a Project whose ten sections are written from reads and answers, with every unknown an Open question carrying an owner, a date and the work it blocks, or folded into the `Approach` line of the test that settles it. After a Split, the first Project in the sequence is fully scoped and the rest stay stubs. _Avoid_: finished, done (that is a `Status`).
 
 - **Sequence**: the order a Split's Projects run in, with the reason for it. Held on the board by which Projects are `Prioritised`, and written in each Project's `Why` as the Projects it needs first. _Avoid_: roadmap, timeline.
 
-- **Open question**: something the reads and answers leave unknown, written on the Project with an owner, a date and the work it blocks. One that blocks no work is dropped or moved into `Scope`. _Avoid_: TBD, assumption, risk.
+- **Open question**: something the reads and answers leave unknown, written on the Project with an owner, a date and the work it blocks. One that blocks no work is dropped or moved into `Scope`, and one that a test in `Approach` will settle is folded into that test's line. _Avoid_: TBD, assumption, risk.
 
 - **Question**: one thing asked of the user in the interview, alone in its message, with a recommendation and its reason. "Yes" accepts the recommendation and "just write it" accepts every remaining one. _Avoid_: round (that is the Initiatives and Objectives skills' unit of several questions).
 

@@ -14,9 +14,9 @@ Each is a second-level heading on the Project's page body, written as an explici
 2. **`Outcome`**: the goal, the KPI, its baseline, its target and the date it is read.
 3. **`Why`**: the Initiative served, and the Decisions, Learnings and Insights chosen by the context load, each cited by `ID` and title with one line on what it means for this Project. Where this Project cannot start until another has delivered, the other is named here by its `ID` with what it needs from it. This is the record of what the context load chose, so later runs read it instead of repeating the triage.
 4. **`Audience`**: who it is for, how they enter, and who is excluded.
-5. **`Approach`**: the shape of the solution; for communications, the key messages, the sender and the offer stance.
+5. **`Approach`**: the shape of the solution; for communications, the key messages, the sender and the offer stance. Where a test will settle an unknown, the test's line names it and what its result decides.
 6. **`Decisions`**: choices made for this Project, each with its date and who made it. One that binds beyond the Project is also logged as a Decision through the capture skills, and cited here by its `ID`.
-7. **`Open questions`**: each as `<the question>. Owner: <person>. By: <date>. Blocks: <the work it blocks>.` (see "Open questions block per Task").
+7. **`Open questions`**: each as `<the question>. Owner: <person>. By: <date>. Blocks: <the work it blocks>.` (see "Open questions block per Task"). An unknown that a test in `Approach` will settle is not an Open question: the test settles it, and `Approach` says what its result decides.
 8. **`Scope`**: what is in, and what is out.
 9. **`Surfaces and access`**: every system the Project touches and the exact object on it (which draft theme and section, which email flow, which campaign and ad set, which product and variant), and the access needed.
 10. **`Done when`**: objective acceptance criteria, and how the result is read after launch.
@@ -97,7 +97,7 @@ A Task with no `Project` is standing work: it may hang from an Initiative direct
 
 ### Open questions block per Task, not per Project
 
-An Open question on a Project names the work it blocks, and `/to-tasks` maps it to the Tasks doing that work. Every Task is cut, the blocked ones marked with what they wait on. A Task whose `Blocked by` names a question that is still open is **not runnable**: `/do-task` refuses it until the question is answered and the answer is moved into the Project's `Decisions`. The rest of the Project proceeds. A question that blocks no work is not a question for this Project: drop it, or move the point into `Scope`.
+An Open question on a Project names the work it blocks, and `/to-tasks` maps it to the Tasks doing that work. Every Task is cut, the blocked ones marked with what they wait on. A Task whose `Blocked by` names a question that is still open is **not runnable**: `/do-task` refuses it until the question is answered and the answer is moved into the Project's `Decisions`. The rest of the Project proceeds. A question that blocks no work is not a question for this Project: drop it, or move the point into `Scope`. A question that a test in `Approach` will settle is not listed at all: a Task waiting on that answer is blocked by the Experiment alone, and an Open question matching an Experiment's hypothesis is a Gap for `/to-projects`.
 
 ### A Task can wait on another Task
 
