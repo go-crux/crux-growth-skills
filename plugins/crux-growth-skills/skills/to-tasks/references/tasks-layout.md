@@ -30,7 +30,7 @@ Risks to name: a Task's `Due` the Project's `Due` cannot hold, a Sitting carryin
 | `Project` | the Project (the relation) | unchanged |
 | `Initiative` | blank: it is set only on a Task with no Project | unchanged |
 | `Runs as` | as drafted | as drafted |
-| `Assigned to` | the Project's `Owned by`, unless the Project names someone else for this Task (an approver, an Open question's owner); blank where nobody is named, and reported | set where blank, otherwise unchanged |
+| `Assigned to` | exactly one person, proposed from the Team's `Members`: the Project's `Owned by`, unless the Project names someone else for this Task (an approver, an Open question's owner), else the Team's `Lead`; blank only where the chain reaches no Team and the user names no one, and reported | set where blank; where it holds several people, the one the user chooses; otherwise unchanged |
 | `Due` | as agreed | as agreed where it was blank, past or out of line; otherwise unchanged |
 | `Status` | `Idea` under a Project at `Idea`; otherwise `Not started` (Ready); the status the user names where they say otherwise | unchanged |
 | `Hypothesis`, `Test KPI`, `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only |

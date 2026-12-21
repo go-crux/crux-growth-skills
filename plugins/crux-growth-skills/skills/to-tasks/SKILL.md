@@ -19,7 +19,8 @@ page are those of `references/growth-system-glossary.md`; Cut, Drafted Task, Mat
 Gap, Blocker, Run order, Verdict date, Sitting and Question are those of `references/glossary.md`. Use them as
 written. `references/notion-schema.md` is the one home of every property and of "Finding the system";
 `references/project-contract.md` fixes the ten sections, the Task contract, the lifecycle and the Dates
-rules; `references/wip-limits.md` is the check before a Task moves into a counted state;
+rules; `references/wip-limits.md` is the check before a Task moves into a counted state; "The owner" in
+`references/project-contract.md` fixes who may be assigned;
 `references/experiment-scoping.md` fixes an Experiment; `references/tasks-layout.md` fixes what steps 4 to 7
 write and show. Every Notion action here is a capability (search, fetch a page, query with a filter, create a
 page, update a page, insert page content): use whichever tool in the session does it, and read every database
@@ -37,7 +38,7 @@ what the Project's scope changed.
 Check that the session can search Notion. Without it, stop and say, in plain words, that this runs on the
 team's own Notion: add the Notion connector in the app's connector settings, give it access to the workspace,
 then ask again. Then run "Finding the system" in `references/notion-schema.md`. Stop with its message where
-it stops: no system, or a `schema_version` below 2, or a setup in progress, each sending the user to
+it stops: no system, or a `schema_version` below 3, or a setup in progress, each sending the user to
 `/setup-growth-system`. Make no other Notion call before it has passed.
 
 Resolve what the user handed over:
@@ -48,16 +49,21 @@ Resolve what the user handed over:
   One match is that Project, and the user confirms it; several, or none, and the user chooses or sends
   `/to-projects`.
 
-Read the Project page, and only that page. Read its `Status`, `Due`, `Owned by` and `Initiative`, and check
-its body for the ten headings of `references/project-contract.md`, verbatim:
+Read the Project page, and only that page, for its body. Read its `Status`, `Due`, `Owned by` and `Initiative`,
+and check its body for the ten headings of `references/project-contract.md`, verbatim:
 
 - `Done` or `Archived`: say so and stop. Nothing is written.
 - Any heading missing: name each missing heading, say the Project is on the old layout and goes to
   `/to-projects` first, and stop. Nothing is written.
 - Otherwise: cut, at any other `Status` (`Idea`, `Prioritised` or `In progress`).
 
-**Done when** the message names the Project by `ID`, its `Status`, its `Due` (or says it is blank), and
-either why the run stops (with the missing headings named) or that all ten headings are present. Nothing has
+Then find the Project's Team, which the assignees are proposed from: the Initiative's `Objective`, that
+Objective's `Team`, and the Team's `Members` and `Lead`. Read those rows for these relations and people and
+nothing else. Where the chain stops short, say which link is missing; the `Assigned to` of each Task then
+comes from the user.
+
+**Done when** the message names the Project by `ID`, its `Status`, its `Due` (or says it is blank), its Team
+(or the missing link), and either why the run stops (with the missing headings named) or that all ten headings are present. Nothing has
 been written.
 
 ## 2. Draft the Cut
@@ -82,17 +88,20 @@ the Project; only decisions go to the user.
    - A Task that cannot start until another Task under this Project has finished names it, by its title while
      drafting. Name only a Task that truly gates it, never every Task above it, and never a Task in another
      Project. Never fold a Task dependency into an Open question's wording.
-5. **`Runs as`**: Claude where a cold run can build it to draft and leave it at `To review`; Person for a
+5. **`Assigned to`**: exactly one person per Task, proposed from the Team's `Members`: the Project's
+   `Owned by` where the Project names no one else for the Task (an approver, an Open question's owner), else
+   the Team's `Lead`. A Task `Runs as` Claude is assigned to the person who reviews what Claude builds.
+6. **`Runs as`**: Claude where a cold run can build it to draft and leave it at `To review`; Person for a
    sign-off, an approval, offline work or an account Claude cannot reach. A piece of work with both halves
    is two Tasks, the Person one blocked by the Claude one or the other way round.
-6. **Experiments**: where the `Approach` calls for a test, cut it as a Task of `Type` Experiment and scope it
+7. **Experiments**: where the `Approach` calls for a test, cut it as a Task of `Type` Experiment and scope it
    by `references/experiment-scoping.md`: settle the variants, the primary KPI and the baseline from the
    Project, and ask the user a Question, one at a time with a recommendation, for only what the Project
    leaves open. Score `Impact`, `Confidence` and `Ease`, with Confidence taken from the Learnings the
    Project's `Why` cites. Write the hypothesis, `Test KPI`, `Lever` and the experiment doc, and check its
    claims. An Experiment's body is the experiment doc, then `Done when` and `Blocked by`. A Question the user
    leaves unanswered becomes a flagged unknown in the doc, never a filled one.
-7. **`Due`**: schedule every Task back from the Project's `Due` along the `Blocked by` chain by the Dates
+8. **`Due`**: schedule every Task back from the Project's `Due` along the `Blocked by` chain by the Dates
    rules in `references/project-contract.md`, noting each derivation: a Task is due before every Task that
    names it, and on or before the Project's `Due`; an Experiment's `Due` is its Verdict date; a post-launch
    read is due on the read's date; no `Due` is in the past or on a weekend; a Person sign-off is due at
@@ -104,7 +113,7 @@ the Project; only decisions go to the user.
    yes. Where the Cut cannot fit before the Project's `Due`, say so, propose the realistic date and name it
    as a risk. Where a new `Due` overtakes the KPI date in `Outcome`, name that as a Gap for `/to-projects`.
 
-**Done when** every Drafted Task has its sections, a `Runs as` and a proposed `Due`, every Experiment is
+**Done when** every Drafted Task has its sections, one proposed `Assigned to`, a `Runs as` and a proposed `Due`, every Experiment is
 scoped to the done-when of `references/experiment-scoping.md`, every Open question on the Project is mapped
 or reported, and every Gap is listed with the work it affects.
 
@@ -137,15 +146,19 @@ score and Verdict date under the table. Name any Sitting carrying three or more 
 the `Status` each new Task will take: `Idea` under a Project at `Idea`, otherwise `Not started` (Ready).
 
 Run the check in `references/wip-limits.md` before proposing a `Status`: Ready counts toward neither limit,
-so a Cut at Ready passes with nothing to say. Where the user asks for any Task to start at `In progress`,
+so a Cut at Ready passes with nothing to say, and a Task's Team does not enter its count. Where the user asks for any Task to start at `In progress`,
 count that person's In progress Tasks, together with every such Task in this Cut, and where the move would
 pass the limit, say so in this same message with the count and the cards already there.
+
+Show each Task's `Assigned to`. A person the user names who is not in the Team's `Members` is a warning: say
+so, offer to add them to the Team's `Members`, and carry on either way. A Matched Task whose `Assigned to`
+holds more than one person is not written until the user says which one person is assigned, recommending one.
 
 Wait for the user's yes. The yes agrees the Cut, the dates and any move past a limit, and a date the user
 moves is written as moved. "Just write it" accepts all of it as proposed.
 
 **Done when** the Run order has no cycle, every Task named under a `Blocked by` is another Task under this
-Project or an Open question on it, every Task of the Cut and every date has been shown, and the user's answer is recorded: written
+Project or an Open question on it, every Task of the Cut, every assignee and every date has been shown, and the user's answer is recorded: written
 as proposed, written as changed, or not written.
 
 ## 5. Write the Tasks
@@ -155,7 +168,7 @@ Serves the principle Stay agile: one write makes the board and the Project agree
 Write on the yes, in this order:
 
 1. **Create every new Task first**, with the properties in `references/tasks-layout.md`: `Type`, `Project`,
-   `Runs as`, `Assigned to`, `Due` and `Status`, and for an Experiment its experiment properties. Leave
+   `Runs as`, `Assigned to` (the one person agreed), `Due` and `Status`, and for an Experiment its experiment properties. Leave
    `Initiative` blank, because it is set only on a Task with no Project, and never write `Outcome`. Where a
    property to be written is not in the schema, report it and write nothing partial.
 2. **Write each body** as explicit `heading_2` blocks, because a markdown write drops headings, headed as the
@@ -164,10 +177,10 @@ Write on the yes, in this order:
 3. **Then write every `Blocked by` that names a Task**, with the real `ID` read back from the Task it names,
    and update each Matched Task in place the same way.
 
-Where the user agreed a new `Due` for the Project, write that one property on the Project. Read every Task
+Add a person outside the Team's `Members` to `Members` only on the user's yes. Where the user agreed a new `Due` for the Project, write that one property on the Project. Read every Task
 written back.
 
-**Done when** every Task reads back with its `ID`, `Type`, `Project`, `Runs as`, agreed `Due` and its
+**Done when** every Task reads back with its `ID`, `Type`, `Project`, `Runs as`, one `Assigned to`, agreed `Due` and its
 headings verbatim; every entry under a `Blocked by` that names a Task is the `ID` of a Task under this
 Project; and every Task left untouched is as it was.
 

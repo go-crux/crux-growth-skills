@@ -20,7 +20,7 @@ Split, Stub Project, Fully scoped, Sequence, Open question, Question and Frontie
 `references/glossary.md`. Use them as written. `references/notion-schema.md` is the one home of every
 property and of "Finding the system"; `references/project-contract.md` fixes the ten sections, the size
 test, the lifecycle and the Dates rules; `references/wip-limits.md` is the check before a Project is
-`Prioritised`; `references/projects-layout.md` fixes what steps 3, 6 and 7 write and show. Every Notion
+`Prioritised`, counted for its Team; "The owner" in `references/project-contract.md` fixes who may own it; `references/projects-layout.md` fixes what steps 3, 6 and 7 write and show. Every Notion
 action here is a capability (search, fetch a page, query with a filter, create a page, update a page,
 insert page content): use whichever tool in the session does it, and read every database by a filter,
 never through a saved view.
@@ -36,7 +36,7 @@ in place, keeping its `ID`.
 Check that the session can search Notion. Without it, stop and say, in plain words, that this runs on the
 team's own Notion: add the Notion connector in the app's connector settings, give it access to the
 workspace, then ask again. Then run "Finding the system" in `references/notion-schema.md`. Stop with its
-message where it stops: no system, or a `schema_version` below 2, or a setup in progress, each sending the
+message where it stops: no system, or a `schema_version` below 3, or a setup in progress, each sending the
 user to `/setup-growth-system`. Make no other Notion call before it has passed.
 
 Resolve what the user handed over:
@@ -71,7 +71,9 @@ its channel and its Initiative. Read 5 is the Initiative the work serves. Take i
 with `Status` not Done and ask which the work serves, with a recommendation. Open the Initiative in full,
 its page body included: the `Plan` row and phase line that place the work, the `Constraints` that bind it,
 and the Initiative's `Target date`, which bounds every date below it. Open its other Projects, so the
-Sequence and the dependencies are real. This is the run whose choices become the Project's `Why`: record
+Sequence and the dependencies are real. Then follow the chain to the Team: the Initiative's `Objective`, that
+Objective's `Team`, and the Team's `Members` and `Lead`, from which the owner is proposed. A chain that
+reaches no Team is said in one line, with the missing link. This is the run whose choices become the Project's `Why`: record
 which Decisions, Learnings and Insights bear on the work and what each means for it.
 
 Run the second obligation of the context load against every Active Decision: the proposal, the Source and
@@ -104,9 +106,10 @@ work is several Projects, and this step runs.
    `ID`.
 3. **Agree the Split** one Question at a time, each with a recommendation: the count and boundaries first,
    then the Sequence.
-4. **Agree each Project's `Status` and `Due`** as one Question, with a recommendation per Project and each
-   date's derivation by the Dates rules in `references/project-contract.md`. A `Prioritised` Project is
-   checked against `references/wip-limits.md` first, all of them together in one message.
+4. **Agree each Project's `Status`, `Due` and owner** as one Question, with a recommendation per Project, each
+   date's derivation by the Dates rules in `references/project-contract.md` and one owner from the Team's
+   `Members`. A `Prioritised` Project is checked against `references/wip-limits.md` first, for its Team, all
+   of them together in one message.
 5. **File every Project as a Stub Project**, to `references/projects-layout.md`: all ten sections grounded
    from the Source and the context load, facts transcribed and not summarised, the Source named in `Why` as
    provenance. Show the set, and write each on one yes, with steps 5 and 6's rules for the body and the
@@ -142,10 +145,16 @@ only where the Plan places it. Where the Initiative has no `Target date`, ask fo
 recommendation, and point at `/to-initiatives`. Without the user's answer the `Due` stays blank and the
 report names it.
 
+Agree the Project's `Owned by` as one Question too, as "The owner" in `references/project-contract.md` sets
+out: exactly one person, proposed from the Team's `Members` with the Lead first where the user names nobody.
+A person the user names who is not in `Members` is a warning: say so, offer to add them to the Team's
+`Members`, and go on either way. An existing Project whose `Owned by` holds more than one person is not
+written until the user says which one person owns it.
+
 Fold each answer in, and repeat until the Frontier is empty.
 
 **Done when** every section can be written from a read or an answer, the `Due` is agreed or left blank by
-rule, every unknown is an Open question with an owner, a date and the work it blocks, and the Frontier is
+rule, `Owned by` is one agreed person (or blank, with the reason), every unknown is an Open question with an owner, a date and the work it blocks, and the Frontier is
 empty.
 
 ## 5. Write the ten sections
@@ -169,12 +178,12 @@ is missing.
 Serves the principle Stay agile: the row says where the Project stands, so the board and the page agree.
 
 Write the row as `references/projects-layout.md` sets it: `Initiative` (the relation), `Owned by`, `Due`,
-`Priority` when the user gives one, and `Status`: `Idea` unless the user asks for `Prioritised`. Before a
-Project is moved to `Prioritised`, run the check in `references/wip-limits.md`, and move it only on the
-user's yes where it would pass the limit. Never write `Tasks`. Where a property to be written is not in the
+`Priority` when the user gives one, and `Status`: `Idea` unless the user asks for `Prioritised`. `Owned by` is the one person agreed; add a person outside the Team's `Members` to `Members` only on the
+user's yes. Before a Project is moved to `Prioritised`, run the check in `references/wip-limits.md` for its
+Team, and move it only on the user's yes where it would pass the limit. Never write `Tasks`. Where a property to be written is not in the
 schema, report it and write nothing partial. Read the row back.
 
-**Done when** the Project reads back with its `ID`, `Initiative`, `Status` and `Due` as
+**Done when** the Project reads back with its `ID`, `Initiative`, `Status`, `Due` and one `Owned by` as
 `references/projects-layout.md` says, and each property left unset is named with the reason.
 
 ## 7. Report
@@ -185,7 +194,7 @@ chat.
 Tell the user, in the chat, as `references/projects-layout.md` sets out: the Project's `ID` and link, created
 or rewritten, its `Status`, `Due` and Initiative; every Open question with owner, date and the work it
 blocks; every Decision to log; the risks (a `Due` past the Initiative's `Target date`, one left blank and
-why, an owner who matched nobody); anything proposed and still waiting. After a Split, the table in
+why, an owner who matched nobody, or who is outside the Team's `Members`, and whether they were added); anything proposed and still waiting. After a Split, the table in
 Sequence order with the Fully scoped Project marked. Then point at `/to-tasks` as the next step, on the
 Project to cut first.
 

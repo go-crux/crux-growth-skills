@@ -62,7 +62,7 @@ The skills that run a growth team's operating rhythm on its own Notion: plan, pr
 
 - **Ready**: a Task at `Status` Not started: prioritised and waiting to be pulled into In progress; the Tasks board's equivalent of a Project at `Prioritised`. _Avoid_: backlog (that is Idea), to do, queued.
 
-- **WIP limit**: the cap on work in flight: Projects at `Prioritised` or In progress at most 4 across the team, and Tasks In progress at most 4 per person. Any skill moving a card past one warns and goes ahead on the user's yes; it never blocks. _Avoid_: capacity, sprint.
+- **WIP limit**: the cap on work in flight: Projects at `Prioritised` or In progress at most 4 for each Team, and Tasks In progress at most 4 per person. Any skill moving a card past one warns and goes ahead on the user's yes; it never blocks. _Avoid_: capacity, sprint.
 
 - **Context load**: the opening reads a planning skill makes before proposing anything: Active decisions, Active learnings, Insights and open Issues on the subject, and the Initiative served. It names what it read and flags any Decision the proposal would breach. _Avoid_: context pull, research step.
 

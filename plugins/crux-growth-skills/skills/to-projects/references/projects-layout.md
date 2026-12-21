@@ -10,10 +10,10 @@ What steps 3, 6 and 7 write and show, so two Projects and two brands read the sa
 | `Initiative` | set if blank, from the Initiative the work serves | the Initiative it serves, never the nearest plausible row; left blank and reported where none fits | the Initiative from step 3's placement |
 | `Status` | unchanged unless the user asks | `Idea` unless the user asks for `Prioritised` | as agreed in step 3 |
 | `Due` | as agreed in step 4, else unchanged | blank unless the Initiative's `Plan` places it and the user agrees | as agreed in step 3 |
-| `Owned by` | unchanged | a person who is a member of the Notion workspace, as the user says; blank otherwise. A name that matches nobody is reported and left blank | as the user says, else blank |
+| `Owned by` | unchanged, unless it holds several people: then the one person the user chooses | exactly one person who is a member of the Notion workspace, proposed from the Team's `Members` and agreed; a name that matches nobody is reported and left blank | one person each, as agreed in step 3, else blank |
 | `Priority` | unchanged | `P1`, `P2` or `P3` only when the user gives one | as the user says, else blank |
 
-`Status` is `Idea` or `Prioritised` here; a Project becomes `In progress` when its first Task starts. A `Prioritised` write follows the check in `wip-limits.md` first. This skill never writes `Tasks`, `Started on`, `Done on` or `Result`, and never creates a select option to fit a value.
+`Status` is `Idea` or `Prioritised` here; a Project becomes `In progress` when its first Task starts. A `Prioritised` write follows the check in `wip-limits.md` first, for the Project's Team. This skill never writes `Tasks`, `Started on`, `Done on` or `Result`, and never creates a select option to fit a value.
 
 ## The split table (step 3)
 

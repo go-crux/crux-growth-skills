@@ -11,6 +11,10 @@ An Initiative is a workstream that moves one Objective, with one owner and one K
 - **The page is a snapshot, not a status page.** Status lives on the row. Do not copy a Project's status or owner onto the page: it goes stale within a week and nothing owns the update. The page changes when the plan changes.
 - **The page never restates the row.** The row's fields show above the body. The body says what the properties cannot: what counts as done, how the target is read, and why the work is shaped the way it is.
 
+## The owner
+
+`Owned by` holds **exactly one person**, proposed from the `Members` of the Team that owns the Objective the Initiative serves (the Initiative's `Objective`, then its `Team`). Where the user names nobody, propose the Team's `Lead`. A person outside `Members` is warned about and written on the user's say-so, with an offer to add them to the Team. A row met with several people is resolved to one before it is written. The full rule is "The owner" in `project-contract.md`, which every skill that writes an Initiative carries.
+
 ## The six sections
 
 Each is a second-level heading on the page body, written as an explicit `heading_2` block (a markdown write can silently drop headings), with the heading text exactly as written here and in this order. A skill matches on the heading text, so a reworded or reordered heading is a missing section. **Every heading is always present.** A section with nothing to say reads `None`, with the reason where it is not obvious, so a reader can tell empty from never written.
