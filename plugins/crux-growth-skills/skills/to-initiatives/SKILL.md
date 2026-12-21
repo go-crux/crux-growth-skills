@@ -42,9 +42,10 @@ say that `/to-objectives` agrees them first.
 Run the context load in `references/context-load.md`, all five reads. The subject is the quarter's
 Objectives: pass 2 of reads 2 to 4 opens the rows on any lever or channel their titles and `Why` name.
 Read 5 is Initiatives with `Status` not Done: pass 1 asks for the title, `ID`, `Status`, `Quarter` and
-`Objective`; pass 2 opens each one that is under one of the quarter's Objectives, and its title, `Key result`,
-`Target`, `Target unit`, `Target date`, `Why` and `Owned by` are the before state for step 5, each keyed by its `INI-n`. Initiatives
-on other quarters are history: count them and open none in full. Name what each read showed, empty reads
+`Objective`; pass 2 opens each one that is under one of the quarter's Objectives or that step 3 applies to,
+and its title, `Key result`, `Target`, `Target unit`, `Target date`, `Why` and `Owned by` are the before state
+for step 5, each keyed by its `INI-n`. Initiatives on other quarters that step 3 does not apply to are history:
+count them and open none in full. Name what each read showed, empty reads
 included, as obligation 1 says.
 
 **Done when** the message names all five reads with their counts and what was opened, and states the
@@ -71,14 +72,21 @@ section read (or the fallback said), and each Weakest step.
 Serves the principle Stay agile: a quarter's plan changes in the open, on one row with its history.
 
 Skip this step when no Initiative needs it, and say so. It applies to every Initiative at a `Status` other
-than Done whose `Quarter` does not hold the quarter and which sits under either a Carried Objective or an
-Objective that is no longer Active. Show each with its `INI-n`, title, `Status` and `Target`, and propose,
-one recommendation each, worded so "yes" accepts it:
+than Done that meets either of these:
 
-- **Carry**: add the quarter to `Quarter`, keeping its earlier quarters, and keep its `Target date`
-  unless the user moves it. Recommend it where it is On track and its Weakest step is still weak. An
-  Initiative under an Objective that is no longer Active is Carried only after the user names the
-  Objective in this quarter's plan that now serves it, and its `Objective` is then changed to that one.
+- (a) its `Quarter` does not hold the quarter, and it sits under a Carried Objective or under an Objective
+  that is no longer Active;
+- (b) its `Quarter` already holds the quarter, but it sits under an Objective that is not Active, such as a
+  Dropped one.
+
+Show each with its `INI-n`, title, `Status` and `Target`, and propose, one recommendation each, worded so
+"yes" accepts it:
+
+- **Carry**: for (a), add the quarter to `Quarter`, keeping its earlier quarters, and keep its `Target date`
+  unless the user moves it. For (b), re-point `Objective` and leave `Quarter` as it is: the quarter is
+  already there. Recommend it where it is On track and its Weakest step is still weak. An Initiative
+  under an Objective that is no longer Active is Carried only after the user names the Objective in this
+  quarter's plan that now serves it, and its `Objective` is then changed to that one.
 - **Done**: set `Status` to Done. Recommend it where the Key result was met.
 - **Dropped**: a Dropped Initiative, per `references/glossary.md`. Ask for the reason where the user has
   not given one.
@@ -135,7 +143,7 @@ exactly:
 | **New** | an agreed Initiative with no `INI-n` and no live row of the same title | created on the user's yes |
 | **Unchanged** | matched, and no field differs, the title included | reported, nothing written |
 | **Changed** | matched, and a field differs, the title and the number in it among them | a blank field is filled on the yes; a field the row carries waits, shown as what it says now and what it would say |
-| **Unsourced** | a live row on the quarter that none of the quarter's Objectives covers: its `Objective` is blank, or is not one of them | reported and left alone, never archived |
+| **Unsourced** | a live row on the quarter that none of the quarter's Objectives covers: its `Objective` is blank, or sits on another quarter's Objectives. A row under an Objective that is no longer Active has its Carry review answer in step 3 and is never Unsourced | reported and left alone, never archived |
 
 A draft that carries an `INI-n` is never a Rename: a change to its title, a new number included, is a
 Changed field on that row, shown before and after and waiting for the user's answer. Only a draft with no
@@ -165,8 +173,9 @@ and every Project reads it.
 
 Write on the answers, in this order, as `references/initiatives-layout.md` fixes:
 
-1. **The step 3 updates**: Carry adds the quarter to `Quarter` (and sets a new `Target date` or `Objective`
-   only where the user said); Done sets `Status`; Dropped sets `Status` to Done and adds the `Why` line.
+1. **The step 3 updates**: Carry adds the quarter to `Quarter` (a case (b) row already holds it) and sets a new
+   `Target date` only where the user said; an Initiative under an Objective that is no longer Active also
+   has `Objective` set to the one the user named; Done sets `Status`; Dropped sets `Status` to Done and adds the `Why` line.
 2. **New rows**: every field from the agreed answers, `Status` On track. `Owned by` is the one person agreed, a
    workspace member; one who matches nobody is reported and left blank, never guessed. A person outside
    the Team's `Members` is written as agreed, and added to `Members` only on the user's yes. Reuse an existing `Quarter` option
