@@ -22,7 +22,7 @@ The terms `SKILL.md` and `projects-layout.md` use beyond the growth system's own
 
 - **Sequence**: the order a Split's Projects run in, with the reason for it. Held on the board by which Projects are `Prioritised`, and written in each Project's `Why` as the Projects it needs first. _Avoid_: roadmap, timeline.
 
-- **Open question**: something the reads and answers leave unknown, written on the Project with an owner, a date and the work it blocks. One that blocks no work is dropped or moved into `Scope`. _Avoid_: TBD, assumption, risk.
+- **Open question**: something the reads and answers leave unknown, written on the Project with an owner, a date and the work it blocks. One that blocks no work is dropped or moved into `Scope`, and one that a test in `Approach` will settle is folded into that test's line. _Avoid_: TBD, assumption, risk.
 
 - **Question**: one thing asked of the user in the interview, alone in its message, with a recommendation and its reason. "Yes" accepts the recommendation and "just write it" accepts every remaining one. _Avoid_: round (that is the Initiatives and Objectives skills' unit of several questions).
 

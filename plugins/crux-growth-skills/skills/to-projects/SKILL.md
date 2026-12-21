@@ -135,7 +135,9 @@ find in the reads; only decisions go to the user. Where the section cannot be wr
 answer, never fill it with a plausible value.
 
 An unanswered Question becomes an Open question: written with an owner, a date and the work it blocks. One
-that blocks no work is dropped, or its point moves into `Scope`. A choice that binds beyond this Project is
+that blocks no work is dropped, or its point moves into `Scope`. One that a test the `Approach` already plans
+would settle is not written as an Open question: fold it into that test's line in `Approach`, naming the
+unknown and what the result decides, and tell the user it was folded in and why. A choice that binds beyond this Project is
 written in `Decisions` and listed in the report as a Decision to log through the capture skills.
 
 Agree the Project's `Due` as one Question once the outcome is settled, with its derivation from the
@@ -154,7 +156,7 @@ written until the user says which one person owns it.
 Fold each answer in, and repeat until the Frontier is empty.
 
 **Done when** every section can be written from a read or an answer, the `Due` is agreed or left blank by
-rule, `Owned by` is one agreed person (or blank, with the reason), every unknown is an Open question with an owner, a date and the work it blocks, and the Frontier is
+rule, `Owned by` is one agreed person (or blank, with the reason), every unknown is an Open question with an owner, a date and the work it blocks (or sits in the `Approach` line of the test that settles it), and the Frontier is
 empty.
 
 ## 5. Write the ten sections

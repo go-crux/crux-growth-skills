@@ -84,7 +84,9 @@ the Project; only decisions go to the user.
 4. **`Blocked by`**, one entry per line, or `None`:
    - Map every Open question on the Project to the Tasks doing the work it blocks, each by the question's
      wording on the Project. Cut the blocked Tasks too. An Open question that maps to no Task, or lacks an
-     owner or a date, is a Gap.
+     owner or a date, is a Gap. So is one that matches an Experiment's hypothesis: the test settles it, so
+     report it as a Gap for `/to-projects` to fold into `Approach`, and never map it next to the Experiment.
+     A Task waiting on that answer is blocked by the Experiment alone.
    - A Task that cannot start until another Task under this Project has finished names it, by its title while
      drafting. Name only a Task that truly gates it, never every Task above it, and never a Task in another
      Project. Never fold a Task dependency into an Open question's wording.
