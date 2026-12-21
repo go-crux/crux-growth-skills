@@ -4,16 +4,16 @@ What steps 3 to 7 show, so two runs and two teams read the same. The limits and 
 
 ## The WIP report (step 3)
 
-One table, one row per limit, then the cards.
+One table, one row per limit, then the cards. Projects are counted for each Team, so the Projects limit has one row per Team that has a Project in flight.
 
 | Column | Holds |
 |---|---|
-| Limit | `Projects at Prioritised or In progress`, or `Tasks In progress` with the person's name, one row per person who has a Task there |
+| Limit | `Projects at Prioritised or In progress` with the Team's name, one row per Team that has a Project there (and one for `No team` where a Project's chain reaches none), or `Tasks In progress` with the person's name, one row per person who has a Task there |
 | In flight | the count |
 | At most | 4 |
 | State | `Room for n`, `At the limit`, or `Over by n` |
 
-Under it, the cards in flight for each row that is At the limit or Over: `ID`, title, `Status`, and for a Task who it is assigned to and `Runs as`. A Task with no `Assigned to` is listed once, under `Unassigned`, and counts against nobody. A row with room lists no cards.
+Under it, the cards in flight for each row that is At the limit or Over: `ID`, title, `Status`, and for a Task who it is assigned to and `Runs as`. A Project in the `No team` row also shows the missing link (`no Initiative`, or `Initiative with no Objective`, or `Objective with no Team`), so the user can attach it. A Task with no `Assigned to` is listed once, under `Unassigned`, and counts against nobody. A row with room lists no cards.
 
 ## The flags (step 4)
 
@@ -57,10 +57,11 @@ One table, one row per move, in the order the moves would be made. The `WIP afte
 | Card | `ID` and title |
 | From | the `Status` now |
 | To | the `Status` after |
+| Owner | exactly one person, proposed from the Team's `Members`, for a card with no owner or several; blank where the card already has one |
 | Reason | the rule from step 4 or the rank from step 5 that put it here |
-| WIP after | `Projects 3 of 4`, or `<person> 2 of 4`, or `no limit` (a move that touches neither count, such as into `Not started` or `Idea`), or `<person> 5 of 4, over the limit`, or `unassigned, counts for nobody` |
+| WIP after | `<Team> 3 of 4` for a Project, or `<person> 2 of 4`, or `no limit` (a move that touches neither count, such as into `Not started` or `Idea`), or `<Team> 5 of 4, over the limit` or `<person> 5 of 4, over the limit`, or `unassigned, counts for nobody` |
 
-A row past a limit starts with `Over the limit:` in its Reason. Under the table, for each over-limit row, in this message, the count the move makes against the limit and the cards already there (`ID`, title, `Status`; for Tasks who they are assigned to). Then the one question, "Write these n moves?" worded so "yes" accepts it, and where any row is over a limit, "including the n past a limit?".
+A row past a limit starts with `Over the limit:` in its Reason. Under the table, for each over-limit row, in this message, the count the move makes against the limit and the cards already there (`ID`, title, `Status`; for Projects the Team, for Tasks who they are assigned to). Then the one question, "Write these n moves?" worded so "yes" accepts it, and where any row is over a limit, "including the n past a limit?".
 
 Move rows, by what the user can pull:
 
@@ -79,5 +80,6 @@ A move the user adds writes the dates in `wip-limits.md`: `Started on` into `In 
 - Each move written, by `ID`, from and to, with the dates set, read back.
 - Each proposed move not written, and why (left out, declined, or no answer).
 - The flags still open, by `ID`, with the action each is waiting on.
-- The WIP state after the writes, in the shape of the WIP report, with its counts.
+- The WIP state after the writes, in the shape of the WIP report, with its counts for each Team and each person.
+- Each person added to a Team's `Members`, and each outsider named and not added.
 - The next move: `/to-projects` for each Project just Prioritised whose page does not yet carry the ten headings, `/to-tasks` for a Project with no Tasks. `/do-task` is coming; until it is installed, the first unblocked Ready Task is the one to start by hand.

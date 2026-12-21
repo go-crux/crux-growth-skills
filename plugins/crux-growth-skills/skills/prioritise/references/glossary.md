@@ -4,7 +4,7 @@ The terms `SKILL.md` and `prioritise-layout.md` use beyond the growth system's o
 
 - **In flight**: a Project at `Prioritised` or `In progress`, or a Task at `In progress`: the cards a WIP limit counts. A Task at `Blocked` or `To review` is not in flight. _Avoid_: active, open.
 
-- **Room**: the number of cards a limit still allows: 4 less the count in flight. Nothing at 0 or below. _Avoid_: capacity, slack.
+- **Room**: the number of cards a limit still allows: 4 less the count in flight for that Team (Projects) or that person (Tasks). Nothing at 0 or below. _Avoid_: capacity, slack.
 
 - **Stale card**: a Project or Task at `In progress` whose page was last edited 14 days or more before today. _Avoid_: dead card, old card.
 

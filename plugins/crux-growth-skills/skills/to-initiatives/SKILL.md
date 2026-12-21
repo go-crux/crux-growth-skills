@@ -19,7 +19,7 @@ review, Dropped Initiative, Live row, Weakest step, Candidate Initiative, Level 
 Rename, Round and Frontier are those of `references/glossary.md`. Use them as written.
 `references/notion-schema.md` is the one home of every property and of "Finding the system";
 `references/initiatives-layout.md` fixes how step 6 writes a row; `references/initiative-contract.md`
-fixes the page body. Every Notion action here is a capability (search, fetch a page, query with a filter,
+fixes the page body; "The owner" in `references/project-contract.md` fixes who may own a row. Every Notion action here is a capability (search, fetch a page, query with a filter,
 create a page, update a page, insert page content): use whichever tool in the session does it, and read
 every database by a filter, never through a saved view.
 
@@ -31,7 +31,7 @@ now, and the user can judge the context behind the draft.
 Check that the session can search Notion. Without it, stop and say, in plain words, that this runs on the
 team's own Notion: add the Notion connector in the app's connector settings, give it access to the
 workspace, then ask again. Then run "Finding the system" in `references/notion-schema.md`. Stop with its
-message where it stops: no system, or a `schema_version` below 2, or a setup in progress, each sending the
+message where it stops: no system, or a `schema_version` below 3, or a setup in progress, each sending the
 user to `/setup-growth-system`. Make no other Notion call before it has passed.
 
 Settle the quarter from the user's request, written `2027 Q1`. With none named, propose the quarter the
@@ -55,7 +55,7 @@ quarter (agreed, where it was proposed), or the skill has stopped with its messa
 Serves the principle Seek impact: Initiatives are picked from the steps that are weakest, so the plan is
 read first.
 
-Open each of the quarter's Objectives in full: its `Why`, its owner and its page body. Open the quarter's
+Open each of the quarter's Objectives in full: its `Why`, its page body and its `Team`, then open that Team for its `Members` and `Lead`. An Objective with no `Team` is named, and its Initiatives take their owners from the user. Open the quarter's
 `## <quarter>` section of the Strategy map page (`strategy_map_page`): the Growth model snapshot, the
 Weakest steps and each Objective's Candidate Initiatives. Where the section is missing, take the Weakest
 steps from each Objective's `Weak steps` heading and say so. Open further Learnings, Insights and Issues
@@ -100,7 +100,8 @@ with 3 to 5 already gets no new draft.
 
 Each draft is one workstream with one owner and one outcome. Two owners, or two outcomes judged
 separately, is two Initiatives; a goal stated only as a step towards another is part of that Initiative;
-a standing commitment with no outcome to move is not an Initiative (it is standing Tasks). Draft from each
+a standing commitment with no outcome to move is not an Initiative (it is standing Tasks). Propose each Initiative's one owner from its Objective's Team, as "The owner" in
+`references/project-contract.md` sets out: the Lead where the user has named nobody. Draft from each
 Objective's Weakest steps and its Candidate Initiatives, one Weakest step to at least one Initiative, and
 fill each field as `references/initiatives-layout.md` sets it: `Initiative`, `Objective`, `Key result`,
 `Target`, `Target unit`, `Target date`, `Quarter`, `Why`, `Owned by` and `Status` On track. A baseline for
@@ -109,14 +110,14 @@ source is a Named gap, put to the user in the grill, never filled in.
 
 Grill the draft in Rounds. Each Round is numbered questions, each with a recommendation worded so "yes"
 accepts it ("just write it" accepts every remaining one), then the skill waits. Cover, in order of what is
-open: the Named gaps, each Key result's Target and date, each owner, whether an Initiative should be split
+open: the Named gaps, each Key result's Target and date, each owner (one person, from the Team's `Members`), whether an Initiative should be split
 or merged, and the number per Objective. Run the second obligation of `references/context-load.md`
 against every Active Decision and put any breach to the user in its Round before going on. Fold the
 answers in and repeat until the Frontier is empty. The user may change or close an existing live row in
 the same Rounds; closing is Done or Dropped as in step 3.
 
 **Done when** every Objective has 3 to 5 agreed Initiatives (live and Carried rows counted), every field
-is sourced or a Named gap the user has answered, every Active Decision has been checked, and the Frontier
+is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, and the Frontier
 is empty.
 
 ## 5. Match before write
@@ -140,13 +141,18 @@ the user's yes it is a Changed row with `Initiative` among its fields; otherwise
 title is never applied silently. An update never re-keys: the `INI-n` is the row's for life. `Status` is
 not compared: an existing row's `Status` is never changed here.
 
+A live row whose `Owned by` holds more than one person is not written until the user says which one
+person owns it, recommending one: ask in this step, show the names, and treat the answer as the row's
+`Owned by` field. A name the user gives who is not in the Team's `Members` is a warning: say so, offer to
+add them to the Team's `Members`, and carry on either way.
+
 Show every Initiative with its Class and `INI-n` (New ones have none yet), each Changed field before and
 after, the Unsourced rows, and the Carry review answers from step 3 still to write. Ask for one yes for
 the New rows, the blank fields and the Carry review answers, and for the user's answer on each Changed
 field that waits. Nothing is written until they answer.
 
 **Done when** every agreed Initiative and every live row on the quarter carries a Class, each matched row
-is named by its `INI-n`, and the user has answered the proposal in words ("yes", "write it").
+is named by its `INI-n`, every row with several owners has the one person chosen, and the user has answered the proposal in words ("yes", "write it").
 
 ## 6. Write the rows and the bodies
 
@@ -157,10 +163,12 @@ Write on the answers, in this order, as `references/initiatives-layout.md` fixes
 
 1. **The step 3 updates**: Carry adds the quarter to `Quarter` (and sets a new `Target date` or `Objective`
    only where the user said); Done sets `Status`; Dropped sets `Status` to Done and adds the `Why` line.
-2. **New rows**: every field from the agreed answers, `Status` On track. `Owned by` is a workspace member;
-   one who matches nobody is reported and left blank, never guessed. Reuse an existing `Quarter` option
+2. **New rows**: every field from the agreed answers, `Status` On track. `Owned by` is the one person agreed, a
+   workspace member; one who matches nobody is reported and left blank, never guessed. A person outside
+   the Team's `Members` is written as agreed, and added to `Members` only on the user's yes. Reuse an existing `Quarter` option
    before adding one.
-3. **Changed rows**: the blank fields, and each changed field the user confirmed. A field the user left
+3. **Changed rows**: the blank fields, and each changed field the user confirmed, a multi-owner row's
+   `Owned by` among them once resolved to one person. A field the user left
    waiting is not written.
 4. **Each Initiative's page body**, to `references/initiative-contract.md`: all six sections as explicit
    `heading_2` blocks, because a markdown write drops headings, drafted from the Objective, the context
@@ -182,7 +190,7 @@ six headings verbatim and in order, and each field or section left waiting is na
 
 Tell the user, in the chat, for each Initiative: its `INI-n`, link and Class, what was written, and what is
 still proposed and waiting. Add the Initiatives carried, done or dropped; the Unsourced rows, left alone;
-any owner who matched nobody; the Named gaps still open; each Plan row marked `Not filed`, as a candidate
+any owner who matched nobody, any person outside the Team's `Members` and whether they were added; the Named gaps still open; each Plan row marked `Not filed`, as a candidate
 stub Project for `/to-projects`; and each Decision found in a source or the grill that is not yet on
 Decisions, as a candidate to log. Then point at `/to-projects` as the next step, on the first Project in a
 Plan.

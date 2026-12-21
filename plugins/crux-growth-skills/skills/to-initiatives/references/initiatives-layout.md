@@ -14,7 +14,7 @@ What step 6 writes on an Initiatives row, so two quarters and two brands read th
 | `Target date` | the day the Key result is read. Recommend the last day of the quarter (31 March, 30 June, 30 September, 31 December); a Carried Initiative keeps its date until the user moves it |
 | `Quarter` | the quarter, as `2027 Q1`, reusing an existing option; a Carried row keeps its earlier quarters and gains this one |
 | `Why` | one or two sentences: the Weakest step it answers, the evidence, what it unlocks. Never a restatement of the Key result; a reason nothing grounds is a Named gap |
-| `Owned by` | a person who is a member of the Notion workspace; a name that matches nobody is reported and left blank |
+| `Owned by` | exactly one person who is a member of the Notion workspace, proposed from the `Members` of its Objective's Team; a name that matches nobody is reported and left blank |
 | `Status` | On track on a new row. An existing row's `Status` is the team's live state: this skill never proposes a change to it, except Done for a closed row |
 
 `Why` of a row closed as a Dropped Initiative keeps its text and gains one line at the end: `Dropped <quarter>: <reason>`.

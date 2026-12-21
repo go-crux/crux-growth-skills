@@ -105,6 +105,18 @@ Where one Task cannot start until another has finished, the waiting Task names t
 
 The `## Tasks` order is the order the work runs, and it does not block on its own. A dependency holds only when it is written on the waiting Task. Name only the Tasks that truly gate it, never every Task above it in the list, and never a Task outside the same Project. A dependency cycle (A waits on B, B on A) is never written.
 
+## The owner
+
+Every Initiative, Project and Task has **exactly one person** to answer for it: `Owned by` on an Initiative or Project, `Assigned to` on a Task. Notion cannot cap a people property at one, so every skill that writes or moves one of these rows enforces it. A Task `Runs as` Claude still names one person, who reviews what Claude builds.
+
+**Where the person comes from.** A row's Team is found down the chain (Task → Project → Initiative → Objective → `Team`, as in `wip-limits.md`), and no Team property is added to the row. The owner is proposed from that Team's `Members`:
+
+1. **Propose one name, with the reason.** Where the user has named nobody, propose the Team's `Lead`, or the Member who owns the row's parent where one does, and say why in a few words. Never propose two people.
+2. **A name outside `Members`** is a warning and not a stop. Say who is not on the Team's `Members`, and offer to add them to it. Write the row with that person whichever way the user answers; add them to `Members` only on a yes.
+3. **A chain that reaches no Team** has no `Members` to propose from. Say so in one line, name the missing link, and take the person the user names.
+4. **A row met with several people** in `Owned by` or `Assigned to` (made by hand, or before this rule) is not written until the user says which one person owns it. Show the names, recommend one, and write only that person. A row the run only reads is left alone and named in the report.
+5. **A row with nobody** gets a proposed owner under rule 1, written on the user's yes with the rest of the row.
+
 ## The lifecycle
 
 ### Projects
@@ -135,7 +147,8 @@ A Project stays `In progress` until a person closes it: `/do-task` reports when 
 
 - `/to-projects` sets the Project's `Status` the user asks for, `Idea` by default, as the table above allows.
 - `/to-tasks` cuts Tasks for a Project at any status except `Done` and `Archived`. New Tasks take `Idea` under a Project at `Idea`, and `Not started` (Ready) under one at `Prioritised` or `In progress`, unless the user says otherwise.
-- **Any skill** moving a Project into `Prioritised` or `In progress`, or a Task into `In progress`, checks the WIP limits in `wip-limits.md` first, warns when the move would pass one, and makes it on the user's yes (ADR-0023).
+- Each of them proposes the one owner as "The owner" sets out.
+- **Any skill** moving a Project into `Prioritised` or `In progress`, or a Task into `In progress`, checks the WIP limits in `wip-limits.md` first (Projects for the Team their chain reaches, Tasks for the person assigned), warns when the move would pass one, and makes it on the user's yes (ADR-0023).
 
 ## Dates
 
