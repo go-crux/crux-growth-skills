@@ -19,7 +19,7 @@ paragraphs in the same order; nothing is dropped.
 This section is setup's own: a repair finds where it differs from this layout and rewrites it (steps 3
 and 6 of `SKILL.md`), so write it exactly as here.
 
-One callout, icon 🪜, blue background, holding the hierarchy line in bold: "**Objective → Initiative → Project → Task**". Each of the four names is a plain text link to its database, by the IDs in the Settings page block: Objective to the Objectives database (`objectives_database`), never the Strategy map.
+One callout, icon 🪜, blue background, holding the hierarchy line in bold: "**Team → Objective → Initiative → Project → Task**". Each of the five names is a plain text link to its database, by the IDs in the Settings page block: Team to the Teams database (`teams_database`), Objective to the Objectives database (`objectives_database`), never the Strategy map.
 
 Under the callout, a table with its header row on, its rows in this order and its text verbatim.
 Each Component cell is the component's name in bold, as a plain text link to its database or page
@@ -30,6 +30,7 @@ Examples: examples. Planning cadence and triggers. Skill."; nothing is dropped.
 
 | Component | Purpose | Examples | Planning cadence and triggers | Skill |
 |---|---|---|---|---|
+| Team | Who is on the team. Every Objective belongs to one team, and owners are drawn from its members | "Growth: Sam (lead), Priya, Alex" | At setup; when someone joins or leaves | `/setup-growth-system` |
 | Objective | Where the team must get to this quarter. It's the Objective in an OKR: qualitative, ambitious and easy to remember, with no number in it. Set 2 to 3 per team, and 3 to 5 for the whole company | "Make repeat purchase our engine of growth"; "Improve Meta Ads acquisition efficiency" | Quarterly, at the quarter's start | `/to-objectives` |
 | Strategy map | Each quarter's growth model, its weakest steps and links to its Objectives | "2027 Q1: repeat purchase is the weakest step, with only 18% of first-time buyers ordering again within 90 days" | Quarterly, with the Objectives | `/to-objectives` |
 | Initiative | A workstream that moves one Objective. It carries one Key result, the KR in an OKR: a measurable outcome with a baseline and a target. Set 3 to 5 per Objective | "Lift 90-day repeat rate from 18% to 24% with a post-purchase programme"; "Build an ad production system for Meta Ads, from 10 new ads a month to 30" | Quarterly, after the Objectives | `/to-initiatives` |
@@ -59,7 +60,7 @@ orange, Learn on green. Under it, its entries in the order given, each followed 
 as written here. Every entry carries its grey line, the Strategy map's included; a repair writes a
 missing or drifted one in the Plan column back to this wording.
 
-- **Plan:** Objectives ("A quarter's direction, served by 3 to 5 Initiatives."), Strategy map ("Each quarter's growth model and weakest steps."), Initiatives ("Workstreams, each with one Key result."), Projects ("The whole context of each piece of work.").
+- **Plan:** Teams ("Who is on each team; every Objective belongs to one."), Objectives ("A quarter's direction, served by 3 to 5 Initiatives."), Strategy map ("Each quarter's growth model and weakest steps."), Initiatives ("Workstreams, each with one Key result."), Projects ("The whole context of each piece of work.").
 - **Do:** Tasks ("The board: tasks and experiments."), Issues ("Open problems nobody has the answer to yet.").
 - **Learn:** Decisions ("Choices the team complies with."), Learnings ("What we concluded, rated on evidence."), Insights ("What customers say, verbatim.").
 
