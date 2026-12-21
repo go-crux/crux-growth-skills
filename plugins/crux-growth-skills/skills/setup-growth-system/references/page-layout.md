@@ -16,16 +16,29 @@ paragraphs in the same order; nothing is dropped.
 
 **## How it fits together**
 
-One callout, icon 🪜, blue background, holding the hierarchy line in bold: "**Objective → Initiative → Project → Task**". Under it, a bulleted list. In the callout and the list, each bold name is a plain text link to its page: Objective, Initiative, Project, Task, Issues, Decisions, Learnings and Insights to their databases, by the IDs in the Settings page block. A link, never a page mention or a database block, so the line reads as text.
+This section is setup's own: a repair finds where it differs from this layout and rewrites it (steps 3
+and 6 of `SKILL.md`), so write it exactly as here.
 
-- "**Objective**: a quarter's qualitative direction, served by 3 to 5 Initiatives."
-- "**Initiative**: serves one Objective, and carries one Key result."
-- "**Project**: the whole context of one piece of work, hanging from an Initiative."
-- "**Task**: the action somebody, or Claude, actually does; an Experiment is a Task that tests a hypothesis."
-- "**Issues** are open problems nobody has the answer to yet. Solving one creates Tasks or a Decision."
-- "**Decisions** are choices the team complies with or breaches. A new one supersedes an old one; none is edited into another."
-- "**Learnings** are what the team has concluded and could be wrong about, rated on the evidence ladder (Proven, Validated, Directional, Anecdotal)."
-- "**Insights** are what customers say, banked in their own words."
+One callout, icon 🪜, blue background, holding the hierarchy line in bold: "**Objective → Initiative → Project → Task**". Each of the four names is a plain text link to its database, by the IDs in the Settings page block: Objective to the Objectives database (`objectives_database`), never the Strategy map.
+
+Under the callout, a table with its header row on, its rows in this order and its text verbatim.
+Each Component cell is the component's name in bold, as a plain text link to its database or page
+by the IDs in the Settings page block (the Strategy map to `strategy_map_page`). Every link here is
+a link, never a page mention or a database block, so the section reads as text. Where the connector
+cannot make a table, write each row as one paragraph in the same order, "**Component**: purpose.
+Planning cadence and triggers. Skill."; nothing is dropped.
+
+| Component | Purpose | Planning cadence and triggers | Skill |
+|---|---|---|---|
+| Objective | A quarter's qualitative direction, served by 3 to 5 Initiatives | Quarterly, at the quarter's start | `/to-objectives` |
+| Strategy map | Each quarter's growth model, its weakest steps and links to its Objectives | Quarterly, with the Objectives | `/to-objectives` |
+| Initiative | A workstream serving one Objective, with one Key result | Quarterly, after the Objectives | `/to-initiatives` |
+| Project | The whole context of one piece of work | When an Initiative's next piece of work starts | `/to-projects` |
+| Task | The action a person or Claude does; an Experiment is a Task that tests a hypothesis | When a Project is prioritised; the board triaged with `/prioritise` | `/to-tasks` |
+| Issue | An open problem nobody has the answer to yet | As one comes up | Coming soon |
+| Decision | A choice the team complies with; a new one supersedes an old one, never edits it | When one is settled: the outcome of a meeting, of an email or Slack thread, an Issue closed, a test result acted on, a project close-out | Coming soon |
+| Learning | What the team concluded, rated on the evidence ladder | After a test result, customer survey, aggregated review findings or a piece of analysis | Coming soon |
+| Insight | What customers say, in their own words | When customer evidence comes in: surveys, aggregated reviews, interviews, support tickets | Coming soon |
 
 **## The four principles**
 
@@ -43,7 +56,8 @@ A divider.
 Three columns of equal width, so they read as one row of three. Each column opens with its label
 as a third-level heading on a coloured background, the column's header bar: Plan on blue, Do on
 orange, Learn on green. Under it, its entries in the order given, each followed by its grey line,
-as written here.
+as written here. Every entry carries its grey line, the Strategy map's included; a repair writes a
+missing or drifted one in the Plan column back to this wording.
 
 - **Plan:** Objectives ("A quarter's direction, served by 3 to 5 Initiatives."), Strategy map ("Each quarter's growth model and weakest steps."), Initiatives ("Workstreams, each with one Key result."), Projects ("The whole context of each piece of work.").
 - **Do:** Tasks ("The board: tasks and experiments."), Issues ("Open problems nobody has the answer to yet.").
@@ -61,4 +75,4 @@ stay where Notion put them, so each shows twice: better than a child lost.
 
 ## The Strategy map page
 
-Titled `Strategy map`, with its icon from `notion-schema.md`, a child of the Growth system page. Body: empty. It holds no section until `/to-objectives` writes the first, one `## <quarter>` per quarter as "Pages" in `notion-schema.md` fixes it. A Strategy map that an earlier version of this skill created keeps the headings it has.
+Titled `Strategy map`, with its icon from `notion-schema.md`, a child of the Growth system page. Body: empty. It holds no section until `/to-objectives` writes the first, one `## <quarter>` per quarter as "Pages" in `notion-schema.md` fixes it. A Strategy map that an earlier version of this skill created may hold `## Objectives` and `## Reasoning`: a repair removes each that holds nothing under it, and leaves one that holds content as it is, named in the close. Every `## <quarter>` section stays as it is.

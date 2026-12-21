@@ -29,7 +29,9 @@ the list is everything, a single property or nothing.
 
 **Additive only.** The run adds databases, properties, select options, views and pages. It never
 renames, removes or retypes any of them, never creates, edits or deletes a row, and never writes a
-page body the user may have edited. A removed select option blanks every row that held it, so
+page body the user may have edited, apart from the parts setup owns: the Growth system page's
+"How it fits together" section, the grey lines in its Plan column, and the empty headings an
+earlier version left on the Strategy map (ADR-0024). A removed select option blanks every row that held it, so
 options are never removed or renamed. The one exception is the Schema version 1 to 2 move (step 5,
 item 7, and "Additive only" in `references/notion-schema.md`): it creates Objectives rows, turns
 Initiatives `Quarter` into a multi-select, relates each Initiative to its Objectives row and, only
@@ -94,19 +96,33 @@ live Notion by fetching it:
    exact name. Absent: missing. Present with the schema's type: for a select or status, match every
    option by name and list each absent one as missing (extra options and other groupings stay).
    Present with another type: a **Difference**, except Initiatives `Objective` and `Quarter` on a
-   system that item 6 finds at Schema version 1, which are the move. A relation counts as present
+   system that item 7 finds at Schema version 1, which are the move. A relation counts as present
    when it relates to the database the Relations table names.
 3. **Views.** Match each row of the Views table by database and view name. Absent: missing. A view
    present under that name stays as the user has it, whatever its filter.
 4. **Pages.** The Strategy map: `strategy_map_page` from the block, fetched; where the line is
    absent, a child of the Growth system page titled `Strategy map`. Absent: missing. The Growth
    system page body: missing only when the page holds nothing but its child pages and databases,
-   as after an interrupted run; a page with any other content stays as the user has it. Where the
+   as after an interrupted run; a page with any other content stays as the user has it, apart from
+   the parts item 5 compares. Where the
    Growth system page is private and step 1 listed a teamspace, note it for
    step 7; it is not a Change list item, and a repair never moves the page.
-5. **The Settings page block.** Missing lines are those the items above will add. When
+5. **The parts of the pages setup owns**, at any Schema version: on the Growth system page where
+   item 4 did not find its body missing, and on the Strategy map where it is present. Compare each
+   with `references/page-layout.md`; each difference is a **page text item**:
+   - **How it fits together.** Where the page holds that heading, compare the section under it
+     with the layout: the callout's chain and its four links (Objective to the Objectives
+     database), and the table, row by row and cell by cell. Any difference makes one Change list
+     item: rewrite How it fits together to the current layout. Where the user has removed the
+     heading, the page stays as it is: nothing is written back.
+   - **Plan grey lines.** Each Plan entry, the Strategy map included, followed by its grey line as
+     the layout writes it. Each missing or drifted line is a Change list item.
+   - **The Strategy map's old headings.** Where it holds `## Objectives` or `## Reasoning`, see
+     whether anything sits under it before the next heading. Empty: a Change list item to remove
+     it. Holding content: note it for step 7; it stays.
+6. **The Settings page block.** Missing lines are those the items above will add. When
    `setup_state` is `in_progress`, an earlier run did not finish.
-6. **The version 1 to 2 move.** Read Initiatives `Objective` and say which of three states it is in:
+7. **The version 1 to 2 move.** Read Initiatives `Objective` and say which of three states it is in:
    - **A select:** the move is needed in full. Query the Initiatives data source and note each value
      of the `Objective` select in use, how many Initiatives carry it, and the union of those
      Initiatives' `Quarter` values; note whether `Quarter` is still a select. Initiatives with no
@@ -118,9 +134,11 @@ live Notion by fetching it:
 
 **Done when** every database, every property and select option, every view and both pages of the
 schema is on the Change list as either present, missing, or a Difference, each missing
-database, property, option, view and page is named with the database it belongs to, and the
-version 1 to 2 move is on the list as needed in full, naming each value with its Initiative count
-and Quarter union, as only the naming left, or as nothing to do.
+database, property, option, view and page is named with the database it belongs to, How it fits
+together, each Plan grey line and each old Strategy map heading is on the list as matching, to
+write or to remove (or noted as holding content), and the version 1 to 2 move is on the list as
+needed in full, naming each value with its Initiative count and Quarter union, as only the naming
+left, or as nothing to do.
 
 ## 4. Confirm
 
@@ -138,8 +156,11 @@ and Quarter union, as only the naming left, or as nothing to do.
   goes in, and any **Differences**, each with what the schema expects and the line that it is left
   as it is. Where an earlier setup was interrupted, say that this run finishes it. State that
   nothing is renamed, removed or changed and that no row is touched, apart from the
-  Schema version 1 move below where it applies. Name any database the
+  Schema version 1 move below and the page text items, where they apply. Name any database the
   Settings page records that Notion no longer holds as one to recreate empty, so the one yes covers it.
+  - **Page text** gets one line each: rewrite How it fits together to the current layout; write
+    back each missing or drifted Plan grey line (name the entry); remove each empty old heading
+    from the Strategy map (name it). Say that nothing else on either page is touched.
   - **A system at Schema version 1** also gets this item, in plain words: Objectives becomes its own
     database, and each value of the `Objective` select in use becomes a row on it (name each value
     and how many Initiatives carry it); every Initiative with a value is related to its row;
@@ -248,7 +269,14 @@ Serves all four principles: the page is where the team first reads what the syst
    `references/page-layout.md` fixes it, finding each database, the Strategy map and the Settings
    page by the IDs in the block. Note any callout or column written as plain paragraphs instead,
    for step 7.
-2. Only where item 1 wrote the body in this run (a page the user has edited is never touched):
+2. Where step 3 listed page text items, make each, touching nothing else on either page: replace
+   the content under `## How it fits together`, up to the next heading, with the section as
+   `references/page-layout.md` fixes it; rewrite each listed grey line in place; delete each listed
+   empty heading on the Strategy map. Never rewrite a whole page for them. Write explicit blocks
+   (a heading, a callout, a table), since a markdown write can drop them, and fetch each page
+   after to read the change back against the layout. Note a table written as paragraphs for step 7.
+3. Only where item 1 or item 2 wrote to the Growth system page in this run (a part setup does not own is
+   never touched):
    fetch the Growth system page and check that every database, the Strategy map and the Settings
    page whose ID is in the block is on it and not in the trash, since a body write can displace a
    child. Restore any of those in the trash, move any no longer on the page back to it, place each
@@ -256,14 +284,15 @@ Serves all four principles: the page is where the team first reads what the syst
    does. Then check that each database block that carried an icon before the write still carries
    it, and set any icon the write lost as the Icons convention says. An icon that still will not
    set does not stop the run: note it for step 7.
-3. Only then write the schema's `schema_version` and `setup_state: complete`, by changing those two
+4. Only then write the schema's `schema_version` and `setup_state: complete`, by changing those two
    lines of the block. It is the last write of the run.
 
 When a write fails, stop and report as step 5 does.
 
 **Done when** the block reads the schema's `schema_version` and `setup_state: complete` and, where
-item 1 wrote the body, the page holds every heading of `references/page-layout.md` and the check in
-item 2 has passed; a page the user had edited is left as it is.
+item 1 wrote the body, the page holds every heading of `references/page-layout.md`; each page text
+item of item 2 reads back as the layout gives it; where either wrote, the check in item 3 has
+passed; and every part of a page that setup does not own is left as it is.
 
 ## 7. Close
 
@@ -279,8 +308,10 @@ Tell the user, in the chat:
   which values and how many Initiatives it related, that `Quarter` now takes several quarters,
   and that the old `Objective` select is gone with every value on a row. Where the Growth system
   page was already laid out by the user, Objectives sits at its foot: say it can be dragged to the
-  top of Plan. Name each Difference again and say it was left as it is. Where step 3 noted
-  the page as private, say so, and that moving it into a teamspace lets the team share it. Give the
+  top of Plan. Where page text items ran, say that How it fits together now shows the current
+  layout, name each grey line written back and each old Strategy map heading removed, and name any
+  old heading that held content and was left. Name each Difference again and say it was left as
+  it is. Where step 3 noted the page as private, say so, and that moving it into a teamspace lets the team share it. Give the
   Growth system page's link.
 - **Either way:** name any icon that could not be set, so the user can add it by hand, and any part
   of the page written as plain paragraphs instead of callouts or columns. Then name `/to-objectives`
@@ -288,5 +319,6 @@ Tell the user, in the chat:
   there into Initiatives, Projects and Tasks.
 
 **Done when** the chat message carries the points for the run's kind (where the page is, after a
-build), any unset icon or plain-paragraph fallback, the link to the Growth system page, and
+build; after a repair, each page text item made and each old heading left holding content), any
+unset icon or plain-paragraph fallback, the link to the Growth system page, and
 `/to-objectives` as the next skill.
