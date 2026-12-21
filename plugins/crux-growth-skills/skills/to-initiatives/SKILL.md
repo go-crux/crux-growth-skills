@@ -42,9 +42,10 @@ say that `/to-objectives` agrees them first.
 Run the context load in `references/context-load.md`, all five reads. The subject is the quarter's
 Objectives: pass 2 of reads 2 to 4 opens the rows on any lever or channel their titles and `Why` name.
 Read 5 is Initiatives with `Status` not Done: pass 1 asks for the title, `ID`, `Status`, `Quarter` and
-`Objective`; pass 2 opens each one that is under one of the quarter's Objectives or that step 3 applies to, and its title, `Key result`,
-`Target`, `Target unit`, `Target date`, `Why` and `Owned by` are the before state for step 5, each keyed by its `INI-n`. Initiatives
-on other quarters are history: count them and open none in full. Name what each read showed, empty reads
+`Objective`; pass 2 opens each one that is under one of the quarter's Objectives or that step 3 applies to,
+and its title, `Key result`, `Target`, `Target unit`, `Target date`, `Why` and `Owned by` are the before state
+for step 5, each keyed by its `INI-n`. Initiatives on other quarters that step 3 does not apply to are history:
+count them and open none in full. Name what each read showed, empty reads
 included, as obligation 1 says.
 
 **Done when** the message names all five reads with their counts and what was opened, and states the
@@ -75,7 +76,8 @@ than Done that meets either of these:
 
 - (a) its `Quarter` does not hold the quarter, and it sits under a Carried Objective or under an Objective
   that is no longer Active;
-- (b) its `Quarter` already holds the quarter, but it sits under an Objective that is not Active, such as a Dropped one.
+- (b) its `Quarter` already holds the quarter, but it sits under an Objective that is not Active, such as a
+  Dropped one.
 
 Show each with its `INI-n`, title, `Status` and `Target`, and propose, one recommendation each, worded so
 "yes" accepts it:

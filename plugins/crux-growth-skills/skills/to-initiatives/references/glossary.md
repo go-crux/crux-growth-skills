@@ -8,7 +8,7 @@ The terms `SKILL.md` and `initiatives-layout.md` use beyond the growth system's 
 
 - **Carried Objective**: one of the quarter's Objectives whose `Quarter` also holds an earlier quarter. Its Initiatives from that earlier quarter are reviewed first. _Avoid_: old objective, rollover.
 
-- **Carry review**: step 3, where each Initiative at a `Status` other than Done is Carried, closed as Done, or closed as Dropped, before any new Initiative is drafted, when either its `Quarter` does not hold the quarter and it sits under a Carried Objective or an Objective no longer Active, or its `Quarter` holds the quarter and its `Objective` is not Active. Carrying an Initiative under an Objective no longer Active re-points `Objective` to one the user names; for the second, that is the whole of the Carry. _Avoid_: clean-up, triage.
+- **Carry review**: step 3, where each Initiative at a `Status` other than Done is Carried, closed as Done, or closed as Dropped, before any new Initiative is drafted. It covers an Initiative whose `Quarter` does not hold the quarter and which sits under a Carried Objective or an Objective no longer Active, and one whose `Quarter` holds the quarter but whose `Objective` is not Active. Carrying an Initiative under an Objective no longer Active re-points `Objective` to one the user names; where `Quarter` already holds the quarter, that re-point is the whole of the Carry. _Avoid_: clean-up, triage.
 
 - **Dropped Initiative**: an Initiative the team stops without finishing. Initiatives has no Dropped status, so it is set to Done and its `Why` gains the line `Dropped <quarter>: <reason>`. _Avoid_: cancelled, archived.
 
