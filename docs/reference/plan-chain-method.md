@@ -304,7 +304,7 @@ A project whose body lacks the ten headings, or a task whose body lacks its sect
 
 ### What the page is for
 
-An **Initiative** is a workstream serving one Objective, with one owner and one Key result, spanning
+An **Initiative** is a workstream that moves one Objective, with one owner and one Key result, spanning
 several projects. Its row holds the fields (`Key result`, `Target`, `Target unit`, `Target date`,
 `Quarter`, `Why`, `Owned by`, `Status`, `Objective`). Its **page body holds the plan the projects
 inherit**: the shape of the work, its sequence, and the context every project under it would
