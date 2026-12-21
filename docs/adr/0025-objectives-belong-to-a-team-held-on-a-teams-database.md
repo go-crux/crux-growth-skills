@@ -1,0 +1,5 @@
+# Objectives belong to a Team, held on a Teams database
+
+**Status:** Accepted, 2026-12-21. Reverses the "no roster" rule of schema version 2.
+
+Schema version 2 held people only in people properties, with no roster, and set Objectives for the whole business. Most growth systems are set up for one growth team, and a team's Objectives, owners and WIP only make sense against who is on it. So schema version 3 adds a Teams database (`TEAM`: `Team`, `Members` as Notion people, one `Lead`), and every Objective links to exactly one Team. Initiatives, Projects and Tasks inherit their Team down the chain and hold no Team property, because Notion cannot roll a value down more than one level and a hand-kept copy drifts. Setup creates one row, Growth, with the person running it as Lead, named on the Change list so the one yes can rename it: setup data, the stated exception to "no sample rows". A repair of version 2 adds the database and that row, and links every Objective without a Team to it. A whole-company plan is a Team called Company (3 to 5 Objectives; 2 to 3 for any other team). Capacity per person is left for later; the Members list is where it will hang.

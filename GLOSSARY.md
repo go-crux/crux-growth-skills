@@ -24,11 +24,13 @@ Crux growth skills: free skills any brand installs in its own Claude that carry 
 
 The skills that run a growth team's operating rhythm on its own Notion: plan, prioritise, build, capture. Their shared files (`context-load.md`, `notion-schema.md`, `principles.md`, the contracts, `experiment-scoping.md` and `wip-limits.md`) have one canonical copy in `shared/growth-system/`, synced byte for byte into each growth-system skill's `references/`, because a skill reads nothing outside its own folder.
 
-- **Growth system**: the eight Notion databases (Objectives, Initiatives, Projects, Tasks, Issues, Decisions, Learnings, Insights) plus the skills that read and write them, shared by everyone on the brand's team. _Avoid_: growth OS, operating system (in a skill), workspace.
+- **Growth system**: the nine Notion databases (Teams, Objectives, Initiatives, Projects, Tasks, Issues, Decisions, Learnings, Insights) plus the skills that read and write them, shared by everyone on the brand's team. _Avoid_: growth OS, operating system (in a skill), workspace.
 
 - **Growth system page**: the Notion home page `/setup-growth-system` always creates fresh, titled `Growth system`: the explainer, the four principles, each database and the Strategy map laid out under Plan, Do and Learn, and the Settings page. Built in a teamspace the user confirms, so the team shares it (ADR-0021). _Avoid_: Growth Hub (that is the Crux product the system later moves into), dashboard, parent page.
 
 - **Settings page**: the child of the Growth system page titled exactly `Growth system settings`, maintained by `/setup-growth-system` and never edited by hand, holding every database ID and the `Schema version`. Every growth-system skill finds it by that title and addresses databases only through it, by filter, never by saved-view ID. _Avoid_: config, reference file, IDs file.
+
+- **Team**: a row on Teams: a name, its `Members` (Notion people) and one `Lead`. Every Objective belongs to exactly one Team; Initiatives, Projects and Tasks take theirs down the chain and hold none of their own. Setup starts with one, Growth; a whole-company plan is a Team called Company. _Avoid_: squad, department, pod, roster.
 
 - **Objective**: where the team must get to in a quarter, the Objective of an OKR: qualitative, ambitious and memorable, with no number in it, such as "make repeat purchase our engine of growth". 2 to 3 per team, 3 to 5 for the whole company. Chosen by `/to-objectives` from the growth model's weakest steps and the team's learnings, insights and issues; a row on Objectives. Aimed at a quarter, it often runs into a second. _Avoid_: goal, priority, strategy, OKR (the pair as a whole: here the Objective and its Initiatives' Key results).
 
