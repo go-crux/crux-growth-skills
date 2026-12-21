@@ -30,7 +30,7 @@ Query, each with a filter and to the end of its pages:
 - **Initiatives** with `Status` not `Done`.
 - **Objectives** with `Status` not `Dropped`, for their `Team`, and **Teams**, for their `Members` and `Lead`.
 
-Ask for the title, `ID`, `Status`, last edited time and the properties the later steps use (`Priority`, `Initiative`, `Project`, `Due`, `Owned by`, `Assigned to`, `Runs as`, `Type`, `ICE`). Relate each Task to its Project and each Project to its Initiative by `ID`; where a Task's Project is not in the read (it is `Done` or `Archived`), fetch that Project for its `Status`. Then find each Project's Team down the chain (Project → `Initiative` → `Objective` → `Team`, as `references/wip-limits.md` sets out), fetching an Initiative or Objective that is not in the read. A Project whose chain reaches no Team is grouped under no team, with the missing link noted. Fetch the page of every Task at `Blocked` and read its `Blocked by` section.
+Ask for the title, `ID`, `Status`, last edited time and the properties the later steps use (`Priority`, `Initiative`, `Project`, `Due`, `Owned by`, `Assigned to`, `Runs as`, `Type`, and on an Experiment `Impact`, `Confidence` and `Ease`, since `ICE` is a formula no read returns). Relate each Task to its Project and each Project to its Initiative by `ID`; where a Task's Project is not in the read (it is `Done` or `Archived`), fetch that Project for its `Status`. Then find each Project's Team down the chain (Project → `Initiative` → `Objective` → `Team`, as `references/wip-limits.md` sets out), fetching an Initiative or Objective that is not in the read. A Project whose chain reaches no Team is grouped under no team, with the missing link noted. Fetch the page of every Task at `Blocked` and read its `Blocked by` section.
 
 Tell the user in one line what was read: how many Projects, Tasks, Initiatives and Teams.
 
@@ -68,7 +68,7 @@ Rank each board's Candidates by these rules, each deciding only what the rule ab
 
 1. The Initiative the card serves, through its Project or directly, at `At risk` or `Off track` before any other `Status`, and before a card with no Initiative.
 2. The Project's `Priority`: `P1`, then `P2`, then `P3`, then none. A Task takes its Project's.
-3. `ICE`, highest first, on Experiments; a card with no `ICE` after one with.
+3. `ICE`, highest first, on Experiments, taken as the average of `Impact`, `Confidence` and `Ease`; a card with one of the three blank has no `ICE` and ranks after one with.
 4. `Due`, soonest first; a card with no `Due` last.
 
 Cards still tied keep the order the board returned them in. Show the two tables in `references/prioritise-layout.md`.
