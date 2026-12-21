@@ -5,8 +5,8 @@ description: Break the quarter's Objectives into Initiatives in the team's growt
 
 # Break the quarter's Objectives into Initiatives
 
-Leave the team with 3 to 5 Initiatives for each of the quarter's Objectives, each a row on Initiatives with
-a Key result, a Target, an owner and a page body its Projects inherit. Last quarter's Initiatives are
+Leave the team with 3 to 5 Initiatives for each of the quarter's Objectives, each a row on Initiatives named as
+its Key result, with a Target, an owner and a page body its Projects inherit. Last quarter's Initiatives are
 carried, closed or dropped first, and a second run over the same plan reports every row Unchanged. The
 user sees only the chat and their Notion, never this skill or its references: say what was found and what
 will be written in plain words, and never name a file, a key or a tool.
@@ -42,8 +42,8 @@ say that `/to-objectives` agrees them first.
 Run the context load in `references/context-load.md`, all five reads. The subject is the quarter's
 Objectives: pass 2 of reads 2 to 4 opens the rows on any lever or channel their titles and `Why` name.
 Read 5 is Initiatives with `Status` not Done: pass 1 asks for the title, `ID`, `Status`, `Quarter` and
-`Objective`; pass 2 opens each one that is under one of the quarter's Objectives, and its `Key result`,
-`Target`, `Target unit`, `Target date`, `Why` and `Owned by` are the before state for step 5. Initiatives
+`Objective`; pass 2 opens each one that is under one of the quarter's Objectives, and its title, `Key result`,
+`Target`, `Target unit`, `Target date`, `Why` and `Owned by` are the before state for step 5, each keyed by its `INI-n`. Initiatives
 on other quarters are history: count them and open none in full. Name what each read showed, empty reads
 included, as obligation 1 says.
 
@@ -72,7 +72,7 @@ Serves the principle Stay agile: a quarter's plan changes in the open, on one ro
 
 Skip this step when no Initiative needs it, and say so. It applies to every Initiative at a `Status` other
 than Done whose `Quarter` does not hold the quarter and which sits under either a Carried Objective or an
-Objective that is no longer Active. Show each with its `Status`, `Key result` and `Target`, and propose,
+Objective that is no longer Active. Show each with its `INI-n`, title, `Status` and `Target`, and propose,
 one recommendation each, worded so "yes" accepts it:
 
 - **Carry**: add the quarter to `Quarter`, keeping its earlier quarters, and keep its `Target date`
@@ -94,18 +94,18 @@ step was skipped with the reason said.
 Serves the principle Seek impact: a few workstreams, each aimed at a step where effort pays most.
 
 Count each Objective's Initiatives first: its live rows from step 1 and the Carried ones from step 3.
-Those stand as they are and count toward its 3 to 5. Draft new Initiatives only for the shortfall below 3,
+Those stand as they are and count toward its 3 to 5, and each draft that revises one carries that row's `INI-n`. Draft new Initiatives only for the shortfall below 3,
 and offer a fourth or fifth where a Weakest step or a Candidate Initiative is not yet served. An Objective
 with 3 to 5 already gets no new draft.
 
-Each draft is one workstream with one owner and one outcome. Two owners, or two outcomes judged
+Each draft is one workstream with one owner and one outcome, and its title is that outcome as a Key result with its number in it ("Sign 4 new retainers", never "Sign new retainers"). Two owners, or two outcomes judged
 separately, is two Initiatives; a goal stated only as a step towards another is part of that Initiative;
 a standing commitment with no outcome to move is not an Initiative (it is standing Tasks). Propose each Initiative's one owner from its Objective's Team, as "The owner" in
 `references/project-contract.md` sets out: the Lead where the user has named nobody. Draft from each
 Objective's Weakest steps and its Candidate Initiatives, one Weakest step to at least one Initiative, and
-fill each field as `references/initiatives-layout.md` sets it: `Initiative`, `Objective`, `Key result`,
-`Target`, `Target unit`, `Target date`, `Quarter`, `Why`, `Owned by` and `Status` On track. A baseline for
-the Key result comes from the Growth model snapshot or the Objective's evidence, cited. A field with no
+fill each field as `references/initiatives-layout.md` sets it: `Initiative` (the title, which is the Key result with its number in it, such as "Sign 4 new retainers"),
+`Objective`, `Key result` (the baseline and how the result is read), `Target`, `Target unit`, `Target date`, `Quarter`, `Why`, `Owned by` and `Status` On track. A number in the title
+and a baseline for the `Key result` come from the Growth model snapshot or the Objective's evidence, cited. A field with no
 source is a Named gap, put to the user in the grill, never filled in.
 
 Grill the draft in Rounds. Each Round is numbered questions, each with a recommendation worded so "yes"
@@ -125,20 +125,24 @@ is empty.
 Serves the principle Stay agile: the plan changes in the open, so a re-run reads what is there before it
 writes.
 
-Put each agreed Initiative, and each live row on the quarter, in a Class. A title is the join key, matched
+Put each agreed Initiative, and each live row on the quarter, in a Class. The join key is the `INI-n`: a
+draft carries the `INI-n` of the row it came from, a live row read in step 1 or a row carried in step 3,
+and is matched to that row whatever its title now says. A draft with no `INI-n` is matched by its title,
 exactly:
 
 | Class | What it is | What happens |
 |---|---|---|
-| **New** | an agreed Initiative with no live row of the same title | created on the user's yes |
-| **Unchanged** | matched, and no field differs | reported, nothing written |
-| **Changed** | matched, and a field differs | a blank field is filled on the yes; a field the row carries waits, shown as what it says now and what it would say |
+| **New** | an agreed Initiative with no `INI-n` and no live row of the same title | created on the user's yes |
+| **Unchanged** | matched, and no field differs, the title included | reported, nothing written |
+| **Changed** | matched, and a field differs, the title and the number in it among them | a blank field is filled on the yes; a field the row carries waits, shown as what it says now and what it would say |
 | **Unsourced** | a live row on the quarter that none of the quarter's Objectives covers: its `Objective` is blank, or is not one of them | reported and left alone, never archived |
 
-An agreed Initiative with no row of its title that covers the same work as a live row (the same
-Objective and the same Key result or Weakest step) is a Rename: show the old and new title and ask. On
-the user's yes it is a Changed row with `Initiative` among its fields; otherwise it is New. A different
-title is never applied silently. An update never re-keys: the `INI-n` is the row's for life. `Status` is
+A draft that carries an `INI-n` is never a Rename: a change to its title, a new number included, is a
+Changed field on that row, shown before and after and waiting for the user's answer. Only a draft with no
+`INI-n` and no row of its title that covers the same work as a live row (the same Objective and the same
+Weakest step) is a Rename: show the old and new title and ask. On the user's yes it is a Changed row with
+`Initiative` among its fields; otherwise it is New. A different title is never applied silently. An update
+never re-keys: the `INI-n` is the row's for life. `Status` is
 not compared: an existing row's `Status` is never changed here.
 
 A live row whose `Owned by` holds more than one person is not written until the user says which one
@@ -147,7 +151,7 @@ person owns it, recommending one: ask in this step, show the names, and treat th
 add them to the Team's `Members`, and carry on either way.
 
 Show every Initiative with its Class and `INI-n` (New ones have none yet), each Changed field before and
-after, the Unsourced rows, and the Carry review answers from step 3 still to write. Ask for one yes for
+after, the Unsourced rows, and the Carry review answers from step 3 still to write. A Changed title is shown whole, the number in it too. Ask for one yes for
 the New rows, the blank fields and the Carry review answers, and for the user's answer on each Changed
 field that waits. Nothing is written until they answer.
 

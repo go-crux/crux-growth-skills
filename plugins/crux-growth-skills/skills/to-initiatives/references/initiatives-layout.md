@@ -6,9 +6,9 @@ What step 6 writes on an Initiatives row, so two quarters and two brands read th
 
 | Property | Written as |
 |---|---|
-| `Initiative` | the workstream in a short phrase, such as "Win back first-time buyers by email"; the join key for a re-run, so it is never reworded without the user's yes |
+| `Initiative` | the Key result, with its number in it, such as "Lift the second-order rate to 22%" or "Sign 4 new retainers"; never a bare workstream phrase. A re-run matches the row by its `INI-n`, so a changed number is a Changed field, not a new row; a title is never reworded without the user's yes |
 | `Objective` | the relation to the one Objective it serves |
-| `Key result` | one sentence stating the outcome and its baseline: "Lift the second-order rate from 18% to 22%" |
+| `Key result` | the baseline and how the result is read, not a restatement of the title: "baseline 18% this quarter; share of first-time buyers ordering again within 90 days" |
 | `Target` | the number the Key result aims at, as a number: `22` |
 | `Target unit` | what `Target` counts: `%`, `orders a month`, `£ per order` |
 | `Target date` | the day the Key result is read. Recommend the last day of the quarter (31 March, 30 June, 30 September, 31 December); a Carried Initiative keeps its date until the user moves it |

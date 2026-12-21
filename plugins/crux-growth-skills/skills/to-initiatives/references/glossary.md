@@ -22,9 +22,9 @@ The terms `SKILL.md` and `initiatives-layout.md` use beyond the growth system's 
 
 - **Named gap**: a field the reads and the user's answers leave without a source, written down as open and put to the user, never filled with the nearest plausible value. _Avoid_: assumption, TBD.
 
-- **Class**: where a proposed Initiative or a live row stands against the Initiatives on the quarter: New, Unchanged, Changed or Unsourced. Step 5 defines each. _Avoid_: status (that is the row's `Status`), diff.
+- **Class**: where a proposed Initiative or a live row stands against the Initiatives on the quarter: New, Unchanged, Changed or Unsourced. Step 5 defines each, matching on `INI-n` first and on title only for a draft with none. _Avoid_: status (that is the row's `Status`), diff.
 
-- **Rename**: a proposed title that differs from the title of the live row covering the same work. Never applied silently: the user confirms it. _Avoid_: retitle, re-key.
+- **Rename**: a proposed title with no `INI-n` that differs from the title of the live row covering the same work (the same Objective and the same Weakest step). A draft that carries an `INI-n` is never a Rename, whatever its title says: a changed number in the title is a Changed field. Never applied silently: the user confirms it. _Avoid_: retitle, re-key.
 
 - **Round**: one message of numbered questions, each with a recommendation worded so that "yes" accepts it, after which the skill waits. "Just write it" accepts every remaining recommendation. _Avoid_: batch, survey.
 
