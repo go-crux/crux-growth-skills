@@ -6,7 +6,7 @@ The terms `SKILL.md` and `tasks-layout.md` use beyond the growth system's own, w
 
 - **Drafted Task**: a Task or Experiment of the Cut that is not written yet: its sections, `Runs as`, `Due` and what blocks it. _Avoid_: candidate, proposed card.
 
-- **Matched Task**: a non-archived Task already under the Project that does the same work as a Drafted Task, matched on the work and not the wording. At `To review` or `Done` it is left untouched; otherwise it is updated in place, keeping its `ID`. _Avoid_: duplicate, existing card.
+- **Matched Task**: a non-archived Task already under the Project that does the same work as a Drafted Task, matched on the work and not the wording. At `To review` or `Done` it is left untouched; otherwise it is updated in place, keeping its `ID` and everything a person added to its page. _Avoid_: duplicate, existing card.
 
 - **Unmatched Task**: a non-archived Task already under the Project that matches no Drafted Task. Reported and left as it is: archiving it is a person's call. _Avoid_: orphan, stale task.
 

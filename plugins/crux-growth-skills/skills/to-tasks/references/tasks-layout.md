@@ -15,7 +15,7 @@ One table, one row per Drafted Task and per existing Task, in Run order. Under i
 | Assigned to | the person |
 | Due | the date, with its derivation in a few words (`Project Due, 2 working days before`; `after TSK-12 + 1 day`; `verdict date`) |
 | Blocked by | each Blocker: an Open question by its wording, a Task by its title |
-| Change | `New`; `Updated`, with what the field says now and what it would say; `Untouched` (at `To review` or `Done`) |
+| Change | `New`; `Updated`, with what the field says now and what it would say, and `body` where its page changes (the lines follow under the table); `Untouched` (at `To review` or `Done`) |
 
 Existing Tasks that match nothing drafted follow the table under "Not in the Cut, left as they are", each with its `ID`, `Status` and why it matched nothing, and the line that archiving is the user's call.
 
@@ -41,7 +41,16 @@ A Task blocked on an Open question or on another Task is cut at the same `Status
 
 ## A Task's body (step 5)
 
-A Task: three `heading_2` blocks, `What to do`, `Done when`, `Blocked by`, each with paragraph or list blocks beneath. An Experiment: the seven in `experiment-scoping.md`. Nothing else is on the page. `Blocked by` holds one entry per line, or `None`: an Open question by its wording as written on the Project, a Task by its `ID`.
+A Task: three `heading_2` blocks, `What to do`, `Done when`, `Blocked by`, each with paragraph or list blocks beneath. An Experiment: the seven in `experiment-scoping.md`. Nothing else is on a new Task's page. `Blocked by` holds one entry per line, or `None`: an Open question by its wording as written on the Project, a Task by its `ID`.
+
+## A Matched Task's body (steps 3 to 5)
+
+It takes the same headings as a new Task's, and never loses what a person put there.
+
+- **Kept word for word, in its nearest section**: notes, comments on progress, ticked boxes, links, files and images, and anything filled in on an Experiment, such as a reading or a part-filled result. What fits no section stays below the last heading.
+- **Replaced only where the Project now says something different**: a line of `What to do`, `Done when` or the experiment doc that the Project contradicts, and a Blocker that is answered or done. Step 4 shows each one before and after, and it changes on the user's yes.
+- **In doubt, kept.** A line that could be the last Cut's or a person's is treated as a person's.
+- A body that already says what the Cut says is not rewritten.
 
 ## The `## Tasks` section (step 6)
 
