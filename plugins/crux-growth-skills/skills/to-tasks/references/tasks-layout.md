@@ -4,7 +4,7 @@ What steps 4, 5, 6 and 7 write and show, so two Cuts and two brands read the sam
 
 ## The proposal table (step 4)
 
-One table, one row per Drafted Task and per existing Task, in Run order. Under it, the gaps and the risks.
+One table, one row per Drafted Task and per existing Task, in Run order. Under it, the Gaps, each with the Task it affects, and the risks. A Gap is never a `Blocked by` entry: it is reported for `/to-projects` to add as an Open question, and the Task names it only once it is one.
 
 | Column | Holds |
 |---|---|
@@ -14,8 +14,8 @@ One table, one row per Drafted Task and per existing Task, in Run order. Under i
 | Runs as | Claude or Person |
 | Assigned to | the person |
 | Due | the date, with its derivation in a few words (`Project Due, 2 working days before`; `after TSK-12 + 1 day`; `verdict date`) |
-| Blocked by | each Blocker: an Open question by its wording, a Task by its title |
-| Change | `New`; `Updated`, with what the field says now and what it would say, and `body` where its page changes (the lines follow under the table); `Untouched` (at `To review` or `Done`) |
+| Blocked by | each Blocker: an Open question by its wording, a Task by its title; never a Gap |
+| Change | `New`; `Updated`, with what the field says now and what it would say, and `body` where its page changes (the lines follow under the table), a blank score or `Lever` filled among its fields; a set score or `Lever` the Cut would give differently is never a field here but a suggestion under the table; `Untouched` (at `To review` or `Done`) |
 
 Existing Tasks that match nothing drafted follow the table under "Not in the Cut, left as they are", each with its `ID`, `Status` and why it matched nothing, and the line that archiving is the user's call.
 
@@ -33,11 +33,12 @@ Risks to name: a Task's `Due` the Project's `Due` cannot hold, a Sitting carryin
 | `Assigned to` | exactly one person, proposed from the Team's `Members`: the Project's `Owned by`, unless the Project names someone else for this Task (an approver, an Open question's owner), else the Team's `Lead`; blank only where the chain reaches no Team and the user names no one, and reported | set where blank; where it holds several people, the one the user chooses; otherwise unchanged |
 | `Due` | as agreed | as agreed where it was blank, past or out of line; otherwise unchanged |
 | `Status` | `Idea` under a Project at `Idea`; otherwise `Not started` (Ready); the status the user names where they say otherwise | unchanged |
-| `Hypothesis`, `Test KPI`, `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only; `Hypothesis` and `Test KPI` match the doc as it will read, a line kept there included |
+| `Hypothesis`, `Test KPI` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only; they match the doc as it will read, a line kept there included |
+| `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | kept where already set; a blank is filled from the Cut; where the Cut would set one differently, shown as a suggestion with what it says now, what it would say and why, and written only when the user asks for a re-score |
 | `Started on` | today, only on a Task the user asks to start at `In progress` | never written |
 | `Outcome`, `Learnings`, `Done on`, `Result` | never written | never written |
 
-A Task blocked on an Open question or on another Task is cut at the same `Status` as the rest: the block is recorded under `Blocked by`. A Task has a `Started on` only once somebody starts it.
+A Task needing a Gap is cut too, with the Gap listed against it and not under `Blocked by`. A Task blocked on an Open question or on another Task is cut at the same `Status` as the rest: the block is recorded under `Blocked by`. A Task has a `Started on` only once somebody starts it.
 
 ## A Task's body (step 5)
 
@@ -70,10 +71,10 @@ Its place: below the ten sections and anything left below them, above `## Close-
 For the Project: its `ID`, link, `Status` and `Due`. Then one table in Run order: `ID`, Task, Type, Runs as, Assigned to, `Due`, what blocks it, and whether it was created, updated or left untouched. Then:
 
 - the Tasks left as they are, and why;
-- every Gap for `/to-projects`, each with the work it affects;
+- every Gap for `/to-projects`, each with the Task it affects, as an Open question for `/to-projects` to add;
 - the Open questions holding Tasks, with owner and date;
 - the Person Tasks that others wait on, with who and by when;
 - every Decision the user made while scoping an Experiment that binds beyond the Project, to log through the capture skills;
-- the risks above, and anything proposed and left waiting.
+- the risks above, and anything proposed and left waiting, each suggested re-score not written included.
 
 The next move: `/do-task` on the first Task that is unblocked and Ready. `/do-task` is coming; until it is installed, that Task is the one to start by hand.

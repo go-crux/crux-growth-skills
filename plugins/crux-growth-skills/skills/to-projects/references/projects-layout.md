@@ -1,6 +1,6 @@
 # Projects layout
 
-What steps 3, 6 and 7 write and show, so two Projects and two brands read the same. The page body is fixed by `project-contract.md`. Terms are in `growth-system-glossary.md` and `glossary.md`. Properties are those of Projects in `notion-schema.md`.
+What steps 3, 5, 6 and 7 write and show, so two Projects and two brands read the same. The page body is fixed by `project-contract.md`. Terms are in `growth-system-glossary.md` and `glossary.md`. Properties are those of Projects in `notion-schema.md`.
 
 ## A Projects row
 
@@ -14,6 +14,10 @@ What steps 3, 6 and 7 write and show, so two Projects and two brands read the sa
 | `Priority` | unchanged | `P1`, `P2` or `P3` only when the user gives one | as the user says, else blank |
 
 `Status` is `Idea` or `Prioritised` here; a Project becomes `In progress` when its first Task starts. A `Prioritised` write follows the check in `wip-limits.md` first, for the Project's Team. This skill never writes `Tasks`, `Started on`, `Done on` or `Result`, and never creates a select option to fit a value.
+
+## The Plan row (steps 3, 5 and 6)
+
+Shown with the draft, one line per Project: the Initiative, the row's Project column as it reads, and its Link now and after, as `Not filed` → `PRJ-n` (a new Project's number is given once its row exists). Where there is no row, the line names the Project and says no Plan row was found, and nothing is written for it.
 
 ## The split table (step 3)
 
@@ -30,7 +34,7 @@ One table, one row per proposed Project, in the recommended sequence:
 
 Under the table: the sequence with its reason, and any Open question named Initiative-level with the reason. **Every Open question in the source lands on exactly one Project**, or is named Initiative-level.
 
-For each Project agreed, ask one question for status and `Due` together, with a recommendation per Project and each date's derivation. Recommend `Prioritised` for a Project the user commits to working next that depends on nothing unfinished, and `Idea` for the rest. Any status the user names is written, with the WIP warning where `Prioritised` would pass a limit.
+For each Project agreed, ask one numbered question for status and `Due` together, all in one Round, with a recommendation per Project and each date's derivation. Recommend `Prioritised` for a Project the user commits to working next that depends on nothing unfinished, and `Idea` for the rest. Any status the user names is written, with the WIP warning where `Prioritised` would pass a limit.
 
 ## A stub Project's body
 

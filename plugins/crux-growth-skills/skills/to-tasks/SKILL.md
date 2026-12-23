@@ -16,7 +16,7 @@ This skill runs the `to-tasks` row of the Who runs what table in `references/con
 only. It reads no other page except where a step names one. It runs without a Growth Brain (ADR-0001). The
 terms Project, Task, Experiment, Initiative, Ready, WIP limit, Decision, Learning, Context load and Settings
 page are those of `references/growth-system-glossary.md`; Cut, Drafted Task, Matched Task, Unmatched Task,
-Gap, Blocker, Run order, Verdict date, Sitting and Question are those of `references/glossary.md`. Use them as
+Gap, Blocker, Run order, Verdict date, Sitting, Round and Frontier are those of `references/glossary.md`. Use them as
 written. `references/notion-schema.md` is the one home of every property and of "Finding the system";
 `references/project-contract.md` fixes the ten sections, the Task contract, the lifecycle and the Dates
 rules; `references/wip-limits.md` is the check before a Task moves into a counted state; "The owner" in
@@ -79,7 +79,10 @@ the Project; only decisions go to the user.
    or one cold run can finish and check. A title is an action. It names an exact object only where that
    narrows the Project's.
 2. **`What to do`** holds the action and only a parameter that overrides the Project's. Where the Project
-   does not carry a parameter the Task needs, record a Gap for `/to-projects` and mark the Task blocked on it.
+   does not carry a parameter the Task needs, record a Gap for `/to-projects`, listed with this Task as the
+   work it affects. A Gap is never written under `Blocked by`, which holds only an Open question or another
+   Task: it is reported for `/to-projects` to add as an Open question, and the Task waits on it from the
+   moment it is one.
 3. **`Done when`** is the check for this Task alone.
 4. **`Blocked by`**, one entry per line, or `None`:
    - Map every Open question on the Project to the Tasks doing the work it blocks, each by the question's
@@ -98,11 +101,14 @@ the Project; only decisions go to the user.
    is two Tasks, the Person one blocked by the Claude one or the other way round.
 7. **Experiments**: where the `Approach` calls for a test, cut it as a Task of `Type` Experiment and scope it
    by `references/experiment-scoping.md`: settle the variants, the primary KPI and the baseline from the
-   Project, and ask the user a Question, one at a time with a recommendation, for only what the Project
-   leaves open. Score `Impact`, `Confidence` and `Ease`, with Confidence taken from the Learnings the
+   Project, and ask the user for only what the Project leaves open, in Rounds: each Round is numbered
+   questions, each with a recommendation worded so "yes" accepts it ("just write it" accepts every remaining
+   one), then the skill waits. Questions on several Experiments may share a Round, each named by its
+   Experiment, and a question whose wording depends on another's answer waits for the next Round. Fold the
+   answers in and repeat until the Frontier is empty. Score `Impact`, `Confidence` and `Ease`, with Confidence taken from the Learnings the
    Project's `Why` cites. Write the hypothesis, `Test KPI`, `Lever` (the nearest option where the growth model is
    not ecommerce, with the choice explained in the doc) and the experiment doc, and check its claims. An
-   Experiment's body is the experiment doc, then `Done when` and `Blocked by`. A Question the user leaves
+   Experiment's body is the experiment doc, then `Done when` and `Blocked by`. A question the user leaves
    unanswered becomes a flagged unknown in the doc, never a filled one.
 8. **`Due`**: schedule every Task back from the Project's `Due` along the `Blocked by` chain by the Dates
    rules in `references/project-contract.md`, noting each derivation: a Task is due before every Task that
@@ -117,8 +123,8 @@ the Project; only decisions go to the user.
    as a risk. Where a new `Due` overtakes the KPI date in `Outcome`, name that as a Gap for `/to-projects`.
 
 **Done when** every Drafted Task has its sections, one proposed `Assigned to`, a `Runs as` and a proposed `Due`, every Experiment is
-scoped to the done-when of `references/experiment-scoping.md`, every Open question on the Project is mapped
-or reported, and every Gap is listed with the work it affects.
+scoped to the done-when of `references/experiment-scoping.md`, the Frontier is empty, every Open question on the Project is mapped
+or reported, and every Gap is listed with the Task it affects and none is under a `Blocked by`.
 
 ## 3. Match before write
 
@@ -130,12 +136,15 @@ match each Drafted Task against them on the work, not the wording:
 | Existing Task | What happens |
 |---|---|
 | matches a Drafted Task, at `To review` or `Done` | left untouched, and listed in `## Tasks` |
-| matches a Drafted Task, any other `Status` | updated in place, keeping its `ID`: body brought to the contract with everything a person added kept, `Runs as` set, `Due` re-proposed where blank, past or out of line |
+| matches a Drafted Task, any other `Status` | updated in place, keeping its `ID`: body brought to the contract with everything a person added kept, `Runs as` set, `Due` re-proposed where blank, past or out of line; an Experiment's `Impact`, `Confidence`, `Ease` and `Lever` kept where set, blanks filled |
 | matches nothing drafted | an Unmatched Task: left as it is and reported; archiving it is the user's call |
 
 Read the page of every Matched Task to be updated, and draft its new body from what is there, as "A Matched
 Task's body" in `references/tasks-layout.md` fixes: notes, ticks, links and part-filled Experiment results are
-kept, whatever its `Status`.
+kept, whatever its `Status`. For a Matched Experiment, compare the new Cut's `Impact`, `Confidence`, `Ease` and `Lever` with
+the row: each one already set stays, each blank is filled from the new Cut, and each set one the new Cut
+would give differently is a suggested re-score for step 4, never a change. `Hypothesis` and `Test KPI` follow
+`references/tasks-layout.md` as before.
 
 **Done when** every existing Task under the Project has a row in the match table, every Drafted Task is marked
 new or matched to one `ID`, no two Drafted Tasks match the same existing Task, and every line on a Matched
@@ -149,8 +158,8 @@ gap before anything changes.
 Put the Cut in Run order and trace every `Blocked by` chain. A dependency cycle (A waits on B and B on A) is
 never proposed: break it by merging the two Tasks or by dropping the Blocker that does not truly gate, and say
 which. Then show the whole Cut as the one table in `references/tasks-layout.md`, in Run order, new and updated alike, with
-each date's derivation, then the Unmatched Tasks, the Gaps and the risks. Show each Experiment's hypothesis,
-score and Verdict date under the table. Show there too, for each Matched Task whose body changes, each line that
+each date's derivation, then the Unmatched Tasks, the Gaps (each with the Task it affects, none of them in the
+table's `Blocked by`) and the risks. Show each Experiment's hypothesis, score and Verdict date under the table; for a Matched Experiment, the score and `Lever` it keeps, any blank to be filled, and each one the new Cut would set differently as a suggestion (what it says now, what the Cut would say, why), with one question: re-score these? Show there too, for each Matched Task whose body changes, each line that
 would be added, and each that would be replaced or removed, before and after. Name any Sitting carrying three or more sign-offs as a risk. State
 the `Status` each new Task will take: `Idea` under a Project at `Idea`, otherwise `Not started` (Ready).
 
@@ -164,10 +173,11 @@ so, offer to add them to the Team's `Members`, and carry on either way. A Matche
 holds more than one person is not written until the user says which one person is assigned, recommending one.
 
 Wait for the user's yes. The yes agrees the Cut, the dates and any move past a limit, and a date the user
-moves is written as moved. "Just write it" accepts all of it as proposed.
+moves is written as moved. "Just write it" accepts all of it as proposed, and does not accept a suggested re-score:
+that is written only where the user says to re-score, and then only the ones they name or all of them.
 
 **Done when** the Run order has no cycle, every Blocker the Cut drafts is another Task under this
-Project or an Open question on it, every Task of the Cut, every assignee, every date and every line added, replaced or removed has been shown, and the user's answer is recorded: written
+Project or an Open question on it, every Task of the Cut, every assignee, every date and every line added, replaced or removed has been shown, every score or `Lever` a re-cut would set differently is shown as a suggestion and not a change, and the user's answer is recorded: written
 as proposed, written as changed, or not written.
 
 ## 5. Write the Tasks
@@ -187,13 +197,14 @@ Write on the yes, in this order:
    and update each Matched Task in place the same way, editing on its page only the lines step 4 showed
    and never rewriting the page whole, which would lose its comments and files. Read the page again just before
    writing: a line added or edited since step 3 is kept as it now reads, and reported where step 4 would have
-   changed it.
+   changed it. A Matched Experiment's `Impact`, `Confidence`, `Ease` and `Lever` are written only where blank,
+   or where the user asked for a re-score in step 4.
 
 Add a person outside the Team's `Members` to `Members` only on the user's yes. Where the user agreed a new `Due` for the Project, write that one property on the Project. Read every Task
 written back.
 
 **Done when** every Task reads back with its `ID`, `Type`, `Project`, `Runs as`, one `Assigned to`, agreed `Due`, agreed `Status` (a new
-Task at `In progress` with its `Started on`) and its headings verbatim; every Experiment's `Impact`, `Confidence` and `Ease` as scored; every Blocker
+Task at `In progress` with its `Started on`) and its headings verbatim; every new Experiment's `Impact`, `Confidence`, `Ease` and `Lever` as scored, and every Matched Experiment's as they were, blanks filled and a re-score written only where the user asked for it; every Blocker
 this run wrote that names a Task is the `ID` of a Task under this Project; every line a Matched Task's page held
 is still there unless step 4 showed it replaced or removed; and every Task left untouched is as it was.
 
@@ -216,7 +227,7 @@ Serves the principle Maximise learning: what was cut and what is still open is o
 
 Tell the user, in the chat, as `references/tasks-layout.md` sets out: the Project, then each Task by `ID`
 (created, updated or untouched, `Runs as`, `Due`, what blocks it), the Unmatched Tasks and why they were left,
-every Gap for `/to-projects`, the Open questions holding Tasks with their owners and dates, the Person Tasks
+every Gap for `/to-projects` with the Task it affects, the Open questions holding Tasks with their owners and dates, the Person Tasks
 that others wait on, every risk and anything proposed and still waiting. Then the next move: `/do-task` on the
 first Task that is unblocked and Ready. `/do-task` is coming: until it is installed, that Task is the one to
 start by hand.
