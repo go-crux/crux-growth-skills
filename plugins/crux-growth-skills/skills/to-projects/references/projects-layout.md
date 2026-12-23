@@ -15,6 +15,10 @@ What steps 3, 6 and 7 write and show, so two Projects and two brands read the sa
 
 `Status` is `Idea` or `Prioritised` here; a Project becomes `In progress` when its first Task starts. A `Prioritised` write follows the check in `wip-limits.md` first, for the Project's Team. This skill never writes `Tasks`, `Started on`, `Done on` or `Result`, and never creates a select option to fit a value.
 
+## The Plan row (steps 3, 5 and 6)
+
+Shown with the draft, one line per Project: the Initiative, the row's Project column as it reads, and its Link now and after, as `Not filed` → `PRJ-n` (a new Project's number is given once its row exists). Where there is no row, the line names the Project and says no Plan row was found, and nothing is written for it.
+
 ## The split table (step 3)
 
 One table, one row per proposed Project, in the recommended sequence:
