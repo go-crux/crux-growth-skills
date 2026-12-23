@@ -16,7 +16,7 @@ This skill runs the `to-tasks` row of the Who runs what table in `references/con
 only. It reads no other page except where a step names one. It runs without a Growth Brain (ADR-0001). The
 terms Project, Task, Experiment, Initiative, Ready, WIP limit, Decision, Learning, Context load and Settings
 page are those of `references/growth-system-glossary.md`; Cut, Drafted Task, Matched Task, Unmatched Task,
-Gap, Blocker, Run order, Verdict date, Sitting and Question are those of `references/glossary.md`. Use them as
+Gap, Blocker, Run order, Verdict date, Sitting, Round and Frontier are those of `references/glossary.md`. Use them as
 written. `references/notion-schema.md` is the one home of every property and of "Finding the system";
 `references/project-contract.md` fixes the ten sections, the Task contract, the lifecycle and the Dates
 rules; `references/wip-limits.md` is the check before a Task moves into a counted state; "The owner" in
@@ -98,11 +98,14 @@ the Project; only decisions go to the user.
    is two Tasks, the Person one blocked by the Claude one or the other way round.
 7. **Experiments**: where the `Approach` calls for a test, cut it as a Task of `Type` Experiment and scope it
    by `references/experiment-scoping.md`: settle the variants, the primary KPI and the baseline from the
-   Project, and ask the user a Question, one at a time with a recommendation, for only what the Project
-   leaves open. Score `Impact`, `Confidence` and `Ease`, with Confidence taken from the Learnings the
+   Project, and ask the user for only what the Project leaves open, in Rounds: each Round is numbered
+   questions, each with a recommendation worded so "yes" accepts it ("just write it" accepts every remaining
+   one), then the skill waits. Questions on several Experiments may share a Round, each named by its
+   Experiment, and a question whose wording depends on another's answer waits for the next Round. Fold the
+   answers in and repeat until the Frontier is empty. Score `Impact`, `Confidence` and `Ease`, with Confidence taken from the Learnings the
    Project's `Why` cites. Write the hypothesis, `Test KPI`, `Lever` (the nearest option where the growth model is
    not ecommerce, with the choice explained in the doc) and the experiment doc, and check its claims. An
-   Experiment's body is the experiment doc, then `Done when` and `Blocked by`. A Question the user leaves
+   Experiment's body is the experiment doc, then `Done when` and `Blocked by`. A question the user leaves
    unanswered becomes a flagged unknown in the doc, never a filled one.
 8. **`Due`**: schedule every Task back from the Project's `Due` along the `Blocked by` chain by the Dates
    rules in `references/project-contract.md`, noting each derivation: a Task is due before every Task that
@@ -117,7 +120,7 @@ the Project; only decisions go to the user.
    as a risk. Where a new `Due` overtakes the KPI date in `Outcome`, name that as a Gap for `/to-projects`.
 
 **Done when** every Drafted Task has its sections, one proposed `Assigned to`, a `Runs as` and a proposed `Due`, every Experiment is
-scoped to the done-when of `references/experiment-scoping.md`, every Open question on the Project is mapped
+scoped to the done-when of `references/experiment-scoping.md`, the Frontier is empty, every Open question on the Project is mapped
 or reported, and every Gap is listed with the work it affects.
 
 ## 3. Match before write

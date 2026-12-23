@@ -20,4 +20,6 @@ The terms `SKILL.md` and `tasks-layout.md` use beyond the growth system's own, w
 
 - **Sitting**: the one session in which an approver reviews the week's sign-offs, so sign-offs that share an approver and a week share a date. A Sitting that collects three or more sign-offs is named as a risk. _Avoid_: batch, review slot.
 
-- **Question**: one thing asked of the user while scoping an Experiment (the variants, the primary KPI, the baseline), alone in its message, with a recommendation and its reason. "Yes" accepts the recommendation and "just write it" accepts every remaining one. _Avoid_: round.
+- **Round**: one message of numbered questions, each with a recommendation worded so that "yes" accepts it, after which the skill waits. "Just write it" accepts every remaining recommendation. Questions on several Experiments may share a Round, each named by its Experiment, and a question whose wording depends on another's answer waits for the next Round. _Avoid_: batch, survey.
+
+- **Frontier**: the questions still open after a Round: a recommendation the user changed, an answer that raises a new question, or an Experiment that still cannot be scoped from the Project or an answer. The scoping ends when it is empty. _Avoid_: backlog, parking lot.

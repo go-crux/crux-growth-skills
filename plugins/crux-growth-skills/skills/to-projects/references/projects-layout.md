@@ -34,7 +34,7 @@ One table, one row per proposed Project, in the recommended sequence:
 
 Under the table: the sequence with its reason, and any Open question named Initiative-level with the reason. **Every Open question in the source lands on exactly one Project**, or is named Initiative-level.
 
-For each Project agreed, ask one question for status and `Due` together, with a recommendation per Project and each date's derivation. Recommend `Prioritised` for a Project the user commits to working next that depends on nothing unfinished, and `Idea` for the rest. Any status the user names is written, with the WIP warning where `Prioritised` would pass a limit.
+For each Project agreed, ask one numbered question for status and `Due` together, all in one Round, with a recommendation per Project and each date's derivation. Recommend `Prioritised` for a Project the user commits to working next that depends on nothing unfinished, and `Idea` for the rest. Any status the user names is written, with the WIP warning where `Prioritised` would pass a limit.
 
 ## A stub Project's body
 
