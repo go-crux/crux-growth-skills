@@ -165,12 +165,14 @@ against its Team. Nothing is written until you say yes. Objectives already on th
 or re-worded with you, and a first run on a new brand starts from what it can read rather than from a blank page.
 
 **Break the Objectives into Initiatives** (`to-initiatives`) takes the quarter's Objectives and agrees
-three to five Initiatives for each, with a Key result, a target and an owner on every one. Run it again
+three to five Initiatives for each, with a Key result, a target and an owner on every one. An Initiative
+you have finished counts toward its Objective's three to five, so finishing one does not prompt a replacement.
+Run it again
 over the same plan and it reports what changed rather than writing it twice. Each Initiative is named as its
 Key result. It first reviews every live Initiative under an Objective that is no longer Active, marks on the
 Strategy map what became of each candidate so a re-run offers only the ones left, and checks that a lagging Key
 result's timing fits the Initiatives that feed it. Each kept row and open question is put to you as keep, change
-or drop.
+or drop. A feeder line that no longer applies is shown to you and removed on your yes.
 
 **Scope a Project** (`to-projects`) turns an idea, a Project row or a specification into a Project your
 team can start: the outcome, the approach, the open questions (each with an owner and a date) and what
@@ -180,12 +182,14 @@ What a test will settle is folded into the approach rather than listed as an ope
 **Cut a Project into Tasks** (`to-tasks`) breaks a scoped Project into Tasks, each with what to do,
 when it is done, what blocks it, who runs it and a due date scheduled back from the Project's. Work that
 tests an idea becomes a fully scoped Experiment with a hypothesis, scored on ICE, with its nearest lever named
-and a done-when that checks the scores. An open question that an Experiment will settle is sent back to `to-projects` rather than left blocking a Task.
+and a done-when that checks the scores. A re-cut keeps the scores and lever already set and only suggests a
+re-score; it changes them when you ask. An open question that an Experiment will settle is sent back to `to-projects` rather than left blocking a Task.
 
 **Prioritise the board** (`prioritise`) reads your Projects and Tasks against your work-in-progress
 limits and says what is stale, stuck or blocked, then proposes what to pull next. It only advises: nothing
 on your boards changes until you say yes. It passes over a Project your plan places after one still open, and a
-move you name proposes only itself.
+move you name proposes only itself. Where a limit is full it names the card to finish first rather than
+proposing a move past it, and proposes one only when you name the card.
 
 *Needs:* the five planning skills above need the growth system in Notion that `setup-growth-system`
 builds, and a Notion connector in Claude. A Growth Brain is optional: `to-objectives` and `to-projects`
