@@ -10,7 +10,7 @@ The terms `SKILL.md` and `tasks-layout.md` use beyond the growth system's own, w
 
 - **Unmatched Task**: a non-archived Task already under the Project that matches no Drafted Task. Reported and left as it is: archiving it is a person's call. _Avoid_: orphan, stale task.
 
-- **Gap**: a fact the Cut needs and the Project does not carry (a parameter, an Open question with no owner or date, a `Due` that is blank or lapsed). Reported for `/to-projects`, and the Task that needs it is marked blocked on it; never filled with the nearest plausible value. _Avoid_: TBD, assumption.
+- **Gap**: a fact the Cut needs and the Project does not carry (a parameter, an Open question with no owner or date, a `Due` that is blank or lapsed). Listed under the proposal table with the Task it affects and reported for `/to-projects` to add as an Open question; never written under `Blocked by` until it is one, and never filled with the nearest plausible value. _Avoid_: TBD, assumption.
 
 - **Blocker**: one line under a Task's `Blocked by`: an Open question, by its wording on the Project, or another Task under the same Project, by its title while drafting and by its `ID` once created. _Avoid_: dependency (that is the relation between two Tasks, a Blocker is the line that records it), prerequisite.
 

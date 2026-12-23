@@ -4,7 +4,7 @@ What steps 4, 5, 6 and 7 write and show, so two Cuts and two brands read the sam
 
 ## The proposal table (step 4)
 
-One table, one row per Drafted Task and per existing Task, in Run order. Under it, the gaps and the risks.
+One table, one row per Drafted Task and per existing Task, in Run order. Under it, the Gaps, each with the Task it affects, and the risks. A Gap is never a `Blocked by` entry: it is reported for `/to-projects` to add as an Open question, and the Task names it only once it is one.
 
 | Column | Holds |
 |---|---|
@@ -14,7 +14,7 @@ One table, one row per Drafted Task and per existing Task, in Run order. Under i
 | Runs as | Claude or Person |
 | Assigned to | the person |
 | Due | the date, with its derivation in a few words (`Project Due, 2 working days before`; `after TSK-12 + 1 day`; `verdict date`) |
-| Blocked by | each Blocker: an Open question by its wording, a Task by its title |
+| Blocked by | each Blocker: an Open question by its wording, a Task by its title; never a Gap |
 | Change | `New`; `Updated`, with what the field says now and what it would say, and `body` where its page changes (the lines follow under the table); `Untouched` (at `To review` or `Done`) |
 
 Existing Tasks that match nothing drafted follow the table under "Not in the Cut, left as they are", each with its `ID`, `Status` and why it matched nothing, and the line that archiving is the user's call.
@@ -37,7 +37,7 @@ Risks to name: a Task's `Due` the Project's `Due` cannot hold, a Sitting carryin
 | `Started on` | today, only on a Task the user asks to start at `In progress` | never written |
 | `Outcome`, `Learnings`, `Done on`, `Result` | never written | never written |
 
-A Task blocked on an Open question or on another Task is cut at the same `Status` as the rest: the block is recorded under `Blocked by`. A Task has a `Started on` only once somebody starts it.
+A Task needing a Gap is cut too, with the Gap listed against it and not under `Blocked by`. A Task blocked on an Open question or on another Task is cut at the same `Status` as the rest: the block is recorded under `Blocked by`. A Task has a `Started on` only once somebody starts it.
 
 ## A Task's body (step 5)
 
@@ -70,7 +70,7 @@ Its place: below the ten sections and anything left below them, above `## Close-
 For the Project: its `ID`, link, `Status` and `Due`. Then one table in Run order: `ID`, Task, Type, Runs as, Assigned to, `Due`, what blocks it, and whether it was created, updated or left untouched. Then:
 
 - the Tasks left as they are, and why;
-- every Gap for `/to-projects`, each with the work it affects;
+- every Gap for `/to-projects`, each with the Task it affects, as an Open question for `/to-projects` to add;
 - the Open questions holding Tasks, with owner and date;
 - the Person Tasks that others wait on, with who and by when;
 - every Decision the user made while scoping an Experiment that binds beyond the Project, to log through the capture skills;
