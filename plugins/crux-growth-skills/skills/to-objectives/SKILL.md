@@ -193,7 +193,7 @@ Write on the confirmation, in this order, laid out as `references/objectives-lay
    `### <Team>` heading and its Objectives to that section, leaving its growth model and Weakest steps
    as they are, and never write a second section for the quarter. Where this Team's heading is already
    there, replace its bullets only, keeping the Candidate Initiative bullets the layout keeps. Replace the
-   Growth model table and Weakest steps only where the user confirmed that in step 7. Where the session cannot insert at a
+   Growth model table, its source paragraph and Weakest steps only where the user confirmed that in step 7. Where the session cannot insert at a
    position, add the blocks at the foot and say so in step 9. The page ID is `strategy_map_page`.
 
 Read every row and the Strategy map page back. Check each property against the confirmed summary, each

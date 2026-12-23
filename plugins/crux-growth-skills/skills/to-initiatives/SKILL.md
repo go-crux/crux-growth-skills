@@ -179,7 +179,7 @@ person owns it, recommending one: ask in this step, show the names, and treat th
 add them to the Team's `Members`, and carry on either way.
 
 Show every Initiative with its Class and `INI-n` (New ones have none yet), each Changed field before and
-after, the Unsourced rows, the Carry review answers from step 3 still to write, and each Candidate mark still to write with the Candidate Initiative it goes on. Show too each line step 6 will add to a body it does not redraft: the `Not filed` Plan row of a Candidate Initiative pushed down under that row, and a Lagging Key result's `Fed by` line with its sentence. A Changed title is shown whole, the number in it too. Ask for one yes for
+after, the Unsourced rows, the Carry review answers from step 3 still to write, and each Candidate mark still to write with the Candidate Initiative it goes on. Show too each line step 6 will add to a body it does not redraft: the `Not filed` Plan row of a Candidate Initiative pushed down under that row, and a Lagging Key result's `Fed by` line with its sentence, a New feeder by its title until it has an `INI-n`. Where the body already holds a `Fed by` line that differs, show it before and after. A Changed title is shown whole, the number in it too. Ask for one yes for
 the New rows, the blank fields, the Carry review answers, the added body lines and the Candidate marks, and for the user's answer on each Changed
 field that waits. Nothing is written until they answer.
 
@@ -209,9 +209,10 @@ Write on the answers, in this order, as `references/initiatives-layout.md` fixes
    written whole on the yes. A body with anything on it is proposed section by section and changes on the
    user's confirmation only, every fact already there kept in its nearest section, except that each Plan row
    and Open question carries its step 4 answer: Keep as it is, Change as the user worded it, and Drop not
-   written at all. An Unchanged row whose
-   body already holds all six headings is not redrafted: it gains only the added lines step 5 showed, under
-   `Plan`, where the body lacks them, and everything else on it stays as it is.
+   written at all. A row no draft revises,
+   whose body already holds all six headings, is not redrafted: it gains only the added lines step 5 showed,
+   under `Plan`, where the body lacks them. A differing `Fed by` line is replaced, never repeated, and a first
+   Plan row replaces the line saying no Project is planned. Everything else on the page stays as it is.
 5. **The Candidate marks**, last, as `references/initiatives-layout.md` fixes: on the quarter's `## <quarter>` section of
    the Strategy map (`strategy_map_page`), append to the line of each Candidate Initiative step 4 settled, and
    that has no Candidate mark, what became of it: `→ INI-n` where it became an Initiative (a New row's `INI-n`

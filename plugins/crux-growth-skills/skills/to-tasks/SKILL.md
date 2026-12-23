@@ -183,8 +183,8 @@ Write on the yes, in this order:
 Add a person outside the Team's `Members` to `Members` only on the user's yes. Where the user agreed a new `Due` for the Project, write that one property on the Project. Read every Task
 written back.
 
-**Done when** every Task reads back with its `ID`, `Type`, `Project`, `Runs as`, one `Assigned to`, agreed `Due` and its
-headings verbatim; every Experiment's `Impact`, `Confidence` and `Ease` as scored; every entry under a
+**Done when** every Task reads back with its `ID`, `Type`, `Project`, `Runs as`, one `Assigned to`, agreed `Due`, agreed `Status` (a new
+Task at `In progress` with its `Started on`) and its headings verbatim; every Experiment's `Impact`, `Confidence` and `Ease` as scored; every entry under a
 `Blocked by` that names a Task is the `ID` of a Task under this Project; and every Task left untouched is as it
 was.
 
