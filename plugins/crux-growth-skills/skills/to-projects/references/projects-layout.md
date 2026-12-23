@@ -1,6 +1,6 @@
 # Projects layout
 
-What steps 3, 6 and 7 write and show, so two Projects and two brands read the same. The page body is fixed by `project-contract.md`. Terms are in `growth-system-glossary.md` and `glossary.md`. Properties are those of Projects in `notion-schema.md`.
+What steps 3, 5, 6 and 7 write and show, so two Projects and two brands read the same. The page body is fixed by `project-contract.md`. Terms are in `growth-system-glossary.md` and `glossary.md`. Properties are those of Projects in `notion-schema.md`.
 
 ## A Projects row
 

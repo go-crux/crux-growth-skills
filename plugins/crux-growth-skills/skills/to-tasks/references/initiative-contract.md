@@ -42,7 +42,7 @@ A row in the `Plan` table with no Project is invisible on the board. `/to-initia
 
 ## Who fills Link, and when
 
-`/to-projects` fills Link. When it files a Project under this Initiative, or scopes one already filed, it finds that Project's row in `Plan` by the Project's name and writes the `PRJ-n` link in place of `Not filed`, in that cell only. Each stub Project from a Split fills its own row the same way. The row and its new Link are shown before the user's yes and read back after. A Project with no row in `Plan` is reported and never added to the table. A Link that already links a different Project is reported and left as it is. No other skill writes Link, and a re-run of `/to-initiatives` keeps a filled Link on a Plan row it keeps or changes.
+`/to-projects` fills Link. When it files a Project under this Initiative, or scopes one already filed, it finds that Project's row in `Plan` by the Project's name and writes the `PRJ-n` link in place of `Not filed`, in that cell only. Each stub Project from a Split fills its own row the same way. The row and its new Link are shown before the user's yes and read back after. A Project with no row in `Plan` is reported and never added to the table. A Link that already links a different Project, or a row that could be this Project or another, is put to the user as a Question and written only on the answer. No other skill writes Link, and a re-run of `/to-initiatives` keeps a filled Link on a Plan row it keeps or changes.
 
 `/prioritise` reads Link to know which Project a row stands for, and the order of the rows for the sequence. A row reading `Not filed` places no Project, so a Project with no linked row is placed by its own `Why`.
 
