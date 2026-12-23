@@ -20,6 +20,6 @@ The terms `SKILL.md` and `prioritise-layout.md` use beyond the growth system's o
 
 - **Over-limit move**: a move after which a limit's count would be more than 4. Proposed only for a card the user names (or a move that card brings with it), named as such, and made only on the user's yes; a skill never proposes one for the top-ranked Candidate on its own. _Avoid_: violation, breach (that is a Decision's).
 
-- **Card to finish first**: for a full limit, the card under it nearest done: for Tasks, one at `To review` before one at `In progress`; for Projects, one at `In progress` before one at `Prioritised`; then the earliest `Due`, a card with no `Due` last. The Proposal names it where it says a limit is full. _Avoid_: blocker, victim.
+- **Card to finish first**: for a full limit, the card under it nearest done: for Tasks, the one at `In progress` with the earliest `Due` (a Task at `To review` is not counted, so it is never under the limit); for Projects, one at `In progress` before one at `Prioritised`; then the earliest `Due`, a card with no `Due` last. The Proposal names it where it says a limit is full. _Avoid_: blocker, victim.
 
 - **Proposal**: the one table of moves step 6 shows. Where the user's request names a move, it holds that move and what it brings with it, and the other Room pulls sit under it as Also ready to pull. Nothing in it is written until the user says yes. _Avoid_: plan, recommendation.

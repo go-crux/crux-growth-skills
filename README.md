@@ -167,8 +167,7 @@ or re-worded with you, and a first run on a new brand starts from what it can re
 **Break the Objectives into Initiatives** (`to-initiatives`) takes the quarter's Objectives and agrees
 three to five Initiatives for each, with a Key result, a target and an owner on every one. An Initiative
 you have finished counts toward its Objective's three to five, so finishing one does not prompt a replacement.
-Run it again
-over the same plan and it reports what changed rather than writing it twice. Each Initiative is named as its
+Run it again over the same plan and it reports what changed rather than writing it twice. Each Initiative is named as its
 Key result. It first reviews every live Initiative under an Objective that is no longer Active, marks on the
 Strategy map what became of each candidate so a re-run offers only the ones left, and checks that a lagging Key
 result's timing fits the Initiatives that feed it. Each kept row and open question is put to you as keep, change
