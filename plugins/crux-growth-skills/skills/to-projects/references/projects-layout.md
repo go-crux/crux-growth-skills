@@ -1,6 +1,6 @@
 # Projects layout
 
-What steps 3, 6 and 7 write and show, so two Projects and two brands read the same. The page body is fixed by `project-contract.md`. Terms are in `growth-system-glossary.md` and `glossary.md`. Properties are those of Projects in `notion-schema.md`.
+What steps 3, 5, 6 and 7 write and show, so two Projects and two brands read the same. The page body is fixed by `project-contract.md`. Terms are in `growth-system-glossary.md` and `glossary.md`. Properties are those of Projects in `notion-schema.md`.
 
 ## A Projects row
 
@@ -14,6 +14,10 @@ What steps 3, 6 and 7 write and show, so two Projects and two brands read the sa
 | `Priority` | unchanged | `P1`, `P2` or `P3` only when the user gives one | as the user says, else blank |
 
 `Status` is `Idea` or `Prioritised` here; a Project becomes `In progress` when its first Task starts. A `Prioritised` write follows the check in `wip-limits.md` first, for the Project's Team. This skill never writes `Tasks`, `Started on`, `Done on` or `Result`, and never creates a select option to fit a value.
+
+## The Plan row (steps 3, 5 and 6)
+
+Shown with the draft, one line per Project: the Initiative, the row's Project column as it reads, and its Link now and after, as `Not filed` → `PRJ-n` (a new Project's number is given once its row exists). Where there is no row, the line names the Project and says no Plan row was found, and nothing is written for it.
 
 ## The split table (step 3)
 
