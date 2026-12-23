@@ -17,7 +17,7 @@ This skill runs the `to-projects` row of the Who runs what table in `references/
 five reads. It runs without a Growth Brain (ADR-0001). The terms Project, Task, Initiative, Experiment,
 Ready, WIP limit, Decision, Learning, Insight, Issue, Context load and Settings page are those of
 `references/growth-system-glossary.md`; Source, Loose idea, Live Project, Grounded, Surface, Size signal,
-Split, Stub Project, Fully scoped, Sequence, Open question, Question and Frontier are those of
+Split, Stub Project, Fully scoped, Sequence, Open question, Round and Frontier are those of
 `references/glossary.md`. Use them as written. `references/notion-schema.md` is the one home of every
 property and of "Finding the system"; `references/project-contract.md` fixes the ten sections, the size
 test, the lifecycle and the Dates rules; `references/wip-limits.md` is the check before a Project is
@@ -105,9 +105,10 @@ work is several Projects, and this step runs.
    its reason. Every Open question in the Source lands on exactly one Project, or is named
    Initiative-level with the reason. A Project that matches a Live Project is that Project, keeping its
    `ID`.
-3. **Agree the Split** one Question at a time, each with a recommendation: the count and boundaries first,
-   then the Sequence.
-4. **Agree each Project's `Status`, `Due` and owner** as one Question, with a recommendation per Project, each
+3. **Agree the Split** in Rounds, each question with a recommendation: the count and boundaries in the
+   first Round, then the Sequence in the next, because its wording depends on where the boundaries fall.
+4. **Agree each Project's `Status`, `Due` and owner** in one Round once the Sequence is agreed, a numbered
+   question per Project with a recommendation, each
    date's derivation by the Dates rules in `references/project-contract.md` and one owner from the Team's
    `Members`. A `Prioritised` Project is checked against `references/wip-limits.md` first, for its Team, all
    of them together in one message.
@@ -128,9 +129,10 @@ names the Size signals that fired (none, or one) with their evidence.
 Serves the principles Balance art and science and Maximise learning: the Project carries only what was read
 or answered, and what nobody knows is written down as open.
 
-Draft every section silently from the reads first, then walk what is left depth-first, one Question at a
-time, each alone in its message. Each Question carries a recommendation worded so "yes" accepts it ("just
-write it" accepts every remaining recommendation), and the reason for it, citing the Decision, Learning or
+Draft every section silently from the reads first, then walk what is left in Rounds. Each Round is numbered
+questions, each with a recommendation worded so "yes" accepts it ("just write it" accepts every remaining
+recommendation), then the skill waits. A question whose wording depends on another's answer waits for the
+next Round; the rest go together. Each recommendation carries its reason, citing the Decision, Learning or
 Insight behind it by `ID`. Flag any Active Decision a recommendation would breach. Facts are this skill's to
 find in the reads; only decisions go to the user. Where the section cannot be written from a read or an
 answer, never fill it with a plausible value.
@@ -142,20 +144,20 @@ unknown and what the result decides, and tell the user it was folded in and why.
 this Project is written in `Decisions` and listed in the report as a Decision to log through the capture
 skills.
 
-Agree the Project's `Due` as one Question once the outcome is settled, with its derivation from the
+Agree the Project's `Due` as a numbered question in the first Round after the outcome is settled, with its derivation from the
 Initiative's `Target date` and the Project's place in the Plan (the Dates rules). On an existing Project ask
 only where `Due` is blank, past, or later than the Initiative's `Target date`. A Project at `Idea` is dated
 only where the Plan places it. Where the Initiative has no `Target date`, ask for the delivery date with a
 recommendation, and point at `/to-initiatives`. Without the user's answer the `Due` stays blank and the
 report names it.
 
-Agree the Project's `Owned by` as one Question too, as "The owner" in `references/project-contract.md` sets
+Agree the Project's `Owned by` as a numbered question in the same Round, as "The owner" in `references/project-contract.md` sets
 out: exactly one person, proposed from the Team's `Members` with the Lead first where the user names nobody.
 A person the user names who is not in `Members` is a warning: say so, offer to add them to the Team's
 `Members`, and go on either way. An existing Project whose `Owned by` holds more than one person is not
 written until the user says which one person owns it.
 
-Fold each answer in, and repeat until the Frontier is empty.
+Fold the answers in, and repeat until the Frontier is empty.
 
 **Done when** every section can be written from a read or an answer, the `Due` is agreed or left blank by
 rule, `Owned by` is one agreed person (or blank, with the reason), every unknown is an Open question with an
@@ -197,7 +199,7 @@ Project, and the six headings and every other row read as before. Then:
 
 - A Link that already links this Project is left as it is.
 - A Link that links a different Project, a name that could match two rows, or a row worded differently
-  from the Project: put it to the user as one Question with a recommendation, and write only on the answer.
+  from the Project: put it to the user as a numbered question in a Round, with a recommendation, and write only on the answer.
 - No row for the Project, no Initiative, or an Initiative page with no `Plan` table: report it with the
   Project's name and write nothing. A row is never added here; the user adds it through `/to-initiatives`.
 
