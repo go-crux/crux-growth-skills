@@ -145,16 +145,53 @@ is then Meta's own cost per purchase, and the page says so. Ask Claude which of 
 pause, or send `/audit-ads` in Claude Code.
 
 **Set up the growth system** (`setup-growth-system`) gives your growth team a system of its own in
-your Notion: a Growth system page holding seven databases, their views, a Strategy map and a Settings
-page, with no sample rows to delete. It asks you for one confirmation, then builds it. If you already
+your Notion: a Growth system page holding nine databases, Teams among them, their views, a Strategy map and a Settings
+page, with one starter Team, Growth, and no sample rows to delete. It asks you for one confirmation, then builds it. If you already
 have one, it checks it against the current design and adds only what is missing, so you can run it
-again to repair a system after a deleted property or an interrupted setup, and it never renames or
-removes anything or touches your rows. It writes only to your Notion, and nothing is changed in your
+again to repair a system after a deleted property or an interrupted setup. It lists every
+change first, and never deletes a row or a value. A system built on an earlier design is brought up to date:
+its Objectives become rows of their own, each Objective is given a Team, and the explainer setup wrote on the page is refreshed. It writes only to your Notion, and nothing is changed in your
 ads, your store or your data.
 
 *Needs:* a Notion connector in Claude, and nothing else: no Growth Brain. It builds the Growth system page
 in a Notion teamspace you choose, so your whole team shares one system. Ask Claude to set up your
 growth system, or send `/setup-growth-system` in Claude Code.
+
+**Agree the quarter's Objectives** (`to-objectives`) is the first step of planning your quarter in the
+growth system. It first carries, closes or drops last quarter's Objectives, then reads where your
+growth model is weakest and what your team has learned, and agrees Objectives for one Team at a time
+with you: two to three for a Team, or three to five for the whole company. Each is written to your Notion
+against its Team. Nothing is written until you say yes. Objectives already on the quarter are kept, replaced
+or re-worded with you, and a first run on a new brand starts from what it can read rather than from a blank page.
+
+**Break the Objectives into Initiatives** (`to-initiatives`) takes the quarter's Objectives and agrees
+three to five Initiatives for each, with a Key result, a target and an owner on every one. Run it again
+over the same plan and it reports what changed rather than writing it twice. Each Initiative is named as its
+Key result. It first reviews every live Initiative under an Objective that is no longer Active, marks on the
+Strategy map what became of each candidate so a re-run offers only the ones left, and checks that a lagging Key
+result's timing fits the Initiatives that feed it. Each kept row and open question is put to you as keep, change
+or drop.
+
+**Scope a Project** (`to-projects`) turns an idea, a Project row or a specification into a Project your
+team can start: the outcome, the approach, the open questions (each with an owner and a date) and what
+done means. An idea too big for one Project is split into a sequence of Projects, the first fully scoped.
+What a test will settle is folded into the approach rather than listed as an open question.
+
+**Cut a Project into Tasks** (`to-tasks`) breaks a scoped Project into Tasks, each with what to do,
+when it is done, what blocks it, who runs it and a due date scheduled back from the Project's. Work that
+tests an idea becomes a fully scoped Experiment with a hypothesis, scored on ICE, with its nearest lever named
+and a done-when that checks the scores. An open question that an Experiment will settle is sent back to `to-projects` rather than left blocking a Task.
+
+**Prioritise the board** (`prioritise`) reads your Projects and Tasks against your work-in-progress
+limits and says what is stale, stuck or blocked, then proposes what to pull next. It only advises: nothing
+on your boards changes until you say yes. It passes over a Project your plan places after one still open, and a
+move you name proposes only itself.
+
+*Needs:* the five planning skills above need the growth system in Notion that `setup-growth-system`
+builds, and a Notion connector in Claude. A Growth Brain is optional: `to-objectives` and `to-projects`
+use one when it is connected, and the other three use none. Ask Claude to agree
+your quarter's Objectives, or send `/to-objectives`, `/to-initiatives`, `/to-projects`, `/to-tasks` or
+`/prioritise` in Claude Code. Start with `/to-objectives`.
 
 ## Getting a Growth Brain
 
