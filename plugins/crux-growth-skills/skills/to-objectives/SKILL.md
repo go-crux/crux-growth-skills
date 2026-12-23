@@ -168,7 +168,7 @@ Initiatives; each carried, closed, dropped, kept, replaced or re-worded row with
 Cold start with nothing supplied, that the Objectives rest on the Growth model alone. Where the Strategy
 map already holds a section for the quarter, add what the writes would do to it: the Team's heading
 added, or its block replaced, and the section's Growth model and Weakest steps left as they are unless
-this run's rates differ, in which case offer to replace them. Say that nothing
+this run's rates differ, in which case offer to replace them, with the paragraph naming their source. Say that nothing
 is written until the user confirms, and write nothing until they do.
 
 **Done when** the Frontier is empty, every Active Decision has been checked, and the user has

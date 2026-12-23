@@ -33,7 +33,7 @@ Risks to name: a Task's `Due` the Project's `Due` cannot hold, a Sitting carryin
 | `Assigned to` | exactly one person, proposed from the Team's `Members`: the Project's `Owned by`, unless the Project names someone else for this Task (an approver, an Open question's owner), else the Team's `Lead`; blank only where the chain reaches no Team and the user names no one, and reported | set where blank; where it holds several people, the one the user chooses; otherwise unchanged |
 | `Due` | as agreed | as agreed where it was blank, past or out of line; otherwise unchanged |
 | `Status` | `Idea` under a Project at `Idea`; otherwise `Not started` (Ready); the status the user names where they say otherwise | unchanged |
-| `Hypothesis`, `Test KPI`, `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only |
+| `Hypothesis`, `Test KPI`, `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only; `Hypothesis` and `Test KPI` match the doc as it will read, a line kept there included |
 | `Started on` | today, only on a Task the user asks to start at `In progress` | never written |
 | `Outcome`, `Learnings`, `Done on`, `Result` | never written | never written |
 
@@ -48,7 +48,8 @@ A Task: three `heading_2` blocks, `What to do`, `Done when`, `Blocked by`, each 
 It takes the same headings as a new Task's, and never loses what a person put there.
 
 - **Kept word for word, in its nearest section**: notes, comments on progress, ticked boxes, links, files and images, and anything filled in on an Experiment, such as a reading or a part-filled result. What fits no section stays below the last heading.
-- **Replaced only where the Project now says something different**: a line of `What to do`, `Done when` or the experiment doc that the Project contradicts, and a Blocker that is answered or done. Step 4 shows each one before and after, and it changes on the user's yes.
+- **Replaced only where the Project now says something different**: a line of `What to do`, `Done when` or the experiment doc that the Project contradicts, a `None` that gains a Blocker, and a Blocker that is answered or done, with `None` where it was the last. Step 4 shows each one before and after, and it changes on the user's yes.
+- **Added where the Cut needs it**: a missing heading, or a line the Project now calls for. Step 4 shows each one.
 - **In doubt, kept.** A line that could be the last Cut's or a person's is treated as a person's.
 - A body that already says what the Cut says is not rewritten.
 

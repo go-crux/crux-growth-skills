@@ -93,6 +93,8 @@ Plus the select `Runs as`:
 
 An Experiment's body carries the experiment doc in place of `What to do`, and keeps `Done when` and `Blocked by`.
 
+A skill writes only these sections. What a person adds to the page (notes, ticks, links, files) stays on it when the Task is re-cut, and a line under `Blocked by` that is neither an Open question nor a Task is a note, not something the Task waits on.
+
 A Task with no `Project` is standing work: it may hang from an Initiative directly or from nothing, and is outside this contract.
 
 ### Open questions block per Task, not per Project
