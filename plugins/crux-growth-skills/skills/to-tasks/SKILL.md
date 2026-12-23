@@ -124,7 +124,7 @@ the Project; only decisions go to the user.
 
 **Done when** every Drafted Task has its sections, one proposed `Assigned to`, a `Runs as` and a proposed `Due`, every Experiment is
 scoped to the done-when of `references/experiment-scoping.md`, the Frontier is empty, every Open question on the Project is mapped
-or reported, and every Gap is listed with the work it affects.
+or reported, and every Gap is listed with the Task it affects and none is under a `Blocked by`.
 
 ## 3. Match before write
 
@@ -155,8 +155,8 @@ gap before anything changes.
 Put the Cut in Run order and trace every `Blocked by` chain. A dependency cycle (A waits on B and B on A) is
 never proposed: break it by merging the two Tasks or by dropping the Blocker that does not truly gate, and say
 which. Then show the whole Cut as the one table in `references/tasks-layout.md`, in Run order, new and updated alike, with
-each date's derivation, then the Unmatched Tasks, the Gaps (each with the Task it affects, none of them in the table's `Blocked by`) and the risks. Show each Experiment's hypothesis,
-score and Verdict date under the table. Show there too, for each Matched Task whose body changes, each line that
+each date's derivation, then the Unmatched Tasks, the Gaps (each with the Task it affects, none of them in the
+table's `Blocked by`) and the risks. Show each Experiment's hypothesis, score and Verdict date under the table. Show there too, for each Matched Task whose body changes, each line that
 would be added, and each that would be replaced or removed, before and after. Name any Sitting carrying three or more sign-offs as a risk. State
 the `Status` each new Task will take: `Idea` under a Project at `Idea`, otherwise `Not started` (Ready).
 
