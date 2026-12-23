@@ -1,6 +1,6 @@
 ---
 name: to-initiatives
-description: Break the quarter's Objectives into Initiatives in the team's growth system. Use when the user asks to break the quarter's Objectives into Initiatives, set Key results and targets, or plan the workstreams for a quarter. Use when the user asks to carry, close or drop last quarter's Initiatives, or to re-run the quarter's plan and see what changed. Not for agreeing the Objectives, which is /to-objectives, or for scoping a Project, which is /to-projects. Needs the growth system in Notion; a Growth Brain is optional.
+description: Break the quarter's Objectives into Initiatives in the team's growth system. Use when the user asks to break the quarter's Objectives into Initiatives, set Key results and targets, or plan the workstreams for a quarter. Use when the user asks to carry, close or drop last quarter's Initiatives, or to re-run the quarter's plan and see what changed. Not for agreeing the Objectives, which is /to-objectives, or for scoping a Project, which is /to-projects. Needs the growth system in Notion; a Growth Brain is not used.
 ---
 
 # Break the quarter's Objectives into Initiatives
@@ -104,7 +104,7 @@ Serves the principle Seek impact: a few workstreams, each aimed at a step where 
 Count each Objective's Initiatives first: its live rows from step 1 and the Carried ones from step 3.
 Those stand as they are and count toward its 3 to 5, and each draft that revises one carries that row's `INI-n`. Draft new Initiatives only for the shortfall below 3,
 and offer a fourth or fifth only from a Candidate Initiative with no Candidate mark: a marked one is settled
-and is never drafted from or asked about again. An Objective with 3 to 5 already gets no new draft.
+and is never drafted from or asked about again. An Objective with 3 to 5 already gets no other new draft.
 
 Each draft is one workstream with one owner and one outcome, and its title is that outcome as a Key result with its number in it ("Sign 4 new retainers", never "Sign new retainers"). Two owners, or two outcomes judged
 separately, is two Initiatives; a goal stated only as a step towards another is part of that Initiative;
@@ -161,7 +161,7 @@ exactly:
 | Class | What it is | What happens |
 |---|---|---|
 | **New** | an agreed Initiative with no `INI-n` and no live row of the same title | created on the user's yes |
-| **Unchanged** | matched, and no field differs, the title included | reported, nothing written |
+| **Unchanged** | matched, and no field differs, the title included | reported, no field written |
 | **Changed** | matched, and a field differs, the title and the number in it among them | a blank field is filled on the yes; a field the row carries waits, shown as what it says now and what it would say |
 | **Unsourced** | a live row on the quarter that none of the quarter's Objectives covers: its `Objective` is blank, or sits on another quarter's Objectives. A row under an Objective that is no longer Active has its Carry review answer in step 3 and is never Unsourced | reported and left alone, never archived |
 
@@ -179,8 +179,8 @@ person owns it, recommending one: ask in this step, show the names, and treat th
 add them to the Team's `Members`, and carry on either way.
 
 Show every Initiative with its Class and `INI-n` (New ones have none yet), each Changed field before and
-after, the Unsourced rows, the Carry review answers from step 3 still to write, and each Candidate mark still to write with the Candidate Initiative it goes on. A Changed title is shown whole, the number in it too. Ask for one yes for
-the New rows, the blank fields, the Carry review answers and the Candidate marks, and for the user's answer on each Changed
+after, the Unsourced rows, the Carry review answers from step 3 still to write, and each Candidate mark still to write with the Candidate Initiative it goes on. Show too each line step 6 will add to a body it does not redraft: the `Not filed` Plan row of a Candidate Initiative pushed down under that row, and a Lagging Key result's `Fed by` line with its sentence. A Changed title is shown whole, the number in it too. Ask for one yes for
+the New rows, the blank fields, the Carry review answers, the added body lines and the Candidate marks, and for the user's answer on each Changed
 field that waits. Nothing is written until they answer.
 
 **Done when** every agreed Initiative and every live row on the quarter carries a Class, each matched row
@@ -210,7 +210,8 @@ Write on the answers, in this order, as `references/initiatives-layout.md` fixes
    user's confirmation only, every fact already there kept in its nearest section, except that each Plan row
    and Open question carries its step 4 answer: Keep as it is, Change as the user worded it, and Drop not
    written at all. An Unchanged row whose
-   body already holds all six headings is not redrafted.
+   body already holds all six headings is not redrafted: it gains only the added lines step 5 showed, under
+   `Plan`, where the body lacks them, and everything else on it stays as it is.
 5. **The Candidate marks**, last, as `references/initiatives-layout.md` fixes: on the quarter's `## <quarter>` section of
    the Strategy map (`strategy_map_page`), append to the line of each Candidate Initiative step 4 settled, and
    that has no Candidate mark, what became of it: `→ INI-n` where it became an Initiative (a New row's `INI-n`
@@ -226,7 +227,7 @@ verbatim and in order, and each Candidate mark at the end of its own line with e
 back again.
 
 **Done when** every row reads back with its `INI-n` and every field as agreed, every written body shows all
-six headings verbatim and in order and holds no Plan row or Open question the user dropped, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
+six headings verbatim and in order and holds no Plan row or Open question the user dropped, every added line step 5 showed is under its `Plan`, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
 
 ## 7. Report
 

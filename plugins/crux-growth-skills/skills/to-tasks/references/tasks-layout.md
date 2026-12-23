@@ -34,7 +34,8 @@ Risks to name: a Task's `Due` the Project's `Due` cannot hold, a Sitting carryin
 | `Due` | as agreed | as agreed where it was blank, past or out of line; otherwise unchanged |
 | `Status` | `Idea` under a Project at `Idea`; otherwise `Not started` (Ready); the status the user names where they say otherwise | unchanged |
 | `Hypothesis`, `Test KPI`, `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only |
-| `Outcome`, `Learnings`, `Started on`, `Done on`, `Result` | never written | never written |
+| `Started on` | today, only on a Task the user asks to start at `In progress` | never written |
+| `Outcome`, `Learnings`, `Done on`, `Result` | never written | never written |
 
 A Task blocked on an Open question or on another Task is cut at the same `Status` as the rest: the block is recorded under `Blocked by`. A Task has a `Started on` only once somebody starts it.
 

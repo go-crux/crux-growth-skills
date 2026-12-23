@@ -1,6 +1,6 @@
 ---
 name: to-tasks
-description: Cut a Project into Tasks and Experiments in the team's growth system. Use when the user asks to cut a Project into Tasks, break a Project down, plan or schedule the work of a Project, or turn a scoped Project into a board of work. Use when the user asks to scope an Experiment, write its hypothesis or score it on ICE. Use when the user asks to re-cut a Project after its scope changed. Not for scoping the Project itself, which is /to-projects. Needs the growth system in Notion; a Growth Brain is optional.
+description: Cut a Project into Tasks and Experiments in the team's growth system. Use when the user asks to cut a Project into Tasks, break a Project down, plan or schedule the work of a Project, or turn a scoped Project into a board of work. Use when the user asks to scope an Experiment, write its hypothesis or score it on ICE. Use when the user asks to re-cut a Project after its scope changed. Not for scoping the Project itself, which is /to-projects. Needs the growth system in Notion; a Growth Brain is not used.
 ---
 
 # Cut a Project into Tasks
@@ -171,7 +171,7 @@ Serves the principle Stay agile: one write makes the board and the Project agree
 Write on the yes, in this order:
 
 1. **Create every new Task first**, with the properties in `references/tasks-layout.md`: `Type`, `Project`,
-   `Runs as`, `Assigned to` (the one person agreed), `Due` and `Status`, and for an Experiment its experiment properties. Leave
+   `Runs as`, `Assigned to` (the one person agreed), `Due` and `Status` (with `Started on` today where that is `In progress`), and for an Experiment its experiment properties. Leave
    `Initiative` blank, because it is set only on a Task with no Project, and never write `Outcome`. Where a
    property to be written is not in the schema, report it and write nothing partial.
 2. **Write each body** as explicit `heading_2` blocks, because a markdown write drops headings, headed as the

@@ -9,7 +9,7 @@ Leave the user with a complete growth system in their own Notion: a Growth syste
 nine databases, their views, a Strategy map page and a Settings page, and one Team, Growth, with no
 other rows. Where a system already exists, add only what it is missing; a system at Schema version 1
 or 2 is brought to 3 with every value it held kept. The user answers one confirmation and no
-questions, except which system to use when there are two, and which team when Teams holds several and none is Growth. The skill writes only to the user's Notion
+questions, except which system or database to use when there are two, and which team when an Objective has none, Teams holds several and none is Growth. The skill writes only to the user's Notion
 and never uses a Growth Brain (ADR-0001). The user sees only the chat and their Notion, never this
 skill or its references: say what is being created in plain words, and never name a file,
 a key or a tool.
@@ -136,7 +136,8 @@ live Notion by fetching it:
    - **A relation to Objectives:** nothing to do.
 8. **The Growth row and each Objective's Team.** Read Teams where it exists. Name the Team the run
    will use: its only row where it holds one; where it holds several, the one titled `Growth`, and
-   where none is, ask which; where Teams is missing or holds no row, the Growth row, to be created.
+   where none is, ask which, but only when an Objective needs a Team (below); where Teams is missing
+   or holds no row, the Growth row, to be created.
    Query Objectives for each with no `Team`, by title: where Teams or Objectives `Team` is missing
    that is every Objective, and the rows item 7 will create join them. Name the person signed in to
    Notion, for `Lead`; where the connector cannot say who that is, `Lead` and `Members` stay blank
@@ -149,7 +150,7 @@ together, each Plan grey line and each old Strategy map heading is on the list a
 write or to remove (or noted as holding content), and the version 1 to 2 move is on the list as
 needed in full, naming each value with its Initiative count and Quarter union, as only the naming
 left, or as nothing to do; and the Growth row is on the list as to create or present, with the Team
-named and each Objective that has no Team listed by title.
+named (or not needed, where every Objective has one) and each Objective that has no Team listed by title.
 
 ## 4. Confirm
 
@@ -286,7 +287,8 @@ stopped. Never delete or undo what was added.
 **Done when** every missing item of the Change list exists, the block holds the two page lines and
 `<name>_database` and `<name>_data_source` for all nine databases (eighteen lines), plus a
 `<name>_prefix` line for each database that used the Prefix fallback, and no row was deleted, none
-was created but the Growth row, none was edited but an Objective's blank `Team`, each page this step created carries its icon and each database it created carries its
+was created but the Growth row and item 7's Objectives rows, none was edited but an Objective's blank `Team` and
+the Initiatives item 7 relates, each page this step created carries its icon and each database it created carries its
 icon on its block in the Growth system page, or is noted for step 7, and each view this step created,
 and the table Notion made with each database it created, shows `ID` first. Where item 7 ran,
 Initiatives `Objective` is a relation to Objectives, each Initiative that held an old value is

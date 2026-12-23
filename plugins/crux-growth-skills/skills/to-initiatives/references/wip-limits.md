@@ -19,7 +19,7 @@ The rule serves the principle Stay agile: when evidence changes the plan quickly
 
 A Project holds no Team. Its Team is found down the chain: Project → `Initiative` → `Objective` → `Team`, each a relation on the row above it (see `notion-schema.md`). Read the Project's Initiative, that Initiative's Objective and that Objective's Team; do the same for every Project being counted.
 
-- **A Project with no Initiative, or an Initiative with no Objective**, has no Team in its chain. It counts under **no team**, a group of its own at most 4 like any Team, and every warning that counts it names it as having no team and says which link is missing, so the user can attach it.
+- **A Project with no Initiative, an Initiative with no Objective, or an Objective with no Team** has no Team in its chain. It counts under **no team**, a group of its own at most 4 like any Team, and every warning that counts it names it as having no team and says which link is missing, so the user can attach it.
 - A Task's Team is found the same way, one step further (Task → Project → Initiative → Objective → Team). The Tasks limit is per person, so a Task's Team does not enter its count.
 
 ## Before a move
@@ -29,7 +29,7 @@ Any skill about to move a card into one of these states makes the check first, w
 - a Project into `Prioritised` or `In progress`, for its Team;
 - a Task into `In progress`, for its `Assigned to`.
 
-1. **Count.** Query the data source with a filter for the states above (never a saved view). For a Project, find the Team of the Project being moved and of every Project in flight, and count those of the same Team (or, where the chain reaches none, those with no team). For a Task, filter on `Assigned to` too. Count the cards already there, plus any move already agreed earlier in the same run that has not been written yet.
+1. **Count.** Query the data source with a filter for the states above (never a saved view). For a Project, find the Team of the Project being moved and of every Project in flight, and count those of the same Team (or, where the chain reaches none, those with no team). For a Task, filter on `Assigned to` too. Count the cards already there, plus any move already agreed earlier in the same run that has not been written yet. A Project moving from `Prioritised` to `In progress` is already in the count, so count it once.
 2. **Compare.** The move passes a limit when the count after it would be more than the limit: a fifth Project in one Team, or a fifth Task for one person. Projects in different Teams never count against each other.
 3. **Under the limit:** make the move without comment.
 4. **Over the limit:** say so before writing anything, in one message that gives the count the move would make against the limit, and lists the cards already there (`ID`, title, `Status`; for Projects, the Team they are counted under; for Tasks, who they are assigned to). Ask whether to go ahead, worded so "yes" accepts it. Make the move only on the user's yes. On "no", or on silence, leave the card where it is and say so. Never refuse the move yourself, and never name another card to push out unless the user asks.

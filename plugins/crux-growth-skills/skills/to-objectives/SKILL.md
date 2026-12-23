@@ -191,18 +191,20 @@ Write on the confirmation, in this order, laid out as `references/objectives-lay
    `## <quarter>` section at the top of the page, above the newest existing section and touching no
    older block. Where another Team's run already wrote the quarter's section, add this Team's
    `### <Team>` heading and its Objectives to that section, leaving its growth model and Weakest steps
-   as they are, and never write a second section for the quarter. Where the session cannot insert at a
+   as they are, and never write a second section for the quarter. Where this Team's heading is already
+   there, replace its bullets only, keeping the Candidate Initiative bullets the layout keeps. Replace the
+   Growth model table and Weakest steps only where the user confirmed that in step 7. Where the session cannot insert at a
    position, add the blocks at the foot and say so in step 9. The page ID is `strategy_map_page`.
 
 Read every row and the Strategy map page back. Check each property against the confirmed summary, each
 body for its four headings in order, and the Strategy map for the quarter's one section, with this
-Team's heading and links and every other block unchanged. Where a write failed or a read-back
+Team's heading and links and every block the summary did not change as it was. Where a write failed or a read-back
 differs, say which and correct it, then read back again.
 
 **Done when** every row reads back with its `OBJ-n`, `Quarter`, `Status`, `Team` and `Why`
-as confirmed and no `Owned by`, every new body shows its four headings verbatim, and the Strategy map
-shows one section for the quarter, holding this Team's heading with its Objectives, every other block
-as it was.
+as confirmed, this run wrote no `Owned by`, every new body shows its four headings verbatim, and the Strategy map
+shows one section for the quarter, holding this Team's heading with its Objectives, every block the
+confirmed summary did not change as it was.
 
 ## 9. Report
 
