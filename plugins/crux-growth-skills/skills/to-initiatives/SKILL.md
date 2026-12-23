@@ -44,11 +44,15 @@ Objectives: pass 2 of reads 2 to 4 opens the rows on any lever or channel their 
 Read 5 is Initiatives with `Status` not Done: pass 1 asks for the title, `ID`, `Status`, `Quarter` and
 `Objective`; pass 2 opens each one that is under one of the quarter's Objectives or that step 3 applies to,
 and its title, `Key result`, `Target`, `Target unit`, `Target date`, `Why`, `Owned by` and page body are the before state
-for step 5, each keyed by its `INI-n`. Initiatives on other quarters that step 3 does not apply to are history:
+for step 5, each keyed by its `INI-n`. Read also the Initiatives with `Status` Done whose `Quarter` holds the quarter, asking for the title, `ID`,
+`Objective` and `Why`: step 4 counts them, and none is opened in full, classed or revised. A Done row whose
+`Why` ends in a `Dropped <quarter>: <reason>` line for the quarter is a Dropped Initiative and is not counted.
+Initiatives on other quarters that step 3 does not apply to are history:
 count them and open none in full. Name what each read showed, empty reads
 included, as obligation 1 says.
 
-**Done when** the message names all five reads with their counts and what was opened, and states the
+**Done when** the message names all five reads with their counts and what was opened, the Done rows on the quarter for
+each Objective included, and states the
 quarter (agreed, where it was proposed), or the skill has stopped with its message.
 
 ## 2. Read the plan
@@ -101,10 +105,12 @@ step was skipped with the reason said.
 
 Serves the principle Seek impact: a few workstreams, each aimed at a step where effort pays most.
 
-Count each Objective's Initiatives first: its live rows from step 1 and the Carried ones from step 3.
-Those stand as they are and count toward its 3 to 5, and each draft that revises one carries that row's `INI-n`. Draft new Initiatives only for the shortfall below 3,
+Count each Objective's Initiatives first: its live rows from step 1, the Carried ones from step 3 and its Done
+rows on the quarter from step 1, a Dropped Initiative never counted. A Done row counts like a live one, so
+finishing an Initiative does not prompt a replacement. Live and Carried rows stand as they are and count toward its 3 to 5, and each draft that revises one carries that row's `INI-n`; a Done row is counted
+only, never revised, and a live row the user closes as Done in the Rounds below keeps counting. Draft new Initiatives only for the shortfall below 3,
 and offer a fourth or fifth only from a Candidate Initiative with no Candidate mark: a marked one is settled
-and is never drafted from or asked about again. An Objective with 3 to 5 already gets no other new draft.
+and is never drafted from or asked about again. An Objective with 3 to 5 already, a Done row among them, gets no other new draft until the user asks for one: with 2 live rows and 1 Done it has 3.
 
 Each draft is one workstream with one owner and one outcome, and its title is that outcome as a Key result with its number in it ("Sign 4 new retainers", never "Sign new retainers"). Two owners, or two outcomes judged
 separately, is two Initiatives; a goal stated only as a step towards another is part of that Initiative;
@@ -127,7 +133,8 @@ answers in and repeat until the Frontier is empty. The user may change or close 
 the same Rounds; closing is Done or Dropped as in step 3.
 
 Ask once per Objective which of its Initiatives feed which, with a recommendation ("Sign 4 new retainers is
-fed by the outreach and the case-study Initiatives, main one outreach: yes?"). An Initiative whose Key result
+fed by the outreach and the case-study Initiatives, main one outreach: yes?"). The question covers each
+live row whose body already holds a `Fed by` line, so a line whose feeders no longer apply is found here. An Initiative whose Key result
 can only move once others deliver is a Lagging Key result; its page body carries a `Fed by` line, as
 `references/initiative-contract.md` fixes. Test each Lagging Key result's `Target date` against its feeders:
 at the conversion rate from their output to its count, the feeders must deliver about N inputs by date D, and
@@ -144,7 +151,7 @@ question the body holds, and ask Keep, Change or Drop for each, recommending Kee
 carries the user's new wording. Every other fact on the page stays in its nearest section without being asked
 about.
 
-**Done when** every Objective has 3 to 5 agreed Initiatives (live and Carried rows counted), every field
+**Done when** every Objective has 3 to 5 agreed Initiatives (live, Carried and Done rows on the quarter counted, a Dropped Initiative not), no Objective at 3 or more has a new draft the user did not ask for, every field
 is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, every Lagging Key result has had its feeders named and its `Target date` tested against their ramp-up, every Candidate Initiative offered carries one of the three answers, every Plan row and Open question a redrafted body would keep carries Keep, Change or Drop, and the Frontier
 is empty.
 
@@ -179,8 +186,8 @@ person owns it, recommending one: ask in this step, show the names, and treat th
 add them to the Team's `Members`, and carry on either way.
 
 Show every Initiative with its Class and `INI-n` (New ones have none yet), each Changed field before and
-after, the Unsourced rows, the Carry review answers from step 3 still to write, and each Candidate mark still to write with the Candidate Initiative it goes on. Show too each line step 6 will add to a body it does not redraft: the `Not filed` Plan row of a Candidate Initiative pushed down under that row, and a Lagging Key result's `Fed by` line with its sentence, a New feeder by its title until it has an `INI-n`. Where the body already holds a `Fed by` line that differs, show it before and after. A Changed title is shown whole, the number in it too. Ask for one yes for
-the New rows, the blank fields, the Carry review answers, the added or replaced body lines and the Candidate marks, and for the user's answer on each Changed
+after, the Unsourced rows, the Carry review answers from step 3 still to write, and each Candidate mark still to write with the Candidate Initiative it goes on. Show too each line step 6 will add to a body it does not redraft: the `Not filed` Plan row of a Candidate Initiative pushed down under that row, and a Lagging Key result's `Fed by` line with its sentence, a New feeder by its title until it has an `INI-n`. Where the body already holds a `Fed by` line that differs, show it before and after. Where an Initiative has no feeders agreed in step 4 and its body holds a `Fed by` line, show that line with its sentence for removal. A Changed title is shown whole, the number in it too. Ask for one yes for
+the New rows, the blank fields, the Carry review answers, the added, replaced or removed body lines and the Candidate marks, and for the user's answer on each Changed
 field that waits. Nothing is written until they answer.
 
 **Done when** every agreed Initiative and every live row on the quarter carries a Class, each matched row
@@ -211,7 +218,7 @@ Write on the answers, in this order, as `references/initiatives-layout.md` fixes
    and Open question carries its step 4 answer: Keep as it is, Change as the user worded it, and Drop not
    written at all. A row no draft revises,
    whose body already holds all six headings, is not redrafted: it gains only the added lines step 5 showed,
-   under `Plan`, where the body lacks them. A differing `Fed by` line and its sentence are replaced, never repeated,
+   under `Plan`, where the body lacks them, and loses only the lines it showed for removal. A differing `Fed by` line and its sentence are replaced, never repeated; a `Fed by` line and its sentence that step 5 showed for removal are deleted on the yes, and the rest of the page stays as it is;
    a New feeder's `INI-n` is read from the row just created, and a first
    Plan row replaces the line saying no Project is planned. Everything else on the page stays as it is.
 5. **The Candidate marks**, last, as `references/initiatives-layout.md` fixes: on the quarter's `## <quarter>` section of
@@ -229,7 +236,7 @@ verbatim and in order, and each Candidate mark at the end of its own line with e
 back again.
 
 **Done when** every row reads back with its `INI-n` and every field as agreed, every written body shows all
-six headings verbatim and in order and holds no Plan row or Open question the user dropped, every added or replaced line step 5 showed is under its `Plan`, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
+six headings verbatim and in order and holds no Plan row or Open question the user dropped, every added or replaced line step 5 showed is under its `Plan`, every `Fed by` line step 5 showed for removal is gone with its sentence and nothing else on that page changed, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
 
 ## 7. Report
 

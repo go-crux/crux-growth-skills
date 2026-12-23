@@ -12,7 +12,7 @@ The terms `SKILL.md` and `initiatives-layout.md` use beyond the growth system's 
 
 - **Dropped Initiative**: an Initiative the team stops without finishing. Initiatives has no Dropped status, so it is set to Done and its `Why` gains the line `Dropped <quarter>: <reason>`. _Avoid_: cancelled, archived.
 
-- **Live row**: an Initiative at any `Status` but Done whose `Quarter` holds the quarter. Rows on other quarters are history. _Avoid_: active row, open initiative.
+- **Live row**: an Initiative at any `Status` but Done whose `Quarter` holds the quarter. Rows on other quarters are history. A Done row on the quarter is not a Live row, so it is never classed, revised or offered for change, but it counts toward its Objective's 3 to 5; a Dropped Initiative does not. _Avoid_: active row, open initiative.
 
 - **Weakest step**: a step of the Growth model whose rate fell furthest in the Comparison, as the quarter's section of the Strategy map names it, at most three. Each Initiative is picked from one. _Avoid_: bottleneck, leak, problem area.
 
@@ -22,7 +22,7 @@ The terms `SKILL.md` and `initiatives-layout.md` use beyond the growth system's 
 
 - **Lagging Key result**: the Key result of an Initiative that can only move once other Initiatives deliver, such as a count of signings that depends on an outreach Initiative's meetings. Its page body carries a `Fed by` line, and step 4 tests its `Target date` against the feeders' ramp-up. _Avoid_: dependent KR, downstream goal.
 
-- **Feeder**: an Initiative a Lagging Key result waits on, named on its `Fed by` line; the main one is marked `(main: INI-n)`. The line is the whole record: there is no relation property. _Avoid_: dependency, blocker, input.
+- **Feeder**: an Initiative a Lagging Key result waits on, named on its `Fed by` line; the main one is marked `(main: INI-n)`. The line is the whole record: there is no relation property. A line whose Initiative no longer has feeders is removed in step 6 on the user's yes. _Avoid_: dependency, blocker, input.
 
 - **Level test**: the check on every line of an Initiative's page body: would a second Project under this Initiative need it? If yes it stays on the Initiative, and if only one Project needs it, it belongs on that Project. _Avoid_: altitude test (that is the Objective's own).
 

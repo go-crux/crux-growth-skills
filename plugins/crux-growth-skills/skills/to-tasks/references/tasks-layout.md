@@ -15,7 +15,7 @@ One table, one row per Drafted Task and per existing Task, in Run order. Under i
 | Assigned to | the person |
 | Due | the date, with its derivation in a few words (`Project Due, 2 working days before`; `after TSK-12 + 1 day`; `verdict date`) |
 | Blocked by | each Blocker: an Open question by its wording, a Task by its title; never a Gap |
-| Change | `New`; `Updated`, with what the field says now and what it would say, and `body` where its page changes (the lines follow under the table); `Untouched` (at `To review` or `Done`) |
+| Change | `New`; `Updated`, with what the field says now and what it would say, and `body` where its page changes (the lines follow under the table), a blank score or `Lever` filled among its fields; a set score or `Lever` the Cut would give differently is never a field here but a suggestion under the table; `Untouched` (at `To review` or `Done`) |
 
 Existing Tasks that match nothing drafted follow the table under "Not in the Cut, left as they are", each with its `ID`, `Status` and why it matched nothing, and the line that archiving is the user's call.
 
@@ -33,7 +33,8 @@ Risks to name: a Task's `Due` the Project's `Due` cannot hold, a Sitting carryin
 | `Assigned to` | exactly one person, proposed from the Team's `Members`: the Project's `Owned by`, unless the Project names someone else for this Task (an approver, an Open question's owner), else the Team's `Lead`; blank only where the chain reaches no Team and the user names no one, and reported | set where blank; where it holds several people, the one the user chooses; otherwise unchanged |
 | `Due` | as agreed | as agreed where it was blank, past or out of line; otherwise unchanged |
 | `Status` | `Idea` under a Project at `Idea`; otherwise `Not started` (Ready); the status the user names where they say otherwise | unchanged |
-| `Hypothesis`, `Test KPI`, `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only; `Hypothesis` and `Test KPI` match the doc as it will read, a line kept there included |
+| `Hypothesis`, `Test KPI` | an Experiment only, as `experiment-scoping.md` sets them | as drafted, Experiments only; they match the doc as it will read, a line kept there included |
+| `Lever`, `Impact`, `Confidence`, `Ease` | an Experiment only, as `experiment-scoping.md` sets them | kept where already set; a blank is filled from the Cut; where the Cut would set one differently, shown as a suggestion with what it says now, what it would say and why, and written only when the user asks for a re-score |
 | `Started on` | today, only on a Task the user asks to start at `In progress` | never written |
 | `Outcome`, `Learnings`, `Done on`, `Result` | never written | never written |
 
@@ -74,6 +75,6 @@ For the Project: its `ID`, link, `Status` and `Due`. Then one table in Run order
 - the Open questions holding Tasks, with owner and date;
 - the Person Tasks that others wait on, with who and by when;
 - every Decision the user made while scoping an Experiment that binds beyond the Project, to log through the capture skills;
-- the risks above, and anything proposed and left waiting.
+- the risks above, and anything proposed and left waiting, each suggested re-score not written included.
 
 The next move: `/do-task` on the first Task that is unblocked and Ready. `/do-task` is coming; until it is installed, that Task is the one to start by hand.
