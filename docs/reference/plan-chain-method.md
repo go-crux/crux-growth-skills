@@ -10,7 +10,8 @@
 > This file is the build reference for PRD220's plan-chain slices. It is **not** installed: the
 > parts a skill needs are carried into `shared/growth-system/` (`project-contract.md`,
 > `initiative-contract.md`, `experiment-scoping.md`, `wip-limits.md`) and each skill's own
-> `SKILL.md`. Terms are those of `GLOSSARY.md` § Growth system.
+> `SKILL.md`. Terms are those of `GLOSSARY.md` § Growth system. Where ADR-0025 (Teams, one owner, Projects
+> WIP per Team) or ADR-0026 (Initiative naming and matching) differs, the ADR holds.
 
 **Naming in this file.** Skills are named as this repo names them: `to-objectives`,
 `to-initiatives`, `to-projects`, `to-tasks`, `prioritise`, `do-task`, `capture-decision`,
