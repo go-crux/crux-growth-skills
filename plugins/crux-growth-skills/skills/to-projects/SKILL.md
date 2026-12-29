@@ -216,7 +216,7 @@ chat.
 Tell the user, in the chat, as `references/projects-layout.md` sets out: the Project's `ID` and link, created
 or rewritten, its `Status`, `Due` and Initiative; every Open question with owner, date and the work it
 blocks; every Decision to log; the risks (a `Due` past the Initiative's `Target date`, one left blank and
-why, an owner who matched nobody, or who is outside the Team's `Members`, and whether they were added; a Project with no Plan row, named with its Initiative); anything proposed and still waiting. After a Split, the table in
+why, an owner who matched nobody, or who is outside the Team's `Members`, and whether they were added; a Project with no Plan row, named with its Initiative, or a row left unlinked and why); anything proposed and still waiting. After a Split, the table in
 Sequence order with the Fully scoped Project marked. Then point at `/to-tasks` as the next step, on the
 Project to cut first.
 

@@ -87,7 +87,8 @@ the Project; only decisions go to the user.
 4. **`Blocked by`**, one entry per line, or `None`:
    - Map every Open question on the Project to the Tasks doing the work it blocks, each by the question's
      wording on the Project. Cut the blocked Tasks too. One that lacks an owner or a date still goes under
-     `Blocked by`: only the missing owner or date is a Gap. An Open question that maps to no Task is a Gap.
+     `Blocked by`: only the missing owner or date is a Gap, for `/to-projects` to fill. An Open question that maps to no
+     Task is a Gap, for `/to-projects` to drop or move into `Scope`.
      So is one that matches an Experiment's hypothesis: the test settles it, so report it as a Gap for `/to-projects` to fold into `Approach`, and never map it next to the Experiment.
      A Task waiting on that answer is blocked by the Experiment alone.
    - A Task that cannot start until another Task under this Project has finished names it, by its title while
@@ -228,9 +229,8 @@ Serves the principle Maximise learning: what was cut and what is still open is o
 Tell the user, in the chat, as `references/tasks-layout.md` sets out: the Project, then each Task by `ID`
 (created, updated or untouched, `Runs as`, `Due`, what blocks it), the Unmatched Tasks and why they were left,
 every Gap for `/to-projects` with the Task it affects, or `no Task`, the Open questions holding Tasks with their owners and dates, the Person Tasks
-that others wait on, every risk and anything proposed and still waiting. Then the next move: `/do-task` on the
-first Task that is unblocked, Ready and has no Gap listed against it; where there is none, the next move is `/to-projects` to close the Gaps, or the answer to the Open question that holds the first Task. `/do-task` is coming: until it is installed, a Task named here is the one to
-start by hand.
+that others wait on, every risk and anything proposed and still waiting. Then the next move, by the
+rule in that file.
 
 **Done when** nothing proposed and unwritten, no blocked Task and no Gap is missing from the message, and it
 names the next move.

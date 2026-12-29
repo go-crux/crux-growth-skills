@@ -4,7 +4,7 @@ What steps 4, 5, 6 and 7 write and show, so two Cuts and two brands read the sam
 
 ## The proposal table (step 4)
 
-One table, one row per Drafted Task and per existing Task, in Run order. Under it, the Gaps, each with the Task it affects, or `no Task`, and the risks. A Gap is never a `Blocked by` entry: it is reported for `/to-projects` with its fix, and a missing parameter is named by the Task only once it is an Open question. An Open question that lacks an owner or a date is still a `Blocked by` entry; what it lacks is the Gap.
+One table, one row per Drafted Task and per existing Task, in Run order. Under it, the Gaps, each with the Task it affects, or `no Task`, and the risks. A Gap is never a `Blocked by` entry: it is reported for `/to-projects` with its fix, and a missing parameter is named by the Task only once it is an Open question.
 
 | Column | Holds |
 |---|---|
@@ -71,10 +71,19 @@ Its place: below the ten sections and anything left below them, above `## Close-
 For the Project: its `ID`, link, `Status` and `Due`. Then one table in Run order: `ID`, Task, Type, Runs as, Assigned to, `Due`, what blocks it, and whether it was created, updated or left untouched. Then:
 
 - the Tasks left as they are, and why;
-- every Gap for `/to-projects`, each with the Task it affects, or `no Task`, and its fix: a missing parameter to add as an Open question, or what step 2 names;
+- every Gap for `/to-projects`, each with the Task it affects, or `no Task`, and its fix: a missing parameter to add as an Open question, or what step 2 says to do with it;
 - the Open questions holding Tasks, with owner and date;
 - the Person Tasks that others wait on, with who and by when;
 - every Decision the user made while scoping an Experiment that binds beyond the Project, to log through the capture skills;
 - the risks above, and anything proposed and left waiting, each suggested re-score not written included.
 
-The next move: `/do-task` on the first Task that is unblocked, Ready and has no Gap listed against it; where there is none, `/to-projects` to close the Gaps, or the answer to the Open question that holds the first Task. `/do-task` is coming; until it is installed, a Task named here is the one to start by hand.
+The next move is the first of these that applies:
+
+1. `/do-task` on the first Task in Run order that is unblocked, Ready and has no Gap listed against it.
+2. `/to-projects` to close the Gaps, where there are any.
+3. The answer to the Open question that holds the first Task in Run order that is not `Done`, with who owes it.
+4. `/prioritise` to move the Project to `Prioritised`, where it is at `Idea` and so are its Tasks.
+5. The Task in hand that the rest wait on (at `In progress`, `To review` or `Blocked`), with who has it.
+6. Closing the Project, where every Task is `Done`.
+
+`/do-task` is coming; until it is installed, a Task named here is the one to start by hand.
