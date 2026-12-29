@@ -52,4 +52,4 @@ For a Project written or rewritten: its `ID` and link, whether it was created or
 
 After a Split, one table in sequence order: `ID`, Project, `Status`, `Due`, depends on, and the count of Open questions, with the fully scoped Project marked.
 
-Risks to name: a `Due` later than the Initiative's `Target date`, a `Due` left blank and why, an Initiative with no `Target date`, an owner who matched nobody, and any proposal the user left waiting.
+Risks to name: a `Due` later than the Initiative's `Target date`, a `Due` left blank and why, an Initiative with no `Target date`, an owner who matched nobody, a Project with no Plan row, named with its Initiative, or a row left unlinked and why, and any proposal the user left waiting.

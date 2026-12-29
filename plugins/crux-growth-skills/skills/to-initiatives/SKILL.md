@@ -151,7 +151,7 @@ question the body holds, and ask Keep, Change or Drop for each, recommending Kee
 carries the user's new wording. Every other fact on the page stays in its nearest section without being asked
 about.
 
-**Done when** every Objective has 3 to 5 agreed Initiatives (live, Carried and Done rows on the quarter counted, a Dropped Initiative not), no Objective at 3 or more has a new draft the user did not ask for, every field
+**Done when** every Objective has 3 to 5 agreed Initiatives (live, Carried and Done rows on the quarter counted, a Dropped Initiative not), or more than 5 only through rows it already had or drafts the user asked for, no Objective at 3 or more has a new draft the user did not ask for, every field
 is sourced or a Named gap the user has answered, every Initiative has exactly one proposed owner, every Active Decision has been checked, every Lagging Key result has had its feeders named and its `Target date` tested against their ramp-up, every Candidate Initiative offered carries one of the three answers, every Plan row and Open question a redrafted body would keep carries Keep, Change or Drop, and the Frontier
 is empty.
 
@@ -236,7 +236,7 @@ verbatim and in order, and each Candidate mark at the end of its own line with e
 back again.
 
 **Done when** every row reads back with its `INI-n` and every field as agreed, every written body shows all
-six headings verbatim and in order and holds no Plan row or Open question the user dropped, every added or replaced line step 5 showed is under its `Plan`, every `Fed by` line step 5 showed for removal is gone with its sentence and nothing else on that page changed, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
+six headings verbatim and in order and holds no Plan row or Open question the user dropped, every added or replaced line step 5 showed is under its `Plan`, every `Fed by` line step 5 showed for removal is gone with its sentence and nothing else on that page changed beyond what steps 4 and 5 agreed, the Strategy map carries one Candidate mark for each Candidate Initiative step 4 settled (each one left unmarked for want of a line is named) and changes nowhere else, and each field or section left waiting is named.
 
 ## 7. Report
 

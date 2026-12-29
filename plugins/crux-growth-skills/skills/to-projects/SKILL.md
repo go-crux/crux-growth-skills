@@ -137,7 +137,7 @@ Insight behind it by `ID`. Flag any Active Decision a recommendation would breac
 find in the reads; only decisions go to the user. Where the section cannot be written from a read or an
 answer, never fill it with a plausible value.
 
-An unanswered Question becomes an Open question: written with an owner, a date and the work it blocks. One
+An unanswered question becomes an Open question: written with an owner, a date and the work it blocks. One
 that blocks no work is dropped, or its point moves into `Scope`. One that a test the `Approach` already plans
 would settle is not written as an Open question: fold it into that test's line in `Approach`, naming the
 unknown and what the result decides, and tell the user it was folded in and why. A choice that binds beyond
@@ -206,7 +206,7 @@ Project, and the six headings and every other row read as before. Then:
 **Done when** the Project reads back with its `ID`, `Initiative`, `Status`, `Due` and one `Owned by` as
 `references/projects-layout.md` says, each property left unset is named with the reason, and its Plan row
 reads back linking its `PRJ-n` with the rest of the Initiative's page unchanged, or the report names why
-there is no row to link.
+it was not linked.
 
 ## 7. Report
 

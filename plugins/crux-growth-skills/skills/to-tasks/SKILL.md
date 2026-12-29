@@ -86,9 +86,9 @@ the Project; only decisions go to the user.
 3. **`Done when`** is the check for this Task alone.
 4. **`Blocked by`**, one entry per line, or `None`:
    - Map every Open question on the Project to the Tasks doing the work it blocks, each by the question's
-     wording on the Project. Cut the blocked Tasks too. An Open question that maps to no Task, or lacks an
-     owner or a date, is a Gap. So is one that matches an Experiment's hypothesis: the test settles it, so
-     report it as a Gap for `/to-projects` to fold into `Approach`, and never map it next to the Experiment.
+     wording on the Project. Cut the blocked Tasks too. One that lacks an owner or a date still goes under
+     `Blocked by`: only the missing owner or date is a Gap. An Open question that maps to no Task is a Gap.
+     So is one that matches an Experiment's hypothesis: the test settles it, so report it as a Gap for `/to-projects` to fold into `Approach`, and never map it next to the Experiment.
      A Task waiting on that answer is blocked by the Experiment alone.
    - A Task that cannot start until another Task under this Project has finished names it, by its title while
      drafting. Name only a Task that truly gates it, never every Task above it, and never a Task in another
@@ -124,7 +124,7 @@ the Project; only decisions go to the user.
 
 **Done when** every Drafted Task has its sections, one proposed `Assigned to`, a `Runs as` and a proposed `Due`, every Experiment is
 scoped to the done-when of `references/experiment-scoping.md`, the Frontier is empty, every Open question on the Project is mapped
-or reported, and every Gap is listed with the Task it affects and none is under a `Blocked by`.
+or reported, and every Gap is listed with the Task it affects, or `no Task`, and none is under a `Blocked by`.
 
 ## 3. Match before write
 
@@ -158,8 +158,8 @@ gap before anything changes.
 Put the Cut in Run order and trace every `Blocked by` chain. A dependency cycle (A waits on B and B on A) is
 never proposed: break it by merging the two Tasks or by dropping the Blocker that does not truly gate, and say
 which. Then show the whole Cut as the one table in `references/tasks-layout.md`, in Run order, new and updated alike, with
-each date's derivation, then the Unmatched Tasks, the Gaps (each with the Task it affects, none of them in the
-table's `Blocked by`) and the risks. Show each Experiment's hypothesis, score and Verdict date under the table; for a Matched Experiment, the score and `Lever` it keeps, any blank to be filled, and each one the new Cut would set differently as a suggestion (what it says now, what the Cut would say, why), with one question: re-score these? Show there too, for each Matched Task whose body changes, each line that
+each date's derivation, then the Unmatched Tasks, the Gaps (each with the Task it affects, or `no Task`, none of them in the
+table's `Blocked by`) and the risks. Show each Experiment's hypothesis, score and Verdict date under the table; for a Matched Experiment, the score and `Lever` it keeps, any blank to be filled, and each one the new Cut would set differently as a suggestion (what it says now, what the Cut would say, why), with one line: these stay as they are unless you ask for a re-score. Show there too, for each Matched Task whose body changes, each line that
 would be added, and each that would be replaced or removed, before and after. Name any Sitting carrying three or more sign-offs as a risk. State
 the `Status` each new Task will take: `Idea` under a Project at `Idea`, otherwise `Not started` (Ready).
 
@@ -173,7 +173,7 @@ so, offer to add them to the Team's `Members`, and carry on either way. A Matche
 holds more than one person is not written until the user says which one person is assigned, recommending one.
 
 Wait for the user's yes. The yes agrees the Cut, the dates and any move past a limit, and a date the user
-moves is written as moved. "Just write it" accepts all of it as proposed, and does not accept a suggested re-score:
+moves is written as moved. "Just write it" accepts all of it as proposed. Neither a plain "yes" nor "just write it" accepts a suggested re-score:
 that is written only where the user says to re-score, and then only the ones they name or all of them.
 
 **Done when** the Run order has no cycle, every Blocker the Cut drafts is another Task under this
@@ -227,9 +227,9 @@ Serves the principle Maximise learning: what was cut and what is still open is o
 
 Tell the user, in the chat, as `references/tasks-layout.md` sets out: the Project, then each Task by `ID`
 (created, updated or untouched, `Runs as`, `Due`, what blocks it), the Unmatched Tasks and why they were left,
-every Gap for `/to-projects` with the Task it affects, the Open questions holding Tasks with their owners and dates, the Person Tasks
+every Gap for `/to-projects` with the Task it affects, or `no Task`, the Open questions holding Tasks with their owners and dates, the Person Tasks
 that others wait on, every risk and anything proposed and still waiting. Then the next move: `/do-task` on the
-first Task that is unblocked and Ready. `/do-task` is coming: until it is installed, that Task is the one to
+first Task that is unblocked, Ready and has no Gap listed against it; where there is none, the next move is `/to-projects` to close the Gaps, or the answer to the Open question that holds the first Task. `/do-task` is coming: until it is installed, a Task named here is the one to
 start by hand.
 
 **Done when** nothing proposed and unwritten, no blocked Task and no Gap is missing from the message, and it

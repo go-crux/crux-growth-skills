@@ -49,5 +49,5 @@ A row in the `Plan` table with no Project is invisible on the board. `/to-initia
 ## Writing the body
 
 - **A blank body** is written whole on the user's yes.
-- **A body with anything on it** is proposed section by section and changes on the user's confirmation only. Every fact already there is kept in its nearest section, never dropped, and leftover prose that fits no section stays below `Sources` until the user says to remove it. The one exception is each `Plan` row and Open question: the skill puts each to the user first as Keep, Change or Drop, and a dropped one is not written.
+- **A body with anything on it** is proposed section by section and changes on the user's confirmation only. Every fact already there is kept in its nearest section, never dropped, and leftover prose that fits no section stays below `Sources` until the user says to remove it. There are two exceptions. Each `Plan` row and Open question is put to the user first as Keep, Change or Drop, and a dropped one is not written. A `Fed by` line whose Initiative no longer has feeders is shown for removal with its sentence, and deleted on the yes.
 - **Read the page back** after writing and check all six headings are present, verbatim and in order.
