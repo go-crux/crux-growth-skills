@@ -24,6 +24,6 @@ The terms `SKILL.md` and `projects-layout.md` use beyond the growth system's own
 
 - **Open question**: something the reads and answers leave unknown, written on the Project with an owner, a date and the work it blocks. One that blocks no work is dropped or moved into `Scope`, and one that a test in `Approach` will settle is folded into that test's line. _Avoid_: TBD, assumption, risk.
 
-- **Question**: one thing asked of the user in the interview, alone in its message, with a recommendation and its reason. "Yes" accepts the recommendation and "just write it" accepts every remaining one. _Avoid_: round (that is the Initiatives and Objectives skills' unit of several questions).
+- **Round**: one message of numbered questions, each with a recommendation worded so that "yes" accepts it, after which the skill waits. "Just write it" accepts every remaining recommendation. A question whose wording depends on another's answer waits for the next Round. _Avoid_: batch, survey.
 
-- **Frontier**: the questions still open after an answer: a recommendation the user changed, an answer that raises a new question, or a section that still cannot be written from a read or an answer. The interview ends when it is empty. _Avoid_: backlog, parking lot.
+- **Frontier**: the questions still open after a Round: a recommendation the user changed, an answer that raises a new question, or a section that still cannot be written from a read or an answer. The interview ends when it is empty. _Avoid_: backlog, parking lot.
